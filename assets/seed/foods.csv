@@ -1,0 +1,202 @@
+key;name;alt_names;category;basis;kcal;protein;carbs;sugars;fat;saturated_fat;fiber;salt;caffeine_mg;ph;traits;allergens;piece_g;density
+banan;Banán;banány;fruit;100g;89;1.1;22.8;12.2;0.3;0.1;2.6;0;;5;;;120;
+jablko;Jablko;jablká;fruit;100g;52;0.3;13.8;10.4;0.2;0;2.4;0;;3.6;acidic;;180;
+hruska;Hruška;hrušky;fruit;100g;57;0.4;15.2;9.8;0.1;0;3.1;0;;3.9;;;180;
+melon_cukrovy;Melón cukrový;cantaloupe;fruit;100g;34;0.8;8.2;7.9;0.2;0.1;0.9;0.04;;6.3;;;;
+melon_cerveny;Melón červený;vodný melón;fruit;100g;30;0.6;7.6;6.2;0.2;0;0.4;0;;5.4;;;;
+cucoriedky;Čučoriedky;borůvky;fruit;100g;57;0.7;14.5;10;0.3;0;2.4;0;;3.2;acidic;;;
+jahody;Jahody;;fruit;100g;32;0.7;7.7;4.9;0.3;0;2;0;;3.4;acidic;;15;
+maliny;Maliny;;fruit;100g;52;1.2;11.9;4.4;0.7;0;6.5;0;;3.4;acidic;;;
+hrozno;Hrozno;;fruit;100g;69;0.7;18.1;15.5;0.2;0.1;0.9;0.01;;3.6;acidic;;;
+pomaranc;Pomaranč;pomaranče;fruit;100g;47;0.9;11.8;9.4;0.1;0;2.4;0;;3.7;acidic;;150;
+mandarinka;Mandarínka;klementínka;fruit;100g;53;0.8;13.3;10.6;0.3;0;1.8;0.01;;3.6;acidic;;75;
+citron;Citrón;;fruit;100g;29;1.1;9.3;2.5;0.3;0;2.8;0.01;;2.4;acidic;;100;
+kiwi;Kivi;kiwi;fruit;100g;61;1.1;14.7;9;0.5;0;3;0.01;;3.3;acidic;;75;
+broskyna;Broskyňa;broskyne;fruit;100g;39;0.9;9.5;8.4;0.3;0;1.5;0;;3.6;;;150;
+marhula;Marhuľa;marhule;fruit;100g;48;1.4;11.1;9.2;0.4;0;2;0;;3.7;;;40;
+slivka;Slivka;slivky;fruit;100g;46;0.7;11.4;9.9;0.3;0;1.4;0;;3.2;acidic;;50;
+ceresne;Čerešne;;fruit;100g;63;1.1;16;12.8;0.2;0;2.1;0;;4;;;8;
+ananas;Ananás;;fruit;100g;50;0.5;13.1;9.9;0.1;0;1.4;0;;3.5;acidic;;;
+avokado;Avokádo;;fruit;100g;160;2;8.5;0.7;14.7;2.1;6.7;0.02;;6.5;;;150;
+hrozienka;Hrozienka;;fruit;100g;299;3.1;79.2;59.2;0.5;0.1;3.7;0.03;;;;sulphites;;
+datle;Datle sušené;;fruit;100g;282;2.5;75;63.4;0.4;0;8;0;;;;;8;
+mrkva;Mrkva;;vegetable;100g;41;0.9;9.6;4.7;0.2;0;2.8;0.17;;6;;;70;
+zemiaky;Zemiaky;brambory;vegetable;100g;77;2;17.5;0.8;0.1;0;2.1;0.02;;5.6;;;120;
+bataty;Bataty;sladké zemiaky;vegetable;100g;86;1.6;20.1;4.2;0.1;0;3;0.14;;5.4;;;200;
+paradajka;Paradajka;rajčina, paradajky;vegetable;100g;18;0.9;3.9;2.6;0.2;0;1.2;0.01;;4.3;acidic;;100;
+paradajky_konzerva;Paradajky krájané v konzerve;lúpané paradajky;vegetable;100g;21;1;4;3;0.2;0;1.2;0.3;;4.2;acidic;;;
+uhorka;Uhorka šalátová;;vegetable;100g;15;0.7;3.6;1.7;0.1;0;0.5;0;;5.5;;;300;
+paprika;Paprika červená;kapia;vegetable;100g;31;1;6;4.2;0.3;0;2.1;0.01;;4.9;;;150;
+cibula;Cibuľa;;vegetable;100g;40;1.1;9.3;4.2;0.1;0;1.7;0.01;;5.5;onion;;100;
+cibula_jarna;Cibuľka jarná;;vegetable;100g;32;1.8;7.3;2.3;0.2;0;2.6;0.04;;;onion;;15;
+por;Pór;;vegetable;100g;61;1.5;14.2;3.9;0.3;0;1.8;0.05;;;onion;;150;
+cesnak;Cesnak;;vegetable;100g;149;6.4;33.1;1;0.5;0.1;2.1;0.04;;;garlic;;4;
+brokolica;Brokolica;;vegetable;100g;34;2.8;6.6;1.7;0.4;0;2.6;0.08;;6.4;;;;
+karfiol;Karfiol;;vegetable;100g;25;1.9;5;1.9;0.3;0.1;2;0.08;;6;;;;
+kapusta_biela;Kapusta biela;;vegetable;100g;25;1.3;5.8;3.2;0.1;0;2.5;0.05;;5.5;;;;
+kapusta_kysla;Kapusta kyslá;kvasená kapusta;vegetable;100g;19;0.9;4.3;1.8;0.1;0;2.9;1.65;;3.4;acidic;;;
+kalerab;Kaleráb;;vegetable;100g;27;1.7;6.2;2.6;0.1;0;3.6;0.05;;;;;200;
+cuketa;Cuketa;;vegetable;100g;17;1.2;3.1;2.5;0.3;0.1;1;0.02;;5.8;;;250;
+tekvica;Tekvica Hokkaido;dyňa;vegetable;100g;40;1;9;5;0.1;0.1;2;0;;5.5;;;;
+spenat;Špenát;;vegetable;100g;23;2.9;3.6;0.4;0.4;0.1;2.2;0.2;;6.2;;;;
+salat_hlavkovy;Šalát hlávkový;;vegetable;100g;15;1.4;2.9;0.8;0.2;0;1.3;0.07;;6;;;;
+rukola;Rukola;;vegetable;100g;25;2.6;3.7;2.1;0.7;0.1;1.6;0.07;;;;;;
+fazulka;Fazuľka zelená;fazuľové struky;vegetable;100g;31;1.8;7;3.3;0.2;0.1;2.7;0.02;;6;;;;
+hrasok;Hrášok zelený;;vegetable;100g;81;5.4;14.5;5.7;0.4;0.1;5.7;0.01;;6.5;;;;
+kukurica;Kukurica sladká;;vegetable;100g;86;3.3;18.7;6.3;1.4;0.3;2;0.04;;6.5;;;;
+repa_cervena;Cvikla;červená repa;vegetable;100g;43;1.6;9.6;6.8;0.2;0;2.8;0.2;;5.6;;;120;
+redkovka;Reďkovka;;vegetable;100g;16;0.7;3.4;1.9;0.1;0;1.6;0.1;;;;;15;
+petrzlen_koren;Petržlen koreň;;vegetable;100g;55;2.3;12;3;0.6;0.1;4;0.03;;;;;60;
+zeler;Zeler buľvový;;vegetable;100g;42;1.5;9.2;1.6;0.3;0.1;1.8;0.25;;;;celery;;
+fenikel;Fenikel;;vegetable;100g;31;1.2;7.3;3.9;0.2;0.1;3.1;0.13;;;;;230;
+sampinony;Šampiňóny;huby;vegetable;100g;22;3.1;3.3;2;0.3;0;1;0.01;;6.2;;;15;
+baklazan;Baklažán;;vegetable;100g;25;1;5.9;3.5;0.2;0;3;0;;5;;;300;
+uhorky_kysle;Uhorky sterilizované;kyslé uhorky;vegetable;100g;24;0.5;4.5;4;0.2;0;1;1.6;;3.5;acidic;mustard;40;
+kuracie_prsia;Kuracie prsia;kuracie filé;meat;100g;120;22.5;0;0;2.6;0.6;0;0.11;;5.9;;;150;
+kuracie_stehno;Kuracie stehno s kožou;;meat;100g;211;17;0;0;15.3;4.3;0;0.2;;;;;200;
+morcacie_prsia;Morčacie prsia;;meat;100g;111;24;0;0;1.5;0.4;0;0.13;;;;;150;
+hovadzie_zadne;Hovädzie zadné;hovädzie mäso;meat;100g;140;21.5;0;0;5.5;2.3;0;0.14;;5.6;;;;
+hovadzie_mlete;Hovädzie mleté (15 % tuku);;meat;100g;215;18.6;0;0;15;5.9;0;0.17;;;;;;
+bravcove_kare;Bravčové karé;;meat;100g;170;21;0;0;9;3.1;0;0.14;;;;;150;
+bravcova_panenka;Bravčová panenka;panenská sviečková;meat;100g;120;21;0;0;3.5;1.2;0;0.13;;;;;;
+bravcovy_bok;Bravčový bôčik;;meat;100g;518;9.3;0;0;53;19.3;0;0.08;;;;;;
+kralik;Králičie mäso;;meat;100g;136;20;0;0;5.6;1.7;0;0.1;;;;;;
+teleca;Teľacie mäso;;meat;100g;112;20.2;0;0;2.9;1;0;0.2;;;;;;
+sunka;Šunka dusená;šunka;meat;100g;110;18;1.5;1;3.5;1.3;0;2.2;;;;;20;
+slanina;Slanina údená;;meat;100g;541;12;1;0;54;19;0;3;;;;;15;
+klobasa;Klobása;;meat;100g;340;15;2;1;30;11;0;2.5;;;spicy,garlic;;100;
+parky;Párky;;meat;100g;290;12;3;1;26;9.5;0;2.2;;;;;50;
+losos;Losos;;fish;100g;208;20.4;0;0;13.4;3.1;0;0.15;;6.2;;fish;150;
+treska;Treska;;fish;100g;82;17.8;0;0;0.7;0.1;0;0.14;;6.5;;fish;150;
+pstruh;Pstruh;;fish;100g;141;19.9;0;0;6.2;1.4;0;0.08;;;;fish;250;
+kapor;Kapor;;fish;100g;127;17.8;0;0;5.6;1.1;0;0.12;;;;fish;;
+tuniak_konzerva;Tuniak vo vlastnej šťave;;fish;100g;116;25.5;0;0;0.8;0.2;0;0.9;;6;;fish;;
+sardinky;Sardinky v oleji;;fish;100g;208;24.6;0;0;11.5;1.5;0;1.2;;;;fish;;
+mlieko;Mlieko polotučné 1,5 %;;dairy;100ml;47;3.4;4.8;4.8;1.5;1;0;0.1;;6.7;;milk;;1.03
+mlieko_plnotucne;Mlieko plnotučné 3,5 %;;dairy;100ml;64;3.3;4.7;4.7;3.5;2.3;0;0.1;;6.7;;milk;;1.03
+jogurt_biely;Jogurt biely 3 %;;dairy;100g;61;3.5;4.7;4.7;3.3;2.1;0;0.12;;4.3;;milk;150;1.04
+jogurt_grecky;Jogurt grécky 10 %;;dairy;100g;124;5.7;4;4;10;6.7;0;0.1;;4.5;;milk;150;
+kefir;Kefír;;dairy;100ml;43;3.3;4;4;1.5;1;0;0.1;;4.4;acidic;milk;;1.03
+tvaroh_nizkotucny;Tvaroh nízkotučný;;dairy;100g;70;12.5;3.8;3.8;0.3;0.2;0;0.1;;4.6;;milk;;
+tvaroh_polotucny;Tvaroh polotučný;;dairy;100g;105;12;3.5;3.5;4.5;3;0;0.1;;4.6;;milk;;
+smotana_varenie;Smotana na varenie 12 %;;dairy;100ml;136;2.9;4.1;4;12;7.8;0;0.1;;;;milk;;1.01
+smotana_kysla;Smotana kyslá 16 %;pochúťková smotana;dairy;100g;170;2.8;3.6;3.6;16;10.4;0;0.1;;4.5;;milk;;
+maslo;Maslo;;dairy;100g;740;0.7;0.6;0.6;82;54;0;0.02;;;;milk;;
+eidam;Eidam 30 %;syr tvrdý;dairy;100g;263;30;1.5;0;15.5;10;0;1.9;;5.4;;milk;20;
+mozzarella;Mozzarella;;dairy;100g;250;18;1.5;1;19;13;0;0.5;;5.3;;milk;125;
+parmezan;Parmezán;;dairy;100g;402;33;0;0;30;20;0;1.6;;;;milk;;
+bryndza;Bryndza;;dairy;100g;270;18;2;1;21;14;0;2.5;;;;milk;;
+syr_cottage;Syr cottage;;dairy;100g;98;11;3.4;2.7;4.3;2.7;0;0.9;;5;;milk;;
+syr_feta;Syr feta;;dairy;100g;264;14.2;4.1;4.1;21.3;14.9;0;2.8;;4.5;;milk;;
+vajce;Vajce;vajcia;dairy;100g;143;12.6;0.7;0.4;9.5;3.1;0;0.36;;7.5;;eggs;55;
+ovsene_vlocky;Ovsené vločky;ovos;grain;100g;372;13.5;58.7;0.7;7;1.3;10;0.02;;6;;gluten;;
+ryza;Ryža biela (suchá);;grain;100g;360;6.7;79;0.1;0.7;0.2;1.3;0.01;;6.2;;;;
+ryza_natural;Ryža natural (suchá);celozrnná ryža;grain;100g;362;7.5;76.2;0.9;2.7;0.5;3.4;0.02;;;;;;
+cestoviny;Cestoviny (suché);špagety, penne;grain;100g;359;12;72;3;1.5;0.3;3;0.01;;6;;gluten;;
+cestoviny_celozrnne;Cestoviny celozrnné (suché);;grain;100g;348;13.5;64;3;2.5;0.5;9;0.02;;;;gluten;;
+pohanka;Pohánka (suchá);;grain;100g;343;13.3;71.5;0;3.4;0.7;10;0;;;;;;
+kuskus;Kuskus (suchý);;grain;100g;358;12.5;72;1.8;0.6;0.1;5;0.02;;;;gluten;;
+bulgur;Bulgur (suchý);;grain;100g;342;12.3;69;0.4;1.3;0.2;12.5;0.04;;;;gluten;;
+quinoa;Quinoa (suchá);;grain;100g;368;14.1;64.2;2.7;6.1;0.7;7;0.01;;;;;;
+krupica;Krupica pšeničná;detská krupica;grain;100g;349;10.5;72;1;1;0.2;3.5;0;;;;gluten;;
+muka_hladka;Múka pšeničná hladká;;grain;100g;348;10;73;1;1;0.2;3;0;;;;gluten;;
+muka_celozrnna;Múka celozrnná;;grain;100g;332;12;60;1.5;2;0.4;11;0.01;;;;gluten;;
+polenta;Kukuričná krupica;polenta;grain;100g;362;8.1;76.9;0.6;1.5;0.2;4;0.01;;;;;;
+psenove_jahly;Pšeno (suché);jahly;grain;100g;378;11;72.8;0;4.2;0.7;8.5;0.01;;;;;;
+corn_flakes;Kukuričné lupienky;corn flakes;grain;100g;378;7;84;8;0.9;0.2;3;1.1;;;;gluten;;
+halusky;Halušky zemiakové;;grain;100g;160;4.5;32;0.5;1;0.2;1.8;0.6;;;;gluten,eggs;;
+knedla;Knedľa parená;;grain;100g;225;7;46;2.5;1.3;0.3;2;0.9;;;;gluten,eggs,milk;40;
+chlieb_psenicnorazny;Chlieb pšenično-ražný;chlieb konzumný;bakery;100g;245;7.5;49;2;1.2;0.2;4;1.2;;5.8;;gluten;50;
+chlieb_celozrnny;Chlieb celozrnný;;bakery;100g;240;9;42;3;3;0.5;7;1.1;;;;gluten;45;
+toastovy_chlieb;Chlieb toastový;toast;bakery;100g;265;8.5;49;4;3.5;0.6;2.8;1.1;;;;gluten,milk;28;
+rozok;Rožok;biely rožok;bakery;100g;290;9;56;2.5;3;0.6;2.5;1.4;;;;gluten;43;
+kaiserka;Žemľa;kaiserka;bakery;100g;280;9;55;2.5;2.2;0.4;2.5;1.4;;;;gluten;55;
+bageta;Bageta;;bakery;100g;270;9;55;2.5;1.3;0.3;2.7;1.3;;;;gluten;125;
+croissant;Croissant maslový;;bakery;100g;406;8.2;45.8;11.3;21;11.7;2.6;0.9;;;;gluten,milk,eggs;60;
+kolac_tvarohovy;Koláč tvarohový;;bakery;100g;300;8;44;17;10;4.5;1.5;0.5;;;;gluten,milk,eggs;80;
+sosovica;Šošovica (suchá);;legume;100g;352;24.6;63.4;2;1.1;0.2;10.7;0.02;;;;;;
+sosovica_cervena;Šošovica červená (suchá);;legume;100g;358;23.9;63.1;2;2.2;0.4;10.8;0.02;;;;;;
+cicer;Cícer varený;;legume;100g;164;8.9;27.4;4.8;2.6;0.3;7.6;0.02;;;;;;
+fazula;Fazuľa varená;;legume;100g;127;8.7;22.8;0.3;0.5;0.1;6.4;0.01;;;;;;
+tofu;Tofu;;legume;100g;144;15.8;2.8;0.6;8.7;1.3;2.3;0.04;;;;soy;;
+hummus;Hummus;cícerová nátierka;legume;100g;237;7.8;15;0.6;17.8;2.6;5.5;1;;5;acidic,garlic;sesame;;
+vlasske_orechy;Vlašské orechy;;nuts;100g;654;15.2;13.7;2.6;65.2;6.1;6.7;0.01;;;;nuts;5;
+mandle;Mandle;;nuts;100g;579;21.2;21.6;4.4;49.9;3.8;12.5;0;;;;nuts;1.2;
+kesu;Kešu;;nuts;100g;553;18.2;30.2;5.9;43.9;7.8;3.3;0.03;;;;nuts;1.6;
+arasidy;Arašidy;burské oriešky;nuts;100g;567;25.8;16.1;4.7;49.2;6.3;8.5;0.05;;;;peanuts;;
+arasidove_maslo;Arašidové maslo;;nuts;100g;598;22.2;22.3;10.5;51.4;10.3;5;1.1;;;;peanuts;;
+lanove_semienka;Ľanové semienka;;nuts;100g;534;18.3;28.9;1.6;42.2;3.7;27.3;0.08;;;;;;
+chia;Chia semienka;;nuts;100g;486;16.5;42.1;0;30.7;3.3;34.4;0.04;;;;;;
+slnecnicove_semienka;Slnečnicové semienka;;nuts;100g;584;20.8;20;2.6;51.5;4.5;8.6;0.02;;;;;;
+tekvicove_semienka;Tekvicové semienka;;nuts;100g;559;30.2;10.7;1.4;49;8.7;6;0.02;;;;;;
+voda;Voda neperlivá;;drink;100ml;0;0;0;0;0;0;0;0;;7;;;;1
+mineralka_perliva;Minerálka perlivá;sóda;drink;100ml;0;0;0;0;0;0;0;0.02;;5;carbonated;;;1
+kava;Káva čierna;espresso, filtrovaná káva;drink;100ml;2;0.1;0;0;0;0;0;0;40;5;caffeine,acidic;;;1
+kava_mlieko;Káva s mliekom;latte, cappuccino;drink;100ml;30;1.8;2.8;2.8;1;0.6;0;0.06;25;5.5;caffeine;milk;;1.02
+kava_bezkofeinova;Káva bezkofeínová;;drink;100ml;1;0.1;0;0;0;0;0;0;1;5.1;acidic;;;1
+caj_cierny;Čaj čierny;;drink;100ml;1;0;0.3;0;0;0;0;0;20;5;caffeine;;;1
+caj_zeleny;Čaj zelený;;drink;100ml;1;0.2;0;0;0;0;0;0;12;7;caffeine;;;1
+caj_harmancek;Čaj harmančekový;rumanček;drink;100ml;1;0;0.2;0;0;0;0;0;;6.5;;;;1
+caj_matovy;Čaj mätový;;drink;100ml;1;0;0.2;0;0;0;0;0;;6.8;mint;;;1
+caj_feniklovy;Čaj feniklový;;drink;100ml;1;0;0.2;0;0;0;0;0;;6.9;;;;1
+dzus_pomarancovy;Džús pomarančový;pomarančová šťava;drink;100ml;45;0.7;10.4;8.4;0.2;0;0.2;0;;3.7;acidic;;;1.04
+dzus_jablkovy;Džús jablkový;;drink;100ml;46;0.1;11.3;9.6;0.1;0;0.2;0.01;;3.5;acidic;;;1.04
+kola;Kolový nápoj;coca cola, pepsi;drink;100ml;42;0;10.6;10.6;0;0;0;0.01;10;2.5;caffeine,carbonated,acidic;;;1.04
+limonada;Limonáda sýtená;malinovka;drink;100ml;40;0;10;10;0;0;0;0.01;;3;carbonated,acidic;;;1.04
+energeticky_napoj;Energetický nápoj;;drink;100ml;45;0;11;11;0;0;0;0.1;32;3.4;caffeine,carbonated,acidic;;;1.04
+pivo;Pivo svetlé 12°;;drink;100ml;43;0.5;3.6;0;0;0;0;0.01;;4.3;alcohol,carbonated;gluten;;1.01
+vino_biele;Víno biele;;drink;100ml;82;0.1;2.6;1;0;0;0;0.01;;3.2;alcohol,acidic;sulphites;;0.99
+vino_cervene;Víno červené;;drink;100ml;85;0.1;2.6;0.6;0;0;0;0.01;;3.5;alcohol,acidic;sulphites;;0.99
+kakao_napoj;Kakao s mliekom;;drink;100ml;77;3.5;10.7;9.7;2.3;1.4;0.8;0.11;2;6.5;chocolate;milk;;1.05
+ovseny_napoj;Ovsený nápoj;ovsené mlieko;drink;100ml;46;0.8;7.6;4;1.4;0.2;0.8;0.1;;6.5;;gluten;;1.03
+mandlovy_napoj;Mandľový nápoj;mandľové mlieko;drink;100ml;22;0.5;2.4;2.4;1.1;0.1;0.3;0.13;;6.8;;nuts;;1.02
+vyvar_zeleninovy;Vývar zeleninový;bujón;drink;100ml;8;0.3;1.2;0.6;0.2;0;0.2;0.6;;6;;celery;;1.01
+vyvar_kuraci;Vývar kurací;;drink;100ml;16;1.6;0.8;0.3;0.7;0.2;0;0.7;;6.2;;celery;;1.01
+sol;Soľ;;spice;100g;0;0;0;0;0;0;0;100;;;;;;
+cierne_korenie;Čierne korenie;;spice;100g;251;10.4;64;0.6;3.3;1.4;25.3;0.05;;;spicy;;;
+chilli;Chilli;kajenské korenie;spice;100g;318;12;56.6;10.3;17.3;3.3;27.2;0.08;;;spicy;;;
+paprika_mleta;Paprika mletá sladká;červená paprika;spice;100g;282;14.1;54;10.3;12.9;2.1;34.9;0.17;;;;;;
+rasca;Rasca;kmín;spice;100g;333;19.8;49.9;0.6;14.6;0.6;38;0.04;;;;;;
+skorica;Škorica;;spice;100g;247;4;80.6;2.2;1.2;0.3;53.1;0.03;;;;;;
+kurkuma;Kurkuma;;spice;100g;312;9.7;67.1;3.2;3.3;1.8;22.7;0.07;;;;;;
+zazvor;Zázvor čerstvý;ďumbier;spice;100g;80;1.8;17.8;1.7;0.8;0.2;2;0.03;;;;;;
+bazalka;Bazalka;;spice;100g;23;3.2;2.7;0.3;0.6;0;1.6;0.01;;;;;;
+petrzlen_vnat;Petržlenová vňať;petržlen;spice;100g;36;3;6.3;0.9;0.8;0.1;3.3;0.14;;;;;;
+kopor;Kôpor;;spice;100g;43;3.5;7;0;1.1;0.1;2.1;0.15;;;;;;
+pazitka;Pažítka;;spice;100g;30;3.3;4.4;1.9;0.7;0.1;2.5;0.01;;;onion;;;
+tymian;Tymian;materina dúška;spice;100g;101;5.6;24.5;0;1.7;0.5;14;0.02;;;;;;
+mata;Mäta čerstvá;;spice;100g;70;3.8;14.9;0;0.9;0.2;8;0.08;;;mint;;;
+majoran;Majorán;;spice;100g;271;12.7;60.6;4.1;7;0.5;40.3;0.19;;;;;;
+vanilkovy_extrakt;Vanilkový extrakt;;spice;100ml;288;0.1;12.7;12.7;0.1;0;0;0.02;;;alcohol;;;0.88
+prasok_do_peciva;Prášok do pečiva;;spice;100g;100;0;25;0;0;0;0;28;;;;;;
+olivovy_olej;Olivový olej;;sauce;100ml;810;0;0;0;91.5;13;0;0;;;;;;0.915
+repkovy_olej;Repkový olej;;sauce;100ml;828;0;0;0;92;6.6;0;0;;;;;;0.92
+paradajkovy_pretlak;Paradajkový pretlak;;sauce;100g;82;4.3;18.9;12.2;0.5;0.1;4.1;0.15;;4.2;acidic;;;
+kecup;Kečup;;sauce;100g;101;1;27.4;21.3;0.1;0;0.3;2.3;;3.9;acidic;celery;;
+horcica;Horčica plnotučná;;sauce;100g;110;5;8;6;6;0.4;3;3;;3.6;acidic,spicy;mustard;;
+majoneza;Majonéza;;sauce;100g;680;1;1.5;1.3;75;6;0;1.5;;4;;eggs,mustard;;
+tatarska;Tatárska omáčka;;sauce;100g;480;1.2;8;5;49;4;0.4;1.8;;4;acidic,onion;eggs,mustard,milk;;
+sojova_omacka;Sójová omáčka;;sauce;100ml;60;9.5;5.8;0.5;0.1;0;0.8;16;;4.8;;soy,gluten;;1.18
+ocot;Ocot vínny;;sauce;100ml;19;0;0.3;0;0;0;0;0.02;;2.8;acidic;sulphites;;1.01
+pesto_bazalkove;Pesto bazalkové;;sauce;100g;450;5;6;3;45;7;2;2.6;;4.5;garlic;milk,nuts;;
+chren;Chren;;sauce;100g;48;1.2;11.3;8;0.7;0.1;3.3;0.8;;3.6;spicy,acidic;sulphites;;
+syrova_omacka;Syrová omáčka;;sauce;100g;170;5;8;3;13;7;0.2;1.5;;;;milk,gluten;;
+med;Med;;sweet;100g;304;0.3;82.4;82.1;0;0;0.2;0.01;;3.9;;;;1.42
+cukor;Cukor;;sweet;100g;400;0;100;100;0;0;0;0;;;;;;
+cokolada_mliecna;Čokoláda mliečna;;sweet;100g;535;7.7;59.4;51.5;29.7;18.5;3.4;0.2;20;;chocolate,caffeine;milk,soy;;
+cokolada_horka;Čokoláda horká 70 %;;sweet;100g;598;7.8;45.9;24;42.6;24.5;10.9;0.05;80;;chocolate,caffeine;soy;;
+kakao;Kakaový prášok;kakao;sweet;100g;228;19.6;57.9;1.8;13.7;8.1;33.2;0.05;230;;chocolate,caffeine;;;
+dzem_marhulovy;Džem marhuľový;lekvár;sweet;100g;250;0.5;60;55;0.1;0;1;0.05;;3.4;acidic;;;
+susienky;Sušienky maslové;keksy;sweet;100g;480;6.5;66;22;21;12;2;0.8;;;;gluten,milk,eggs;8;
+zmrzlina_vanilkova;Zmrzlina vanilková;;sweet;100g;207;3.5;23.6;21.2;11;6.8;0.7;0.2;;;;milk,eggs;;
+puding_vanilkovy;Puding vanilkový;;sweet;100g;110;3;18;13;2.8;1.8;0.1;0.15;;;;milk;150;
+piskoty;Piškóty;;sweet;100g;390;8.5;80;45;4;1.1;1;0.3;;;;gluten,eggs;5;
+pizza_mrazena;Pizza mrazená salámová;;prepared;100g;255;10.5;29;3.5;10.5;4.3;2.2;1.4;;;acidic,spicy,garlic,onion;gluten,milk;350;
+hranolky;Hranolky vyprážané;;prepared;100g;312;3.4;41;0.3;15;2.3;3.8;0.5;;;;;;
+bryndzove_pirohy;Pirohy bryndzové;;prepared;100g;215;8;35;1.5;4.5;2.3;2;1;;;;gluten,milk,eggs;30;
+vyprazany_syr;Vyprážaný syr;;prepared;100g;330;17;17;1.5;22;9.5;1;1.6;;;;gluten,milk,eggs;120;
+instantna_polievka;Instantná polievka;čínska polievka;prepared;100g;440;9;60;3;18;8.5;3;10;;;spicy,onion,garlic;gluten,soy,celery;;
+hamburger;Hamburger;;prepared;100g;254;13;24;5;12;4.5;1.5;1.2;;;onion,acidic;gluten,milk,sesame,mustard;220;
+chipsy;Zemiakové lupienky;čipsy;prepared;100g;536;6.5;50;0.5;34;3.5;4.5;1.5;;;;;;
+bageta_plnena;Bageta plnená šunkou;;prepared;100g;240;9.5;28;2.5;9.5;2.5;1.8;1.4;;;;gluten,milk,eggs,mustard;200;
+strudla_jablkova;Štrúdľa jablková;závin;prepared;100g;250;3.2;38;18;9.5;3.5;2;0.3;;;acidic;gluten,nuts;120;

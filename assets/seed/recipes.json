@@ -1,0 +1,4825 @@
+{
+ "format": "reflux-diary-recipes",
+ "version": 1,
+ "note": "Demonštračné recepty; hodnotenia a počty označení „páči sa mi“ sú ukážkové.",
+ "recipes": [
+  {
+   "key": "ovsena_kasa_banan",
+   "title": "Ovsená kaša s banánom",
+   "description": "Jemná teplá kaša na pokojné ráno.",
+   "category": "breakfast",
+   "minutes": 10,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.9,
+   "likes": 126,
+   "ingredients": [
+    {
+     "food": "ovsene_vlocky",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "banan",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vločky zalej mliekom a na miernom ohni priveď k varu.",
+    "Za stáleho miešania var 5 minút, kým kaša nezhustne.",
+    "Banán nakrájaj na kolieska a polovicu vmiešaj do kaše.",
+    "Podávaj so zvyšným banánom, medom a štipkou škorice."
+   ]
+  },
+  {
+   "key": "ryzova_kasa_hruska",
+   "title": "Ryžová kaša s hruškou",
+   "description": "Krémová kaša s mäkkou dusenou hruškou.",
+   "category": "breakfast",
+   "minutes": 30,
+   "servings": 3,
+   "method": "boiled",
+   "rating": 4.6,
+   "likes": 112,
+   "ingredients": [
+    {
+     "food": "ryza",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 700,
+     "unit": "ml"
+    },
+    {
+     "food": "hruska",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "cukor",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Ryžu prepláchni a var 5 minút vo vode, potom zlej.",
+    "Prilej mlieko a na miernom ohni var asi 20 minút.",
+    "Hrušky nakrájaj a krátko podus s lyžicou vody.",
+    "Kašu oslaď, prelož hruškami a posyp škoricou."
+   ]
+  },
+  {
+   "key": "krupicova_kasa",
+   "title": "Krupicová kaša s maslom",
+   "description": "Tradičná detská kaša s kakaom.",
+   "category": "breakfast",
+   "minutes": 12,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.9,
+   "likes": 90,
+   "ingredients": [
+    {
+     "food": "krupica",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 600,
+     "unit": "ml"
+    },
+    {
+     "food": "cukor",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "kakao",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mlieko priveď k varu.",
+    "Za stáleho miešania vsyp krupicu, aby nevznikli hrudky.",
+    "Var 4 minúty do zhustnutia a oslaď.",
+    "Podávaj s kúskom masla a kakaom."
+   ]
+  },
+  {
+   "key": "pohankova_kasa_jablko",
+   "title": "Pohánková kaša s jablkom",
+   "description": "Bezlepková kaša s pečeným jablkom.",
+   "category": "breakfast",
+   "minutes": 25,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 3.8,
+   "likes": 133,
+   "ingredients": [
+    {
+     "food": "pohanka",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "mandlovy_napoj",
+     "amount": 400,
+     "unit": "ml"
+    },
+    {
+     "food": "jablko",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 15,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Pohánku prepláchni horúcou vodou.",
+    "Var ju v mandľovom nápoji 15 minút domäkka.",
+    "Jablko nakrájaj a krátko podus s lyžicou vody.",
+    "Zmiešaj, oslaď medom a dochuť škoricou."
+   ]
+  },
+  {
+   "key": "psenova_kasa_tekvica",
+   "title": "Pšenová kaša s tekvicou",
+   "description": "Sýta kaša s prirodzene sladkou tekvicou.",
+   "category": "breakfast",
+   "minutes": 30,
+   "servings": 3,
+   "method": "boiled",
+   "rating": 4.5,
+   "likes": 136,
+   "ingredients": [
+    {
+     "food": "psenove_jahly",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "tekvica",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "med",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Pšeno niekoľkokrát prelej vriacou vodou.",
+    "Tekvicu nakrájaj na kocky a podus na troche vody.",
+    "Pridaj pšeno a mlieko a var 20 minút.",
+    "Na záver vmiešaj maslo a med."
+   ]
+  },
+  {
+   "key": "vajickova_omeleta_spenat",
+   "title": "Omeleta so špenátom",
+   "description": "Rýchla omeleta s listovým špenátom.",
+   "category": "breakfast",
+   "minutes": 10,
+   "servings": 1,
+   "method": "fried",
+   "rating": 3.8,
+   "likes": 91,
+   "ingredients": [
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "spenat",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "eidam",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 0.5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Špenát krátko podus na panvici, kým zvädne.",
+    "Vajcia rozšľahaj so soľou.",
+    "Na masle ich na miernom ohni nechaj stuhnúť.",
+    "Naplň špenátom a syrom a prelož napoly."
+   ]
+  },
+  {
+   "key": "vajcia_namakko_toast",
+   "title": "Vajcia namäkko s toastom",
+   "description": "Klasické raňajky hotové za pár minút.",
+   "category": "breakfast",
+   "minutes": 8,
+   "servings": 1,
+   "method": "boiled",
+   "rating": 4.8,
+   "likes": 92,
+   "ingredients": [
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "toastovy_chlieb",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "maslo",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "uhorka",
+     "amount": 80,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vajcia vlož do vriacej vody a var 5 minút.",
+    "Chlieb opeč na sucho a natri maslom.",
+    "Vajcia schlaď pod studenou vodou.",
+    "Podávaj s plátkami uhorky."
+   ]
+  },
+  {
+   "key": "tvarohova_natierka_pazitka",
+   "title": "Tvarohová nátierka s pažítkou",
+   "description": "Svieža nátierka na celozrnný chlieb.",
+   "category": "breakfast",
+   "minutes": 8,
+   "servings": 2,
+   "method": "raw",
+   "rating": 4.5,
+   "likes": 144,
+   "ingredients": [
+    {
+     "food": "tvaroh_polotucny",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "jogurt_biely",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "pazitka",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "chlieb_celozrnny",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "sol",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Tvaroh rozmiešaj s jogurtom dohladka.",
+    "Pridaj nasekanú pažítku a soľ.",
+    "Natri na krajce chleba.",
+    "Podávaj hneď alebo odlož do chladničky."
+   ]
+  },
+  {
+   "key": "natierka_avokado_vajce",
+   "title": "Avokádový chlieb s vajcom",
+   "description": "Sýte raňajky s avokádom.",
+   "category": "breakfast",
+   "minutes": 12,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.8,
+   "likes": 26,
+   "ingredients": [
+    {
+     "food": "chlieb_celozrnny",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "avokado",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "citron",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vajcia uvar natvrdo, asi 9 minút.",
+    "Avokádo roztlač vidličkou s citrónom a soľou.",
+    "Natri na opečený chlieb.",
+    "Obloz plátkami vajca."
+   ]
+  },
+  {
+   "key": "domaca_granola",
+   "title": "Domáca granola s mandľami",
+   "description": "Chrumkavá granola do zásoby.",
+   "category": "breakfast",
+   "minutes": 35,
+   "servings": 6,
+   "method": "baked",
+   "rating": 4.5,
+   "likes": 32,
+   "ingredients": [
+    {
+     "food": "ovsene_vlocky",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "mandle",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "slnecnicove_semienka",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 30,
+     "unit": "ml"
+    },
+    {
+     "food": "hrozienka",
+     "amount": 50,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Rúru predhrej na 150 °C.",
+    "Vločky, mandle a semienka zmiešaj s medom a olejom.",
+    "Peč 25 minút a dvakrát premiešaj.",
+    "Po vychladnutí pridaj hrozienka."
+   ]
+  },
+  {
+   "key": "jogurt_granola_cucoriedky",
+   "title": "Jogurt s čučoriedkami a vločkami",
+   "description": "Studené raňajky bez varenia.",
+   "category": "breakfast",
+   "minutes": 5,
+   "servings": 1,
+   "method": "raw",
+   "rating": 4.0,
+   "likes": 113,
+   "ingredients": [
+    {
+     "food": "jogurt_biely",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "ovsene_vlocky",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "cucoriedky",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Jogurt daj do misky.",
+    "Pridaj vločky a nechaj 3 minúty zmäknúť.",
+    "Posyp čučoriedkami.",
+    "Pokvapkaj medom."
+   ]
+  },
+  {
+   "key": "nocne_vlocky_chia",
+   "title": "Nočné vločky s chia",
+   "description": "Pripravíš večer, ráno len vyberieš z chladničky.",
+   "category": "breakfast",
+   "minutes": 10,
+   "servings": 2,
+   "method": "raw",
+   "rating": 4.7,
+   "likes": 84,
+   "ingredients": [
+    {
+     "food": "ovsene_vlocky",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "chia",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "ovseny_napoj",
+     "amount": 400,
+     "unit": "ml"
+    },
+    {
+     "food": "banan",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vločky a chia zalej ovseným nápojom.",
+    "Vmiešaj roztlačený banán a škoricu.",
+    "Nechaj v chladničke aspoň 6 hodín.",
+    "Ráno premiešaj a podľa potreby zrieď."
+   ]
+  },
+  {
+   "key": "palacinky_ovsene",
+   "title": "Ovsené palacinky",
+   "description": "Malé mäkké palacinky z vločiek.",
+   "category": "breakfast",
+   "minutes": 20,
+   "servings": 2,
+   "method": "fried",
+   "rating": 4.5,
+   "likes": 103,
+   "ingredients": [
+    {
+     "food": "ovsene_vlocky",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "mlieko",
+     "amount": 150,
+     "unit": "ml"
+    },
+    {
+     "food": "banan",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 8,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Všetko okrem oleja rozmixuj na hladké cesto.",
+    "Nechaj 5 minút odstáť.",
+    "Na jemne potretej panvici opekaj malé palacinky.",
+    "Obráť, keď sa na povrchu tvoria bublinky."
+   ]
+  },
+  {
+   "key": "sunkovy_toast_syr",
+   "title": "Zapekaný toast so šunkou",
+   "description": "Teplý toast so šunkou a syrom.",
+   "category": "breakfast",
+   "minutes": 10,
+   "servings": 1,
+   "method": "baked",
+   "rating": 3.6,
+   "likes": 157,
+   "ingredients": [
+    {
+     "food": "toastovy_chlieb",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "sunka",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "eidam",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "paprika",
+     "amount": 50,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Chlieb zľahka natri maslom.",
+    "Oblož šunkou a syrom.",
+    "Zapekaj pri 200 °C 6 minút.",
+    "Podávaj s čerstvou paprikou."
+   ]
+  },
+  {
+   "key": "polenta_ranajkova",
+   "title": "Raňajková polenta s medom",
+   "description": "Jemná kukuričná kaša bez lepku.",
+   "category": "breakfast",
+   "minutes": 12,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.6,
+   "likes": 55,
+   "ingredients": [
+    {
+     "food": "polenta",
+     "amount": 90,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "med",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mlieko priveď k varu.",
+    "Pomaly vsyp kukuričnú krupicu a miešaj.",
+    "Var 6 minút na miernom ohni.",
+    "Dochuť maslom a medom."
+   ]
+  },
+  {
+   "key": "kuraci_vyvar_rezance",
+   "title": "Kurací vývar s rezancami",
+   "description": "Číry domáci vývar so zeleninou.",
+   "category": "soup",
+   "minutes": 90,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.6,
+   "likes": 153,
+   "ingredients": [
+    {
+     "food": "kuracie_stehno",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "petrzlen_koren",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "zeler",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "cestoviny",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso zalej 2 litrami studenej vody a pomaly priveď k varu.",
+    "Zbieraj penu, pridaj zeleninu a soľ.",
+    "Ťahaj na miernom ohni asi 75 minút.",
+    "Rezance uvar zvlášť a podávaj s petržlenovou vňaťou."
+   ]
+  },
+  {
+   "key": "mrkvova_polievka_zazvor",
+   "title": "Mrkvová polievka so zázvorom",
+   "description": "Hladká krémová polievka bez smotany.",
+   "category": "soup",
+   "minutes": 30,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.0,
+   "likes": 17,
+   "ingredients": [
+    {
+     "food": "mrkva",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "zazvor",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 900,
+     "unit": "ml"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Mrkvu a zemiaky nakrájaj na kúsky.",
+    "Krátko ich orestuj na oleji so zázvorom.",
+    "Zalej vývarom a var 20 minút.",
+    "Rozmixuj dohladka."
+   ]
+  },
+  {
+   "key": "tekvicova_polievka",
+   "title": "Tekvicový krém",
+   "description": "Zamatová polievka z tekvice Hokkaido.",
+   "category": "soup",
+   "minutes": 35,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.8,
+   "likes": 139,
+   "ingredients": [
+    {
+     "food": "tekvica",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 800,
+     "unit": "ml"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 80,
+     "unit": "ml"
+    },
+    {
+     "food": "tekvicove_semienka",
+     "amount": 20,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Tekvicu a zemiaky nakrájaj na kocky.",
+    "Zalej vývarom a var 20 minút.",
+    "Rozmixuj a zjemni smotanou.",
+    "Podávaj s opraženými semienkami."
+   ]
+  },
+  {
+   "key": "brokolicova_polievka",
+   "title": "Brokolicový krém",
+   "description": "Jemná zelená polievka.",
+   "category": "soup",
+   "minutes": 25,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.7,
+   "likes": 112,
+   "ingredients": [
+    {
+     "food": "brokolica",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 900,
+     "unit": "ml"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 60,
+     "unit": "ml"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zemiaky nakrájaj a var vo vývare 10 minút.",
+    "Pridaj brokolicu a var ďalších 8 minút.",
+    "Rozmixuj dohladka.",
+    "Vmiešaj smotanu a dochuť soľou."
+   ]
+  },
+  {
+   "key": "sosovicova_cervena_polievka",
+   "title": "Polievka z červenej šošovice",
+   "description": "Rýchla sýta polievka s kurkumou.",
+   "category": "soup",
+   "minutes": 30,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.7,
+   "likes": 17,
+   "ingredients": [
+    {
+     "food": "sosovica_cervena",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "zeler",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "kurkuma",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 1000,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Zeleninu nakrájaj a orestuj na oleji.",
+    "Pridaj kurkumu a prepláchnutú šošovicu.",
+    "Zalej vývarom a var 18 minút.",
+    "Časť polievky rozmixuj, aby zhustla."
+   ]
+  },
+  {
+   "key": "kapustnica",
+   "title": "Kapustnica s klobásou",
+   "description": "Výrazná tradičná polievka z kyslej kapusty.",
+   "category": "soup",
+   "minutes": 90,
+   "servings": 6,
+   "method": "boiled",
+   "rating": 4.2,
+   "likes": 152,
+   "ingredients": [
+    {
+     "food": "kapusta_kysla",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "klobasa",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "bravcove_kare",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_kysla",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "sampinony",
+     "amount": 100,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cibuľu orestuj, pridaj mäso a mletú papriku.",
+    "Zalej vodou a var 30 minút.",
+    "Pridaj kapustu, klobásu, huby a cesnak a var ďalších 40 minút.",
+    "Zjemni kyslou smotanou."
+   ]
+  },
+  {
+   "key": "fazulova_polievka",
+   "title": "Fazuľová polievka s údeným",
+   "description": "Hustá polievka ako od babičky.",
+   "category": "soup",
+   "minutes": 60,
+   "servings": 5,
+   "method": "boiled",
+   "rating": 3.6,
+   "likes": 87,
+   "ingredients": [
+    {
+     "food": "fazula",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "slanina",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 6,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 20,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Slaninu vyškvar a orestuj na nej cibuľu.",
+    "Pridaj papriku, múku a zalej 1,5 litrom vody.",
+    "Vlož zeleninu a var 25 minút.",
+    "Pridaj fazuľu, cesnak a krátko prevar."
+   ]
+  },
+  {
+   "key": "paradajkova_polievka",
+   "title": "Paradajková polievka s bazalkou",
+   "description": "Klasická polievka zo zrelých paradajok.",
+   "category": "soup",
+   "minutes": 35,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.7,
+   "likes": 115,
+   "ingredients": [
+    {
+     "food": "paradajky_konzerva",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "bazalka",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 400,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Cibuľu a cesnak orestuj na oleji.",
+    "Pridaj paradajky, cukor a vývar.",
+    "Var 20 minút na miernom ohni.",
+    "Rozmixuj a dochuť bazalkou."
+   ]
+  },
+  {
+   "key": "zemiakova_polievka_majoran",
+   "title": "Zemiaková polievka s majoránom",
+   "description": "Jednoduchá polievka s hubami.",
+   "category": "soup",
+   "minutes": 35,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.3,
+   "likes": 71,
+   "ingredients": [
+    {
+     "food": "zemiaky",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "sampinony",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "zeler",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "majoran",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 15,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Z masla a múky priprav svetlú zápražku.",
+    "Zalej 1,2 litrom vody a rozmiešaj.",
+    "Pridaj nakrájanú zeleninu a huby.",
+    "Var 25 minút a dochuť majoránom."
+   ]
+  },
+  {
+   "key": "cuketova_polievka",
+   "title": "Cuketová polievka s kôprom",
+   "description": "Ľahká letná polievka.",
+   "category": "soup",
+   "minutes": 25,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.7,
+   "likes": 150,
+   "ingredients": [
+    {
+     "food": "cuketa",
+     "amount": 700,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 800,
+     "unit": "ml"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 50,
+     "unit": "ml"
+    },
+    {
+     "food": "kopor",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cuketu a zemiaky nakrájaj na kocky.",
+    "Zalej vývarom a var 15 minút.",
+    "Rozmixuj a pridaj smotanu.",
+    "Dochuť čerstvým kôprom."
+   ]
+  },
+  {
+   "key": "hovadzi_vyvar_zelenina",
+   "title": "Hovädzia polievka so zeleninou",
+   "description": "Poctivá polievka s mäkkým mäsom.",
+   "category": "soup",
+   "minutes": 120,
+   "servings": 5,
+   "method": "boiled",
+   "rating": 4.0,
+   "likes": 141,
+   "ingredients": [
+    {
+     "food": "hovadzie_zadne",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "petrzlen_koren",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "zeler",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso zalej 2 litrami vody a priveď k varu.",
+    "Osoľ a ťahaj na miernom ohni 80 minút.",
+    "Pridaj zeleninu a zemiaky.",
+    "Var ešte 25 minút, mäso nakrájaj a vráť do polievky."
+   ]
+  },
+  {
+   "key": "spargl_karfiolova",
+   "title": "Karfiolová polievka",
+   "description": "Svetlá polievka s vajíčkom.",
+   "category": "soup",
+   "minutes": 25,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.6,
+   "likes": 36,
+   "ingredients": [
+    {
+     "food": "karfiol",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Karfiol rozober na ružičky a uvar v 1,2 l osolenej vody.",
+    "Z masla a múky priprav zápražku a zahusti ňou polievku.",
+    "Vajce rozšľahaj a pomaly vlej do vriacej polievky.",
+    "Posyp petržlenovou vňaťou."
+   ]
+  },
+  {
+   "key": "kuracie_prsia_na_pare",
+   "title": "Kuracie prsia na pare s ryžou",
+   "description": "Šetrne pripravené mäso s mrkvou.",
+   "category": "main",
+   "minutes": 30,
+   "servings": 2,
+   "method": "steamed",
+   "rating": 4.6,
+   "likes": 89,
+   "ingredients": [
+    {
+     "food": "kuracie_prsia",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "ryza",
+     "amount": 140,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Ryžu uvar podľa návodu.",
+    "Mäso osoľ a posyp tymianom.",
+    "Var na pare spolu s mrkvou asi 18 minút.",
+    "Pokvapkaj olejom a podávaj s ryžou."
+   ]
+  },
+  {
+   "key": "pecena_treska_zemiaky",
+   "title": "Pečená treska so zemiakmi",
+   "description": "Ľahká ryba s kôprom.",
+   "category": "main",
+   "minutes": 40,
+   "servings": 2,
+   "method": "baked",
+   "rating": 4.4,
+   "likes": 44,
+   "ingredients": [
+    {
+     "food": "treska",
+     "amount": 320,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "kopor",
+     "amount": 6,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zemiaky nakrájaj, osoľ a peč 25 minút pri 200 °C.",
+    "Rybu osuš, osoľ a pokvapkaj olejom.",
+    "Pridaj ju k zemiakom a peč ďalších 12 minút.",
+    "Posyp kôprom."
+   ]
+  },
+  {
+   "key": "losos_brokolica",
+   "title": "Losos s brokolicou a quinoou",
+   "description": "Ryba s prílohou bohatou na bielkoviny.",
+   "category": "main",
+   "minutes": 30,
+   "servings": 2,
+   "method": "baked",
+   "rating": 3.9,
+   "likes": 77,
+   "ingredients": [
+    {
+     "food": "losos",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "brokolica",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "quinoa",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Quinou prepláchni a uvar.",
+    "Lososa osoľ a peč 14 minút pri 190 °C.",
+    "Brokolicu var na pare 6 minút.",
+    "Podávaj spolu, pokvapkané olejom."
+   ]
+  },
+  {
+   "key": "morcacie_rizoto",
+   "title": "Morčacie rizoto s hráškom",
+   "description": "Krémové rizoto bez cibule.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.3,
+   "likes": 11,
+   "ingredients": [
+    {
+     "food": "morcacie_prsia",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "ryza",
+     "amount": 220,
+     "unit": "g"
+    },
+    {
+     "food": "hrasok",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "vyvar_kuraci",
+     "amount": 800,
+     "unit": "ml"
+    },
+    {
+     "food": "parmezan",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Mäso nakrájaj a orestuj na oleji.",
+    "Pridaj ryžu a mrkvu a krátko prehrej.",
+    "Postupne prilievaj teplý vývar a miešaj 18 minút.",
+    "Vmiešaj hrášok a parmezán."
+   ]
+  },
+  {
+   "key": "kuraci_perkelt",
+   "title": "Kurací perkelt s haluškami",
+   "description": "Paprikový perkelt podľa klasického receptu.",
+   "category": "main",
+   "minutes": 60,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 3.6,
+   "likes": 70,
+   "ingredients": [
+    {
+     "food": "kuracie_stehno",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 12,
+     "unit": "g"
+    },
+    {
+     "food": "paprika",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "paradajka",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "smotana_kysla",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "halusky",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Cibuľu orestuj dozlatista a pridaj mletú papriku.",
+    "Vlož mäso, zeleninu a trochu vody a dus 40 minút.",
+    "Smotanu zmiešaj s múkou a zahusti omáčku.",
+    "Podávaj s haluškami."
+   ]
+  },
+  {
+   "key": "bryndzove_halusky",
+   "title": "Bryndzové halušky so slaninou",
+   "description": "Slovenská klasika.",
+   "category": "main",
+   "minutes": 40,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.4,
+   "likes": 18,
+   "ingredients": [
+    {
+     "food": "zemiaky",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 350,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "bryndza",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "slanina",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zemiaky nastrúhaj najemno a zmiešaj s múkou, vajcom a soľou.",
+    "Halušky hádž cez sitko do vriacej vody.",
+    "Slaninu vyškvar dochrumkava.",
+    "Halušky zmiešaj s bryndzou a polej slaninou."
+   ]
+  },
+  {
+   "key": "bolonske_spagety",
+   "title": "Špagety bolognese",
+   "description": "Mäsová omáčka s paradajkami.",
+   "category": "main",
+   "minutes": 50,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 4.4,
+   "likes": 91,
+   "ingredients": [
+    {
+     "food": "cestoviny",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "hovadzie_mlete",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "paradajky_konzerva",
+     "amount": 500,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "paradajkovy_pretlak",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "parmezan",
+     "amount": 40,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cibuľu, mrkvu a cesnak orestuj na oleji.",
+    "Pridaj mäso a opekaj, kým nie je hnedé.",
+    "Vlej paradajky s pretlakom a dus 30 minút.",
+    "Podávaj so špagetami a parmezánom."
+   ]
+  },
+  {
+   "key": "cestoviny_kura_spenat",
+   "title": "Cestoviny s kuraťom a špenátom",
+   "description": "Rýchly obed s jemnou omáčkou.",
+   "category": "main",
+   "minutes": 25,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.3,
+   "likes": 51,
+   "ingredients": [
+    {
+     "food": "cestoviny",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "kuracie_prsia",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "spenat",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 120,
+     "unit": "ml"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cestoviny uvar podľa návodu.",
+    "Mäso nakrájaj a orestuj na oleji.",
+    "Pridaj špenát a smotanu a krátko povar.",
+    "Premiešaj s cestovinami."
+   ]
+  },
+  {
+   "key": "kralik_na_mrkve",
+   "title": "Králik na mrkve",
+   "description": "Jemné dusené mäso so zeleninou.",
+   "category": "main",
+   "minutes": 80,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 4.9,
+   "likes": 30,
+   "ingredients": [
+    {
+     "food": "kralik",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "petrzlen_koren",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "maslo",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 800,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso osoľ a krátko opeč na masle.",
+    "Pridaj zeleninu, tymian a podlej vodou.",
+    "Dus pod pokrievkou 60 minút.",
+    "Podávaj s varenými zemiakmi."
+   ]
+  },
+  {
+   "key": "telacie_na_hrasku",
+   "title": "Teľacie na hrášku",
+   "description": "Ľahké dusené teľacie.",
+   "category": "main",
+   "minutes": 60,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.4,
+   "likes": 176,
+   "ingredients": [
+    {
+     "food": "teleca",
+     "amount": 450,
+     "unit": "g"
+    },
+    {
+     "food": "hrasok",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "ryza",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso nakrájaj a opeč na masle.",
+    "Podlej vodou, osoľ a dus 40 minút.",
+    "Pridaj hrášok a jemne zahusti múkou.",
+    "Podávaj s ryžou."
+   ]
+  },
+  {
+   "key": "bravcova_panenka_bataty",
+   "title": "Bravčová panenka s batatmi",
+   "description": "Pečené mäso so sladkými zemiakmi.",
+   "category": "main",
+   "minutes": 45,
+   "servings": 3,
+   "method": "baked",
+   "rating": 4.7,
+   "likes": 124,
+   "ingredients": [
+    {
+     "food": "bravcova_panenka",
+     "amount": 450,
+     "unit": "g"
+    },
+    {
+     "food": "bataty",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Bataty nakrájaj, zmiešaj s polovicou oleja a peč 15 minút pri 200 °C.",
+    "Panenku opeč z každej strany.",
+    "Pridaj ju k batatom a dopeč 18 minút.",
+    "Pred krájaním nechaj 5 minút odpočinúť."
+   ]
+  },
+  {
+   "key": "rezen_kuraci_peceny",
+   "title": "Pečený kurací rezeň",
+   "description": "Chrumkavý rezeň z rúry bez vyprážania.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "baked",
+   "rating": 4.0,
+   "likes": 159,
+   "ingredients": [
+    {
+     "food": "kuracie_prsia",
+     "amount": 450,
+     "unit": "g"
+    },
+    {
+     "food": "corn_flakes",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 700,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Lupienky rozdrv a mäso naklep.",
+    "Obaľ vo vajci a lupienkoch.",
+    "Pokvapkaj olejom a peč 22 minút pri 200 °C.",
+    "Podávaj s varenými zemiakmi."
+   ]
+  },
+  {
+   "key": "vyprazany_rezen",
+   "title": "Vyprážaný bravčový rezeň",
+   "description": "Nedeľná klasika so zemiakovým šalátom.",
+   "category": "main",
+   "minutes": 60,
+   "servings": 4,
+   "method": "fried",
+   "rating": 4.2,
+   "likes": 78,
+   "ingredients": [
+    {
+     "food": "bravcove_kare",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "rozok",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 120,
+     "unit": "ml"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "majoneza",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "uhorky_kysle",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    }
+   ],
+   "steps": [
+    "Mäso naklep, osoľ a obaľ v trojobale.",
+    "Vyprážaj dozlatista z oboch strán.",
+    "Uvarené zemiaky nakrájaj a zmiešaj s majonézou, uhorkami a cibuľou.",
+    "Šalát nechaj vychladnúť a podávaj s rezňom."
+   ]
+  },
+  {
+   "key": "pecene_kura_zelenina",
+   "title": "Pečené kura na zelenine",
+   "description": "Jedno plech, minimum práce.",
+   "category": "main",
+   "minutes": 75,
+   "servings": 4,
+   "method": "baked",
+   "rating": 4.1,
+   "likes": 33,
+   "ingredients": [
+    {
+     "food": "kuracie_stehno",
+     "amount": 900,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "cuketa",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "tymian",
+     "amount": 3,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zeleninu nakrájaj na väčšie kusy a rozlož na plech.",
+    "Pokvapkaj olejom a osoľ.",
+    "Navrch polož stehná s tymianom.",
+    "Peč 60 minút pri 190 °C."
+   ]
+  },
+  {
+   "key": "hovadzi_gulas",
+   "title": "Hovädzí guláš s knedľou",
+   "description": "Hustý guláš s výraznou chuťou.",
+   "category": "main",
+   "minutes": 140,
+   "servings": 5,
+   "method": "stewed",
+   "rating": 4.1,
+   "likes": 26,
+   "ingredients": [
+    {
+     "food": "hovadzie_zadne",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 5,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "rasca",
+     "amount": 3,
+     "unit": "g"
+    },
+    {
+     "food": "chilli",
+     "amount": 1,
+     "unit": "g"
+    },
+    {
+     "food": "paradajkovy_pretlak",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 40,
+     "unit": "ml"
+    },
+    {
+     "food": "knedla",
+     "amount": 15,
+     "unit": "ks"
+    }
+   ],
+   "steps": [
+    "Cibuľu pomaly orestuj na oleji do zlatista.",
+    "Pridaj papriku, mäso, pretlak a korenie.",
+    "Podlej vodou a dus 2 hodiny.",
+    "Dochuť cesnakom a podávaj s knedľou."
+   ]
+  },
+  {
+   "key": "plnena_paprika",
+   "title": "Plnená paprika v paradajkovej omáčke",
+   "description": "Letné jedlo so sladkokyslou omáčkou.",
+   "category": "main",
+   "minutes": 80,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 3.9,
+   "likes": 33,
+   "ingredients": [
+    {
+     "food": "paprika",
+     "amount": 8,
+     "unit": "ks"
+    },
+    {
+     "food": "hovadzie_mlete",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "ryza",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "paradajkovy_pretlak",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "sol",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso zmiešaj s predvarenou ryžou, cibuľou a vajcom.",
+    "Naplň papriky a vlož do osolenej vody.",
+    "Pridaj pretlak a dus 45 minút.",
+    "Omáčku zahusti múkou a dochuť cukrom."
+   ]
+  },
+  {
+   "key": "rybie_file_cuketa",
+   "title": "Pstruh na bylinkách s cuketou",
+   "description": "Celá pečená ryba s ľahkou prílohou.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 2,
+   "method": "baked",
+   "rating": 3.9,
+   "likes": 113,
+   "ingredients": [
+    {
+     "food": "pstruh",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "cuketa",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Rybu osoľ a naplň bylinkami.",
+    "Cuketu nakrájaj na kolieska.",
+    "Peč spolu 22 minút pri 190 °C.",
+    "Podávaj s varenými zemiakmi."
+   ]
+  },
+  {
+   "key": "tofu_zelenina_ryza",
+   "title": "Tofu so zeleninou a ryžou",
+   "description": "Rýchla rastlinná panvica.",
+   "category": "main",
+   "minutes": 25,
+   "servings": 2,
+   "method": "stewed",
+   "rating": 4.2,
+   "likes": 67,
+   "ingredients": [
+    {
+     "food": "tofu",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "brokolica",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "ryza",
+     "amount": 140,
+     "unit": "g"
+    },
+    {
+     "food": "sojova_omacka",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "zazvor",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Ryžu uvar podľa návodu.",
+    "Tofu nakrájaj na kocky a opeč na oleji.",
+    "Pridaj zeleninu a zázvor a restuj 6 minút.",
+    "Dochuť sójovou omáčkou."
+   ]
+  },
+  {
+   "key": "cicerove_kari",
+   "title": "Cícerové karí s kokosovou chuťou",
+   "description": "Korenené vegetariánske jedlo.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 3.9,
+   "likes": 120,
+   "ingredients": [
+    {
+     "food": "cicer",
+     "amount": 480,
+     "unit": "g"
+    },
+    {
+     "food": "paradajky_konzerva",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "cesnak",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "zazvor",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "kurkuma",
+     "amount": 4,
+     "unit": "g"
+    },
+    {
+     "food": "chilli",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 150,
+     "unit": "ml"
+    },
+    {
+     "food": "ryza",
+     "amount": 280,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Cibuľu, cesnak a zázvor orestuj na oleji.",
+    "Pridaj korenie a paradajky a var 10 minút.",
+    "Vmiešaj cícer a smotanu a krátko povar.",
+    "Podávaj s ryžou."
+   ]
+  },
+  {
+   "key": "zapecene_cestoviny_brokolica",
+   "title": "Zapekané cestoviny s brokolicou",
+   "description": "Domáca klasika z rúry.",
+   "category": "main",
+   "minutes": 45,
+   "servings": 4,
+   "method": "baked",
+   "rating": 4.3,
+   "likes": 82,
+   "ingredients": [
+    {
+     "food": "cestoviny",
+     "amount": 350,
+     "unit": "g"
+    },
+    {
+     "food": "brokolica",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 300,
+     "unit": "ml"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "eidam",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cestoviny a brokolicu predvar.",
+    "Vajcia rozšľahaj s mliekom a soľou.",
+    "Zmiešaj a vlož do zapekacej misy.",
+    "Posyp syrom a peč 25 minút pri 190 °C."
+   ]
+  },
+  {
+   "key": "segedinsky_gulas",
+   "title": "Segedínsky guláš",
+   "description": "Bravčové s kyslou kapustou.",
+   "category": "main",
+   "minutes": 90,
+   "servings": 5,
+   "method": "stewed",
+   "rating": 3.9,
+   "likes": 80,
+   "ingredients": [
+    {
+     "food": "bravcove_kare",
+     "amount": 700,
+     "unit": "g"
+    },
+    {
+     "food": "kapusta_kysla",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "cibula",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 12,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_kysla",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 25,
+     "unit": "ml"
+    },
+    {
+     "food": "knedla",
+     "amount": 15,
+     "unit": "ks"
+    }
+   ],
+   "steps": [
+    "Cibuľu orestuj, pridaj papriku a mäso.",
+    "Podlej vodou a dus 45 minút.",
+    "Pridaj kapustu a dus ďalších 25 minút.",
+    "Zahusti smotanou s múkou."
+   ]
+  },
+  {
+   "key": "morcacie_gulky",
+   "title": "Morčacie guľky na mrkvovom pyré",
+   "description": "Mäkké guľky bez cibule a cesnaku.",
+   "category": "main",
+   "minutes": 40,
+   "servings": 3,
+   "method": "boiled",
+   "rating": 4.9,
+   "likes": 142,
+   "ingredients": [
+    {
+     "food": "morcacie_prsia",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "ovsene_vlocky",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 6,
+     "unit": "ks"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso pomeľ a zmiešaj s vajcom a vločkami.",
+    "Vytvaruj guľky a var ich 12 minút v osolenej vode.",
+    "Mrkvu a zemiaky uvar a rozmixuj s maslom.",
+    "Podávaj guľky na pyré."
+   ]
+  },
+  {
+   "key": "polenta_huby",
+   "title": "Polenta s dusenými hubami",
+   "description": "Krémová príloha aj hlavné jedlo.",
+   "category": "main",
+   "minutes": 30,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.3,
+   "likes": 164,
+   "ingredients": [
+    {
+     "food": "polenta",
+     "amount": 180,
+     "unit": "g"
+    },
+    {
+     "food": "sampinony",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "parmezan",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Huby nakrájaj a dus na masle s tymianom.",
+    "Kukuričnú krupicu vsyp do 900 ml vriacej vody.",
+    "Miešaj 8 minút do zhustnutia.",
+    "Vmiešaj parmezán a podávaj s hubami."
+   ]
+  },
+  {
+   "key": "kuracie_kuskus",
+   "title": "Kurací kuskus s cuketou",
+   "description": "Hotové za dvadsať minút.",
+   "category": "main",
+   "minutes": 20,
+   "servings": 2,
+   "method": "stewed",
+   "rating": 4.0,
+   "likes": 104,
+   "ingredients": [
+    {
+     "food": "kuracie_prsia",
+     "amount": 280,
+     "unit": "g"
+    },
+    {
+     "food": "kuskus",
+     "amount": 140,
+     "unit": "g"
+    },
+    {
+     "food": "cuketa",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Kuskus zalej vriacou vodou a prikry.",
+    "Mäso a zeleninu nakrájaj a orestuj.",
+    "Zmiešaj s nakypreným kuskusom.",
+    "Posyp petržlenovou vňaťou."
+   ]
+  },
+  {
+   "key": "tuniakove_cestoviny",
+   "title": "Tuniakové cestoviny s hráškom",
+   "description": "Jedlo zo zásob v špajze.",
+   "category": "main",
+   "minutes": 20,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.6,
+   "likes": 185,
+   "ingredients": [
+    {
+     "food": "cestoviny",
+     "amount": 180,
+     "unit": "g"
+    },
+    {
+     "food": "tuniak_konzerva",
+     "amount": 160,
+     "unit": "g"
+    },
+    {
+     "food": "hrasok",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cestoviny uvar, posledné 3 minúty pridaj hrášok.",
+    "Tuniaka nechaj odkvapkať.",
+    "Cestoviny zmiešaj s tuniakom a olejom.",
+    "Posyp petržlenovou vňaťou."
+   ]
+  },
+  {
+   "key": "lecso",
+   "title": "Lečo s vajcom",
+   "description": "Letné lečo zo zrelej zeleniny.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.7,
+   "likes": 84,
+   "ingredients": [
+    {
+     "food": "paprika",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "paradajka",
+     "amount": 5,
+     "unit": "ks"
+    },
+    {
+     "food": "cibula",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "vajce",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "klobasa",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 25,
+     "unit": "ml"
+    },
+    {
+     "food": "paprika_mleta",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cibuľu a klobásu orestuj na oleji.",
+    "Pridaj papriku a mletú papriku.",
+    "Vlož paradajky a dus 15 minút.",
+    "Vmiešaj rozšľahané vajcia a nechaj stuhnúť."
+   ]
+  },
+  {
+   "key": "fazulka_na_kopre",
+   "title": "Fazuľka na kôpre s vajcom",
+   "description": "Tradičná omáčka v ľahšej podobe.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "boiled",
+   "rating": 3.9,
+   "likes": 122,
+   "ingredients": [
+    {
+     "food": "fazulka",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 300,
+     "unit": "ml"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "kopor",
+     "amount": 12,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Fazuľku uvar v osolenej vode domäkka.",
+    "Z masla a múky priprav zápražku a zalej mliekom.",
+    "Pridaj fazuľku a kôpor.",
+    "Podávaj s vajcom natvrdo a zemiakmi."
+   ]
+  },
+  {
+   "key": "kapustove_fliacky",
+   "title": "Kapustové fliačky",
+   "description": "Lacné a sýte jedlo.",
+   "category": "main",
+   "minutes": 40,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 3.9,
+   "likes": 51,
+   "ingredients": [
+    {
+     "food": "cestoviny",
+     "amount": 350,
+     "unit": "g"
+    },
+    {
+     "food": "kapusta_biela",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 40,
+     "unit": "ml"
+    },
+    {
+     "food": "cierne_korenie",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Kapustu nastrúhaj a osoľ.",
+    "Na oleji skaramelizuj cukor a pridaj kapustu.",
+    "Dus 25 minút a okoreň.",
+    "Zmiešaj s uvarenými cestovinami."
+   ]
+  },
+  {
+   "key": "losos_v_papieri",
+   "title": "Losos v papieri s fenikelom",
+   "description": "Šťavnatá ryba bez prepaľovania.",
+   "category": "main",
+   "minutes": 30,
+   "servings": 2,
+   "method": "baked",
+   "rating": 3.7,
+   "likes": 79,
+   "ingredients": [
+    {
+     "food": "losos",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "fenikel",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "ryza_natural",
+     "amount": 130,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Fenikel a mrkvu nakrájaj na tenké plátky.",
+    "Polož na papier, navrch daj lososa a olej.",
+    "Zabaľ a peč 20 minút pri 190 °C.",
+    "Podávaj s ryžou natural."
+   ]
+  },
+  {
+   "key": "pizza_domaca",
+   "title": "Domáca pizza Margherita",
+   "description": "Tenké cesto s paradajkami a mozzarellou.",
+   "category": "main",
+   "minutes": 90,
+   "servings": 4,
+   "method": "baked",
+   "rating": 4.0,
+   "likes": 114,
+   "ingredients": [
+    {
+     "food": "muka_hladka",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 30,
+     "unit": "ml"
+    },
+    {
+     "food": "paradajky_konzerva",
+     "amount": 300,
+     "unit": "g"
+    },
+    {
+     "food": "mozzarella",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "bazalka",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "cesnak",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "sol",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Z múky, vody, droždia, oleja a soli vypracuj cesto a nechaj hodinu kysnúť.",
+    "Paradajky zmiešaj s cesnakom a soľou.",
+    "Cesto roztiahni, potri a oblož mozzarellou.",
+    "Peč 12 minút pri 250 °C a pridaj bazalku."
+   ]
+  },
+  {
+   "key": "hovadzie_dusene_mrkva",
+   "title": "Dusené hovädzie s mrkvou",
+   "description": "Pomaly dusené mäso bez ostrého korenia.",
+   "category": "main",
+   "minutes": 120,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 3.8,
+   "likes": 153,
+   "ingredients": [
+    {
+     "food": "hovadzie_zadne",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 6,
+     "unit": "ks"
+    },
+    {
+     "food": "petrzlen_koren",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 6,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso opeč na oleji zo všetkých strán.",
+    "Pridaj koreňovú zeleninu a podlej vodou.",
+    "Dus 100 minút domäkka.",
+    "Podávaj so zemiakmi."
+   ]
+  },
+  {
+   "key": "zeleninove_placky",
+   "title": "Cuketové placky z rúry",
+   "description": "Placky bez vyprážania.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "baked",
+   "rating": 4.2,
+   "likes": 18,
+   "ingredients": [
+    {
+     "food": "cuketa",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "ovsene_vlocky",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "eidam",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 10,
+     "unit": "ml"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cuketu nastrúhaj, osoľ a vytlač vodu.",
+    "Zmiešaj s vločkami, vajcami a syrom.",
+    "Na papieri vytvaruj placky a potri olejom.",
+    "Peč 22 minút pri 200 °C."
+   ]
+  },
+  {
+   "key": "kapor_peceny",
+   "title": "Pečený kapor s rascou",
+   "description": "Vianočná ryba v ľahšej verzii.",
+   "category": "main",
+   "minutes": 40,
+   "servings": 3,
+   "method": "baked",
+   "rating": 4.3,
+   "likes": 103,
+   "ingredients": [
+    {
+     "food": "kapor",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "rasca",
+     "amount": 3,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "zemiaky",
+     "amount": 600,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Porcie kapra osoľ a posyp rascou.",
+    "Polož na maslom vymastený plech.",
+    "Peč 25 minút pri 190 °C a polievaj šťavou.",
+    "Podávaj so zemiakmi."
+   ]
+  },
+  {
+   "key": "zemiakove_pyre",
+   "title": "Zemiakové pyré",
+   "description": "Hladká príloha.",
+   "category": "side",
+   "minutes": 25,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.1,
+   "likes": 9,
+   "ingredients": [
+    {
+     "food": "zemiaky",
+     "amount": 900,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 180,
+     "unit": "ml"
+    },
+    {
+     "food": "maslo",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zemiaky uvar v osolenej vode domäkka.",
+    "Zlej a hneď roztlač.",
+    "Prilej horúce mlieko a maslo.",
+    "Vyšľahaj dohladka."
+   ]
+  },
+  {
+   "key": "batatove_pyre",
+   "title": "Batátové pyré",
+   "description": "Prirodzene sladká príloha.",
+   "category": "side",
+   "minutes": 25,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.7,
+   "likes": 33,
+   "ingredients": [
+    {
+     "food": "bataty",
+     "amount": 800,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Bataty ošúp a nakrájaj.",
+    "Var 15 minút domäkka.",
+    "Zlej a rozmixuj s maslom.",
+    "Dochuť soľou."
+   ]
+  },
+  {
+   "key": "pecene_zemiaky_bylinky",
+   "title": "Pečené zemiaky s bylinkami",
+   "description": "Chrumkavé zemiaky z rúry.",
+   "category": "side",
+   "minutes": 45,
+   "servings": 4,
+   "method": "baked",
+   "rating": 4.0,
+   "likes": 176,
+   "ingredients": [
+    {
+     "food": "zemiaky",
+     "amount": 900,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 25,
+     "unit": "ml"
+    },
+    {
+     "food": "tymian",
+     "amount": 3,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zemiaky nakrájaj na mesiačiky.",
+    "Zmiešaj s olejom, tymianom a soľou.",
+    "Rozlož na plech v jednej vrstve.",
+    "Peč 35 minút pri 200 °C."
+   ]
+  },
+  {
+   "key": "uhorkovy_salat_jogurt",
+   "title": "Uhorkový šalát s jogurtom",
+   "description": "Osviežujúca príloha.",
+   "category": "side",
+   "minutes": 10,
+   "servings": 3,
+   "method": "raw",
+   "rating": 3.6,
+   "likes": 96,
+   "ingredients": [
+    {
+     "food": "uhorka",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "jogurt_biely",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "kopor",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Uhorku nastrúhaj na tenké plátky.",
+    "Osoľ a nechaj 5 minút odstáť.",
+    "Vytlač prebytočnú vodu.",
+    "Zmiešaj s jogurtom a kôprom."
+   ]
+  },
+  {
+   "key": "mrkvovy_salat",
+   "title": "Mrkvový šalát s jablkom",
+   "description": "Sladký šalát pre celú rodinu.",
+   "category": "side",
+   "minutes": 10,
+   "servings": 3,
+   "method": "raw",
+   "rating": 3.9,
+   "likes": 97,
+   "ingredients": [
+    {
+     "food": "mrkva",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "jablko",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "med",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "citron",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mrkvu a jablko nastrúhaj najemno.",
+    "Pokvapkaj citrónom, aby nezhnedli.",
+    "Vmiešaj med.",
+    "Nechaj krátko odležať."
+   ]
+  },
+  {
+   "key": "cviklovy_salat",
+   "title": "Cviklový šalát s fetou",
+   "description": "Pečená cvikla so syrom.",
+   "category": "side",
+   "minutes": 60,
+   "servings": 3,
+   "method": "baked",
+   "rating": 3.9,
+   "likes": 32,
+   "ingredients": [
+    {
+     "food": "repa_cervena",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "syr_feta",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "vlasske_orechy",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "rukola",
+     "amount": 40,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cviklu zabaľ do papiera a peč 50 minút pri 200 °C.",
+    "Ošúp a nakrájaj na kocky.",
+    "Zmiešaj s rukolou a olejom.",
+    "Posyp fetou a orechmi."
+   ]
+  },
+  {
+   "key": "quinoa_salat",
+   "title": "Quinoový šalát so zeleninou",
+   "description": "Dá sa pripraviť dopredu do krabičky.",
+   "category": "side",
+   "minutes": 25,
+   "servings": 3,
+   "method": "boiled",
+   "rating": 4.9,
+   "likes": 166,
+   "ingredients": [
+    {
+     "food": "quinoa",
+     "amount": 180,
+     "unit": "g"
+    },
+    {
+     "food": "uhorka",
+     "amount": 0.5,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "avokado",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Quinou uvar a nechaj vychladnúť.",
+    "Zeleninu a avokádo nakrájaj na kocky.",
+    "Všetko zmiešaj s olejom.",
+    "Dochuť soľou a petržlenovou vňaťou."
+   ]
+  },
+  {
+   "key": "grecky_salat",
+   "title": "Grécky šalát",
+   "description": "Paradajky, uhorka a feta.",
+   "category": "side",
+   "minutes": 12,
+   "servings": 2,
+   "method": "raw",
+   "rating": 4.1,
+   "likes": 20,
+   "ingredients": [
+    {
+     "food": "paradajka",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "uhorka",
+     "amount": 0.5,
+     "unit": "ks"
+    },
+    {
+     "food": "cibula",
+     "amount": 0.5,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "syr_feta",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Zeleninu nakrájaj na väčšie kusy.",
+    "Cibuľu nakrájaj na tenké kolieska.",
+    "Zmiešaj s olejom.",
+    "Navrch polož fetu."
+   ]
+  },
+  {
+   "key": "ryza_zeleninova",
+   "title": "Dusená ryža so zeleninou",
+   "description": "Farebná príloha k mäsu aj rybe.",
+   "category": "side",
+   "minutes": 30,
+   "servings": 4,
+   "method": "stewed",
+   "rating": 4.4,
+   "likes": 32,
+   "ingredients": [
+    {
+     "food": "ryza",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "hrasok",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "kukurica",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mrkvu nakrájaj na drobné kocky.",
+    "Ryžu krátko prehrej na oleji.",
+    "Pridaj zeleninu a 500 ml vody.",
+    "Dus pod pokrievkou 18 minút."
+   ]
+  },
+  {
+   "key": "caesar_salat",
+   "title": "Kurací Caesar šalát",
+   "description": "Šalát s cesnakovým dresingom.",
+   "category": "side",
+   "minutes": 25,
+   "servings": 2,
+   "method": "grilled",
+   "rating": 4.0,
+   "likes": 66,
+   "ingredients": [
+    {
+     "food": "kuracie_prsia",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "salat_hlavkovy",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "toastovy_chlieb",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "parmezan",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "majoneza",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "cesnak",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "horcica",
+     "amount": 8,
+     "unit": "g"
+    },
+    {
+     "food": "citron",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso osoľ a ugriluj.",
+    "Chlieb nakrájaj na kocky a opeč nasucho.",
+    "Z majonézy, cesnaku, horčice a citrónu zmiešaj dresing.",
+    "Šalát premiešaj a posyp parmezánom."
+   ]
+  },
+  {
+   "key": "varena_zelenina_maslo",
+   "title": "Zelenina na pare s maslom",
+   "description": "Najjednoduchšia teplá príloha.",
+   "category": "side",
+   "minutes": 15,
+   "servings": 3,
+   "method": "steamed",
+   "rating": 4.5,
+   "likes": 25,
+   "ingredients": [
+    {
+     "food": "brokolica",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "karfiol",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 15,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Zeleninu nakrájaj na rovnaké kusy.",
+    "Var na pare 9 minút.",
+    "Prelož do misy a pridaj maslo.",
+    "Jemne osoľ."
+   ]
+  },
+  {
+   "key": "bananovy_chlieb",
+   "title": "Banánový chlieb",
+   "description": "Vláčny koláč z prezretých banánov.",
+   "category": "snack",
+   "minutes": 65,
+   "servings": 8,
+   "method": "baked",
+   "rating": 4.4,
+   "likes": 24,
+   "ingredients": [
+    {
+     "food": "banan",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "muka_celozrnna",
+     "amount": 220,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 50,
+     "unit": "ml"
+    },
+    {
+     "food": "med",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "prasok_do_peciva",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Banány roztlač a zmiešaj s vajcami, olejom a medom.",
+    "Pridaj múku s práškom do pečiva a škoricou.",
+    "Vlej do formy vystlanej papierom.",
+    "Peč 50 minút pri 175 °C."
+   ]
+  },
+  {
+   "key": "ovsene_susienky",
+   "title": "Ovsené sušienky s hrozienkami",
+   "description": "Mäkké sušienky na desiatu.",
+   "category": "snack",
+   "minutes": 25,
+   "servings": 6,
+   "method": "baked",
+   "rating": 3.7,
+   "likes": 59,
+   "ingredients": [
+    {
+     "food": "ovsene_vlocky",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "banan",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "hrozienka",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "mandle",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Banány roztlač vidličkou.",
+    "Zmiešaj s vločkami a ostatnými surovinami.",
+    "Na papieri vytvaruj 12 sušienok.",
+    "Peč 16 minút pri 180 °C."
+   ]
+  },
+  {
+   "key": "hummus_mrkva",
+   "title": "Domáci hummus s mrkvou",
+   "description": "Cícerová nátierka so zeleninou.",
+   "category": "snack",
+   "minutes": 12,
+   "servings": 4,
+   "method": "raw",
+   "rating": 4.3,
+   "likes": 93,
+   "ingredients": [
+    {
+     "food": "cicer",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 30,
+     "unit": "ml"
+    },
+    {
+     "food": "cesnak",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "citron",
+     "amount": 20,
+     "unit": "g"
+    },
+    {
+     "food": "mrkva",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cícer nechaj odkvapkať.",
+    "Rozmixuj s olejom, cesnakom, citrónom a soľou.",
+    "Podľa potreby zrieď vodou.",
+    "Podávaj s hranolčekmi z mrkvy."
+   ]
+  },
+  {
+   "key": "smoothie_banan_ovos",
+   "title": "Banánovo-ovsené smoothie",
+   "description": "Tekutá desiata bez citrusov.",
+   "category": "snack",
+   "minutes": 5,
+   "servings": 1,
+   "method": "raw",
+   "rating": 4.8,
+   "likes": 26,
+   "ingredients": [
+    {
+     "food": "banan",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "ovsene_vlocky",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "ovseny_napoj",
+     "amount": 250,
+     "unit": "ml"
+    },
+    {
+     "food": "arasidove_maslo",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vločky namoč na 2 minúty v ovsenom nápoji.",
+    "Pridaj banán a arašidové maslo.",
+    "Rozmixuj dohladka.",
+    "Podávaj hneď."
+   ]
+  },
+  {
+   "key": "smoothie_spenat_hruska",
+   "title": "Zelené smoothie s hruškou",
+   "description": "Jemné smoothie bez kyslého ovocia.",
+   "category": "snack",
+   "minutes": 5,
+   "servings": 2,
+   "method": "raw",
+   "rating": 4.9,
+   "likes": 30,
+   "ingredients": [
+    {
+     "food": "hruska",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "spenat",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "mandlovy_napoj",
+     "amount": 350,
+     "unit": "ml"
+    },
+    {
+     "food": "chia",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Hrušky zbav jadrovníkov.",
+    "Všetko vlož do mixéra.",
+    "Mixuj minútu dohladka.",
+    "Nechaj 5 minút odstáť, aby chia napučala."
+   ]
+  },
+  {
+   "key": "tvaroh_ovocie",
+   "title": "Tvaroh s melónom",
+   "description": "Bielkovinová desiata.",
+   "category": "snack",
+   "minutes": 5,
+   "servings": 1,
+   "method": "raw",
+   "rating": 4.9,
+   "likes": 16,
+   "ingredients": [
+    {
+     "food": "tvaroh_nizkotucny",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "melon_cukrovy",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Melón nakrájaj na kocky.",
+    "Tvaroh rozmiešaj s medom.",
+    "Zmiešaj s melónom.",
+    "Podávaj vychladené."
+   ]
+  },
+  {
+   "key": "ryzove_cottage",
+   "title": "Chlieb s cottage a uhorkou",
+   "description": "Rýchla slaná desiata.",
+   "category": "snack",
+   "minutes": 5,
+   "servings": 1,
+   "method": "raw",
+   "rating": 3.9,
+   "likes": 137,
+   "ingredients": [
+    {
+     "food": "chlieb_celozrnny",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "syr_cottage",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "uhorka",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "kopor",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Chlieb natri syrom cottage.",
+    "Uhorku nakrájaj na tenké plátky.",
+    "Rozlož na chlieb.",
+    "Posyp kôprom."
+   ]
+  },
+  {
+   "key": "pecene_jablka",
+   "title": "Pečené jablká s orechmi",
+   "description": "Teplý olovrant so škoricou.",
+   "category": "snack",
+   "minutes": 35,
+   "servings": 4,
+   "method": "baked",
+   "rating": 4.3,
+   "likes": 163,
+   "ingredients": [
+    {
+     "food": "jablko",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "vlasske_orechy",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Jablkám vyrež jadrovníky.",
+    "Naplň ich orechmi, medom a škoricou.",
+    "Vlož do misy s trochou vody.",
+    "Peč 28 minút pri 180 °C."
+   ]
+  },
+  {
+   "key": "syrove_tycinky",
+   "title": "Syrové tyčinky",
+   "description": "Slané pečivo k filmu.",
+   "category": "snack",
+   "minutes": 35,
+   "servings": 6,
+   "method": "baked",
+   "rating": 4.3,
+   "likes": 88,
+   "ingredients": [
+    {
+     "food": "muka_hladka",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "eidam",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_kysla",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "rasca",
+     "amount": 4,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 4,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Suroviny spracuj na hladké cesto.",
+    "Nechaj 15 minút odpočinúť v chlade.",
+    "Rozvaľkaj, nakrájaj na pásiky a posyp rascou.",
+    "Peč 14 minút pri 190 °C."
+   ]
+  },
+  {
+   "key": "vajcova_natierka",
+   "title": "Vajíčková nátierka",
+   "description": "Klasika na čerstvý chlieb.",
+   "category": "snack",
+   "minutes": 15,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.5,
+   "likes": 98,
+   "ingredients": [
+    {
+     "food": "vajce",
+     "amount": 5,
+     "unit": "ks"
+    },
+    {
+     "food": "maslo",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "horcica",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "cibula_jarna",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "chlieb_psenicnorazny",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "sol",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vajcia uvar natvrdo a vychlaď.",
+    "Nastrúhaj a zmiešaj so zmäknutým maslom.",
+    "Pridaj horčicu a cibuľku.",
+    "Natri na chlieb."
+   ]
+  },
+  {
+   "key": "avokadova_miska",
+   "title": "Ryžová miska s avokádom",
+   "description": "Studená miska do práce.",
+   "category": "snack",
+   "minutes": 25,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.7,
+   "likes": 10,
+   "ingredients": [
+    {
+     "food": "ryza",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "avokado",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "uhorka",
+     "amount": 0.3,
+     "unit": "ks"
+    },
+    {
+     "food": "losos",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "sojova_omacka",
+     "amount": 10,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Ryžu uvar a nechaj vychladnúť.",
+    "Lososa krátko upeč a rozdeľ na kúsky.",
+    "Avokádo a uhorku nakrájaj.",
+    "Poskladaj do misky a pokvapkaj sójovou omáčkou."
+   ]
+  },
+  {
+   "key": "puding_domaci",
+   "title": "Domáci vanilkový puding",
+   "description": "Jemný dezert z mlieka.",
+   "category": "dessert",
+   "minutes": 15,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.3,
+   "likes": 9,
+   "ingredients": [
+    {
+     "food": "mlieko",
+     "amount": 600,
+     "unit": "ml"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 45,
+     "unit": "g"
+    },
+    {
+     "food": "vanilkovy_extrakt",
+     "amount": 5,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Časť mlieka rozšľahaj s vajcom a múkou.",
+    "Zvyšné mlieko priveď k varu s cukrom.",
+    "Za stáleho miešania vlej zmes a var 3 minúty.",
+    "Dochuť vanilkou a nechaj vychladnúť."
+   ]
+  },
+  {
+   "key": "ryzovy_nakyp",
+   "title": "Ryžový nákyp s broskyňami",
+   "description": "Obľúbený sladký obed.",
+   "category": "dessert",
+   "minutes": 60,
+   "servings": 5,
+   "method": "baked",
+   "rating": 4.3,
+   "likes": 125,
+   "ingredients": [
+    {
+     "food": "ryza",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "mlieko",
+     "amount": 800,
+     "unit": "ml"
+    },
+    {
+     "food": "vajce",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "cukor",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "broskyna",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "maslo",
+     "amount": 20,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Ryžu uvar v mlieku domäkka.",
+    "Vmiešaj žĺtky, cukor a maslo.",
+    "Pridaj sneh z bielkov a vrstvi s broskyňami.",
+    "Peč 35 minút pri 180 °C."
+   ]
+  },
+  {
+   "key": "zemlovka",
+   "title": "Žemľovka s jablkami",
+   "description": "Zapekaný dezert zo staršieho pečiva.",
+   "category": "dessert",
+   "minutes": 50,
+   "servings": 5,
+   "method": "baked",
+   "rating": 3.6,
+   "likes": 9,
+   "ingredients": [
+    {
+     "food": "rozok",
+     "amount": 6,
+     "unit": "ks"
+    },
+    {
+     "food": "jablko",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "mlieko",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "tvaroh_polotucny",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Rožky nakrájaj a namoč do mlieka s vajcami.",
+    "Vrstvi s nastrúhanými jablkami a tvarohom.",
+    "Každú vrstvu posyp cukrom a škoricou.",
+    "Peč 35 minút pri 180 °C."
+   ]
+  },
+  {
+   "key": "cokoladova_pena",
+   "title": "Čokoládová pena",
+   "description": "Intenzívny dezert na výnimočnú príležitosť.",
+   "category": "dessert",
+   "minutes": 25,
+   "servings": 4,
+   "method": "raw",
+   "rating": 4.0,
+   "likes": 131,
+   "ingredients": [
+    {
+     "food": "cokolada_horka",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "smotana_varenie",
+     "amount": 200,
+     "unit": "ml"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "cukor",
+     "amount": 25,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Čokoládu rozpusti nad parou.",
+    "Vmiešaj žĺtky a smotanu.",
+    "Bielky s cukrom vyšľahaj na sneh.",
+    "Zľahka spoj a nechaj 3 hodiny stuhnúť."
+   ]
+  },
+  {
+   "key": "brownies",
+   "title": "Brownies s orechmi",
+   "description": "Hutný čokoládový koláč.",
+   "category": "dessert",
+   "minutes": 45,
+   "servings": 9,
+   "method": "baked",
+   "rating": 4.8,
+   "likes": 171,
+   "ingredients": [
+    {
+     "food": "cokolada_horka",
+     "amount": 180,
+     "unit": "g"
+    },
+    {
+     "food": "maslo",
+     "amount": 120,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 3,
+     "unit": "ks"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "vlasske_orechy",
+     "amount": 60,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Čokoládu rozpusti s maslom.",
+    "Vajcia vyšľahaj s cukrom a prilej čokoládu.",
+    "Vmiešaj múku a orechy.",
+    "Peč 25 minút pri 175 °C."
+   ]
+  },
+  {
+   "key": "jogurtovy_kolac",
+   "title": "Jogurtový koláč s hruškami",
+   "description": "Ľahký hrnčekový koláč.",
+   "category": "dessert",
+   "minutes": 50,
+   "servings": 10,
+   "method": "baked",
+   "rating": 4.9,
+   "likes": 129,
+   "ingredients": [
+    {
+     "food": "jogurt_biely",
+     "amount": 200,
+     "unit": "g"
+    },
+    {
+     "food": "muka_hladka",
+     "amount": 260,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "repkovy_olej",
+     "amount": 70,
+     "unit": "ml"
+    },
+    {
+     "food": "hruska",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "prasok_do_peciva",
+     "amount": 12,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Vajcia vyšľahaj s cukrom.",
+    "Pridaj jogurt a olej.",
+    "Vmiešaj múku s práškom do pečiva.",
+    "Navrch polož hrušky a peč 35 minút pri 180 °C."
+   ]
+  },
+  {
+   "key": "tvarohove_gulky",
+   "title": "Tvarohové knedle s marhuľami",
+   "description": "Sladké knedle s ovocím.",
+   "category": "dessert",
+   "minutes": 40,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 3.7,
+   "likes": 95,
+   "ingredients": [
+    {
+     "food": "tvaroh_polotucny",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "krupica",
+     "amount": 150,
+     "unit": "g"
+    },
+    {
+     "food": "vajce",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "marhula",
+     "amount": 10,
+     "unit": "ks"
+    },
+    {
+     "food": "maslo",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 30,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Tvaroh zmiešaj s krupicou a vajcom a nechaj 15 minút odstáť.",
+    "Marhule obaľ cestom.",
+    "Var v osolenej vode 8 minút.",
+    "Polej maslom a posyp cukrom."
+   ]
+  },
+  {
+   "key": "chia_puding_mango",
+   "title": "Chia puding s malinami",
+   "description": "Studený dezert plný vlákniny.",
+   "category": "dessert",
+   "minutes": 10,
+   "servings": 2,
+   "method": "raw",
+   "rating": 4.8,
+   "likes": 164,
+   "ingredients": [
+    {
+     "food": "chia",
+     "amount": 40,
+     "unit": "g"
+    },
+    {
+     "food": "mandlovy_napoj",
+     "amount": 350,
+     "unit": "ml"
+    },
+    {
+     "food": "maliny",
+     "amount": 100,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 15,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Chia zmiešaj s mandľovým nápojom a medom.",
+    "Po 10 minútach znova premiešaj.",
+    "Nechaj v chladničke 4 hodiny.",
+    "Podávaj s malinami."
+   ]
+  },
+  {
+   "key": "piskotova_rolada",
+   "title": "Piškótový pohár s banánom",
+   "description": "Rýchly dezert bez pečenia.",
+   "category": "dessert",
+   "minutes": 15,
+   "servings": 3,
+   "method": "raw",
+   "rating": 3.8,
+   "likes": 134,
+   "ingredients": [
+    {
+     "food": "piskoty",
+     "amount": 18,
+     "unit": "ks"
+    },
+    {
+     "food": "jogurt_grecky",
+     "amount": 250,
+     "unit": "g"
+    },
+    {
+     "food": "banan",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "med",
+     "amount": 20,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Jogurt vyšľahaj s medom.",
+    "Banány nakrájaj na kolieska.",
+    "Do pohárov vrstvi piškóty, jogurt a banány.",
+    "Nechaj hodinu v chlade."
+   ]
+  },
+  {
+   "key": "harmancek_med",
+   "title": "Harmančekový čaj s medom",
+   "description": "Teplý nápoj na večer.",
+   "category": "drink",
+   "minutes": 8,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.8,
+   "likes": 73,
+   "ingredients": [
+    {
+     "food": "caj_harmancek",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "med",
+     "amount": 15,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Harmanček zalej vriacou vodou.",
+    "Prikry a lúhuj 6 minút.",
+    "Preceď do šálok.",
+    "Po miernom vychladnutí pridaj med."
+   ]
+  },
+  {
+   "key": "fenikel_rasca_caj",
+   "title": "Feniklový čaj s rascou",
+   "description": "Bylinkový nápoj bez kofeínu.",
+   "category": "drink",
+   "minutes": 12,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.7,
+   "likes": 56,
+   "ingredients": [
+    {
+     "food": "caj_feniklovy",
+     "amount": 500,
+     "unit": "ml"
+    },
+    {
+     "food": "rasca",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Fenikel a rascu zalej vriacou vodou.",
+    "Lúhuj pod pokrievkou 10 minút.",
+    "Preceď.",
+    "Pi teplý po dúškoch."
+   ]
+  },
+  {
+   "key": "zlate_mlieko",
+   "title": "Zlaté mlieko s kurkumou",
+   "description": "Teplý korenený nápoj.",
+   "category": "drink",
+   "minutes": 10,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.7,
+   "likes": 40,
+   "ingredients": [
+    {
+     "food": "mlieko",
+     "amount": 400,
+     "unit": "ml"
+    },
+    {
+     "food": "kurkuma",
+     "amount": 3,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    },
+    {
+     "food": "zazvor",
+     "amount": 5,
+     "unit": "g"
+    },
+    {
+     "food": "med",
+     "amount": 15,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mlieko zohrej s korením, nenechaj vrieť.",
+    "Ťahaj 5 minút na miernom ohni.",
+    "Preceď cez sitko.",
+    "Oslaď medom."
+   ]
+  },
+  {
+   "key": "citronova_limonada",
+   "title": "Domáca citrónová limonáda",
+   "description": "Letná perlivá limonáda s mätou.",
+   "category": "drink",
+   "minutes": 10,
+   "servings": 4,
+   "method": "raw",
+   "rating": 3.7,
+   "likes": 78,
+   "ingredients": [
+    {
+     "food": "citron",
+     "amount": 2,
+     "unit": "ks"
+    },
+    {
+     "food": "cukor",
+     "amount": 50,
+     "unit": "g"
+    },
+    {
+     "food": "mineralka_perliva",
+     "amount": 1000,
+     "unit": "ml"
+    },
+    {
+     "food": "mata",
+     "amount": 8,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Z citrónov vytlač šťavu.",
+    "Rozpusti v nej cukor.",
+    "Zalej perlivou vodou.",
+    "Pridaj lístky mäty."
+   ]
+  },
+  {
+   "key": "ovocna_voda",
+   "title": "Voda s uhorkou a melónom",
+   "description": "Jemne ochutená voda.",
+   "category": "drink",
+   "minutes": 5,
+   "servings": 4,
+   "method": "raw",
+   "rating": 4.2,
+   "likes": 15,
+   "ingredients": [
+    {
+     "food": "voda",
+     "amount": 1200,
+     "unit": "ml"
+    },
+    {
+     "food": "uhorka",
+     "amount": 0.3,
+     "unit": "ks"
+    },
+    {
+     "food": "melon_cerveny",
+     "amount": 150,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Uhorku a melón nakrájaj na plátky.",
+    "Zalej studenou vodou.",
+    "Nechaj hodinu v chladničke.",
+    "Preceď alebo podávaj s ovocím."
+   ]
+  },
+  {
+   "key": "horuca_cokolada",
+   "title": "Horúca čokoláda",
+   "description": "Hustý zimný nápoj.",
+   "category": "drink",
+   "minutes": 10,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.4,
+   "likes": 124,
+   "ingredients": [
+    {
+     "food": "mlieko_plnotucne",
+     "amount": 400,
+     "unit": "ml"
+    },
+    {
+     "food": "cokolada_horka",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "cukor",
+     "amount": 10,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mlieko zohrej tesne pod bod varu.",
+    "Vmiešaj nalámanú čokoládu.",
+    "Miešaj, kým sa nerozpustí.",
+    "Podľa chuti oslaď."
+   ]
+  },
+  {
+   "key": "bananove_mlieko",
+   "title": "Teplé banánové mlieko",
+   "description": "Upokojujúci nápoj na olovrant.",
+   "category": "drink",
+   "minutes": 7,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.4,
+   "likes": 33,
+   "ingredients": [
+    {
+     "food": "mlieko",
+     "amount": 400,
+     "unit": "ml"
+    },
+    {
+     "food": "banan",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "skorica",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Banán rozmixuj s mliekom.",
+    "Zmes zohrej na miernom ohni.",
+    "Nenechaj vrieť.",
+    "Posyp škoricou."
+   ]
+  },
+  {
+   "key": "morcaci_wrap",
+   "title": "Celozrnný chlieb s morčacím mäsom",
+   "description": "Studený obed do práce.",
+   "category": "snack",
+   "minutes": 15,
+   "servings": 2,
+   "method": "boiled",
+   "rating": 4.3,
+   "likes": 145,
+   "ingredients": [
+    {
+     "food": "chlieb_celozrnny",
+     "amount": 4,
+     "unit": "ks"
+    },
+    {
+     "food": "morcacie_prsia",
+     "amount": 160,
+     "unit": "g"
+    },
+    {
+     "food": "salat_hlavkovy",
+     "amount": 60,
+     "unit": "g"
+    },
+    {
+     "food": "tvaroh_polotucny",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "uhorka",
+     "amount": 80,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 1,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Mäso uvar v osolenej vode a nechaj vychladnúť.",
+    "Chlieb natri tvarohom.",
+    "Oblož šalátom, uhorkou a plátkami mäsa.",
+    "Prikry druhým krajcom a rozkroj."
+   ]
+  },
+  {
+   "key": "cicerovy_salat",
+   "title": "Cícerový šalát s cuketou",
+   "description": "Sýty studený šalát bez cibule.",
+   "category": "side",
+   "minutes": 15,
+   "servings": 3,
+   "method": "raw",
+   "rating": 4.0,
+   "likes": 138,
+   "ingredients": [
+    {
+     "food": "cicer",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "cuketa",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "paprika",
+     "amount": 1,
+     "unit": "ks"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 20,
+     "unit": "ml"
+    },
+    {
+     "food": "petrzlen_vnat",
+     "amount": 10,
+     "unit": "g"
+    },
+    {
+     "food": "sol",
+     "amount": 3,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Cuketu nakrájaj na tenké pásiky.",
+    "Cícer prepláchni a nechaj odkvapkať.",
+    "Zmiešaj so zeleninou a olejom.",
+    "Nechaj 10 minút odležať."
+   ]
+  },
+  {
+   "key": "pohankove_rizoto",
+   "title": "Pohánkové rizoto s tekvicou",
+   "description": "Bezlepkový obed z jedného hrnca.",
+   "category": "main",
+   "minutes": 35,
+   "servings": 3,
+   "method": "stewed",
+   "rating": 4.6,
+   "likes": 9,
+   "ingredients": [
+    {
+     "food": "pohanka",
+     "amount": 220,
+     "unit": "g"
+    },
+    {
+     "food": "tekvica",
+     "amount": 400,
+     "unit": "g"
+    },
+    {
+     "food": "vyvar_zeleninovy",
+     "amount": 700,
+     "unit": "ml"
+    },
+    {
+     "food": "parmezan",
+     "amount": 30,
+     "unit": "g"
+    },
+    {
+     "food": "olivovy_olej",
+     "amount": 15,
+     "unit": "ml"
+    },
+    {
+     "food": "tymian",
+     "amount": 2,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    "Tekvicu nakrájaj na kocky a krátko orestuj.",
+    "Pridaj pohánku a tymian.",
+    "Zalej vývarom a dus 20 minút.",
+    "Vmiešaj parmezán."
+   ]
+  },
+  {
+   "key": "jablkovy_kompot",
+   "title": "Jablkový kompót so škoricou",
+   "description": "Teplý aj studený dezert bez múky.",
+   "category": "dessert",
+   "minutes": 20,
+   "servings": 4,
+   "method": "boiled",
+   "rating": 4.9,
+   "likes": 37,
+   "ingredients": [
+    {
+     "food": "jablko",
+     "amount": 5,
+     "unit": "ks"
+    },
+    {
+     "food": "cukor",
+     "amount": 25,
+     "unit": "g"
+    },
+    {
+     "food": "skorica",
+     "amount": 2,
+     "unit": "g"
+    },
+    {
+     "food": "voda",
+     "amount": 500,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    "Jablká ošúp a nakrájaj.",
+    "Zalej vodou, pridaj cukor a škoricu.",
+    "Var 8 minút, kým nezmäknú.",
+    "Podávaj teplý alebo vychladený."
+   ]
+  }
+ ]
+}
