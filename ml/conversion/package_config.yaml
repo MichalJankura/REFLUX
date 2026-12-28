@@ -1,0 +1,24 @@
+# Facts that cannot be read from the model file itself.
+schema_version: 1
+model_id: food_classifier_v1
+model_version: 1.0.0
+model_name: Google AIY Vision Classifier Food V1 (MobileNet V1)
+framework: LiteRT
+task: image_classification
+input_format: RGB
+# The file takes raw 0-255 bytes; the first operator turns them into -1..1.
+normalization: inside_model
+output_type: classification
+# The graph ends with Softmax, so the app must not apply it again.
+output_activation: softmax
+top_k: 5
+preprocessing: {crop: none, crop_fraction: 1.0, resize: area_average}
+# reject_below was set on the tuning half of evaluation/results. uncertain_below
+# was 0.5 there and was raised to 0.6 by hand after a photo of two cats from the
+# same test pictures scored 0.50 in the app, so the figures for 0.6 are not from
+# untouched data. Being asked costs one tap, a wrong preselected dish may stay
+# in the diary unnoticed.
+thresholds: {uncertain_below: 0.6, reject_below: 0.2}
+license: Apache-2.0
+source: https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1/1
+labels_source: https://www.gstatic.com/aihub/tfhub/labelmaps/aiy_food_V1_labelmap.csv

@@ -52,6 +52,7 @@ abstract final class MealFactory {
       category: MealCategory.forTime(now),
       ingredients: withNewIds(meal.ingredients),
       source: MealSource.repeat,
+      recognition: () => null,
       notes: '',
       isDemo: false,
       createdAt: now,

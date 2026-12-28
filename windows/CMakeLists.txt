@@ -62,6 +62,10 @@ add_subdirectory(${FLUTTER_MANAGED_DIR})
 add_subdirectory("runner")
 
 
+# Recognition runs on the processor, so the GPU runtime of flutter_litert
+# (about 45 MB) is neither downloaded nor shipped.
+set(FLUTTER_LITERT_BUNDLE_DESKTOP_RUNTIME OFF)
+
 # Generated plugin build rules, which manage building the plugins and adding
 # them to the application.
 include(flutter/generated_plugins.cmake)

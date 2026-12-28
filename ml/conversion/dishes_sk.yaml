@@ -1,0 +1,205 @@
+# Slovak names for the model's classes, and which classes mean the same meal.
+#
+#   Slovak name: {is: [class names], foods: [food keys], recipe: recipe key}
+#
+# `is`      classes whose probabilities are added up. Only near-identical dishes.
+# `foods`   what the dish usually contains (keys from assets/seed/foods.csv).
+#           The app offers them as unconfirmed suggestions, never as a finding.
+# `recipe`  a recipe from assets/seed/recipes.json with the same dish.
+#
+# Classes that are not listed keep their original name.
+
+# --- Slovak and Central European ---
+Guláš: {is: [Goulash, Gulai], foods: [hovadzie_zadne, cibula, paprika_mleta, cesnak, rasca], recipe: hovadzi_gulas}
+Gulášová polievka: {is: [Gulyásleves], foods: [hovadzie_zadne, zemiaky, cibula, paprika_mleta, cesnak]}
+Bryndzové halušky: {is: [Bryndzové halušky, Halušky], foods: [halusky, bryndza, slanina], recipe: bryndzove_halusky}
+Strapačky: {is: [Strapačky], foods: [halusky, kapusta_kysla, slanina, cibula]}
+Svíčková na smotane: {is: [Svíčková], foods: [hovadzie_zadne, knedla, mrkva, zeler, smotana_varenie]}
+Knedľa: {is: [Knedle, Knödel], foods: [knedla]}
+Knedľa na pare: {is: [Dampfnudel, Germknödel], foods: [knedla, maslo, cukor]}
+Vyprážaný rezeň: {is: [Schnitzel, Escalope, Kotlet schabowy, Karađorđeva šnicla], foods: [bravcove_kare, vajce, muka_hladka, repkovy_olej], recipe: vyprazany_rezen}
+Cordon bleu: {is: [Cordon bleu], foods: [bravcove_kare, sunka, eidam, vajce, repkovy_olej]}
+Vyprážaný syr: {is: [Smažený sýr], foods: [vyprazany_syr, tatarska, hranolky]}
+Pirohy: {is: [Pierogi, Kalduny], foods: [bryndzove_pirohy, smotana_kysla, maslo]}
+Knedličky a taštičky: {is: [Dumpling, Jiaozi, Wonton, Shumai, Har gow, Khinkali, Manti], foods: []}
+Langoš: {is: [Lángos], foods: [muka_hladka, cesnak, kecup, eidam, repkovy_olej]}
+Trdelník: {is: [Trdelník, Kürtőskalács], foods: [muka_hladka, cukor, skorica, vlasske_orechy]}
+Štrúdľa: {is: [Strudel, Apple strudel, Zagorski Štrukli], foods: [strudla_jablkova]}
+Žemľovka: {is: [Žemlovka], foods: [rozok, jablko, mlieko, vajce, tvaroh_polotucny], recipe: zemlovka}
+Buchty: {is: [Buchteln], foods: [muka_hladka, dzem_marhulovy, maslo, mlieko]}
+Koláč z kysnutého cesta: {is: [Kolach], foods: [kolac_tvarohovy]}
+Šišky: {is: [Doughnut, Berliner, Pączki, Krofne, Boston cream doughnut, Maple bacon donut], foods: [muka_hladka, cukor, vajce, repkovy_olej]}
+Fánky: {is: [Angel wings, Beignet, Fried dough], foods: [muka_hladka, cukor, vajce, repkovy_olej]}
+Palacinky: {is: [Palatschinke, Crêpe], foods: [muka_hladka, mlieko, vajce, dzem_marhulovy]}
+Lievance: {is: [Pancake, Pannenkoek, Poffertjes, Syrniki], foods: [muka_hladka, mlieko, vajce]}
+Plnená paprika: {is: [Stuffed peppers, Punjena paprika], foods: [paprika, hovadzie_mlete, ryza, paradajkovy_pretlak], recipe: plnena_paprika}
+Plnená kapusta: {is: [Cabbage roll, Gołąbki, Sarma], foods: [kapusta_kysla, hovadzie_mlete, ryza, cibula]}
+Lečo: {is: [Lecsó, Pisto, Sataraš], foods: [paprika, paradajka, cibula, vajce], recipe: lecso}
+Ratatouille: {is: [Ratatouille], foods: [baklazan, cuketa, paprika, paradajka, cesnak]}
+Kurací paprikáš: {is: [Chicken paprikash], foods: [kuracie_prsia, cibula, paprika_mleta, smotana_varenie, halusky], recipe: kuraci_perkelt}
+Boršč: {is: [Borscht], foods: [repa_cervena, kapusta_biela, zemiaky, smotana_kysla]}
+Kapustová polievka: {is: [Cabbage soup, Shchi], foods: [kapusta_kysla, klobasa, sampinony, cibula], recipe: kapustnica}
+Kyslé polievky z kvásku: {is: [West Slavic fermented cereal soups], foods: []}
+Držková polievka: {is: [Tripe soup], foods: [cibula, cesnak, paprika_mleta]}
+Hrachová polievka: {is: [Pea soup], foods: [hrasok, cibula, cesnak]}
+Fazuľová polievka: {is: [Jókai bean soup, Pasulj, Senate bean soup, Bob chorba, Fasolada], foods: [fazula, klobasa, mrkva, cibula], recipe: fazulova_polievka}
+Rybacia polievka: {is: ["Fisherman's soup", Ukha], foods: [kapor, cibula, paprika_mleta]}
+Uhorková polievka: {is: [Cucumber soup, Tarator, Okroshka], foods: [uhorka, jogurt_biely, kopor]}
+Vývar s cestovinou: {is: [Macaroni soup, Consommé, Hochzeitssuppe, Caldo de pollo], foods: [vyvar_kuraci, cestoviny, mrkva], recipe: kuraci_vyvar_rezance}
+Cibuľová polievka: {is: [French onion soup], foods: [cibula, vyvar_zeleninovy, bageta, eidam]}
+Pórová polievka: {is: [Leek soup, Vichyssoise], foods: [por, zemiaky, smotana_varenie]}
+Minestrone: {is: [Minestrone], foods: [vyvar_zeleninovy, mrkva, fazula, cestoviny, paradajka]}
+Miso polievka: {is: [Miso soup], foods: [tofu, cibula_jarna, sojova_omacka]}
+Krémová polievka s morskými plodmi: {is: [Chowder, Clam chowder, Bisque], foods: [smotana_varenie, zemiaky]}
+Hovädzí Stroganov: {is: [Beef Stroganoff, Sausage Stroganoff], foods: [hovadzie_zadne, sampinony, cibula, smotana_kysla]}
+Klobása: {is: [Sausage, Kielbasa, Bratwurst, Debrecener, Andouille, Botifarra, Chistorra, Loukaniko, Medisterpølse, Merguez, Breakfast sausage], foods: [klobasa, horcica]}
+Párky: {is: [Prinskorv, Hot wiener], foods: [parky, horcica]}
+Jaternica a krvavnička: {is: [Black pudding, Caltaboș, Moronga, Boudin, Liver and onions], foods: [klobasa]}
+Sekaná a fašírka: {is: [Meatloaf, Frikadeller, Leberkäse, Pljeskavica, Pozharsky cutlet, Frikkadel], foods: [hovadzie_mlete, vajce, cibula, cesnak]}
+Mäsové guľky: {is: [Meatball, Köttbullar, Kofta], foods: [hovadzie_mlete, vajce, cibula]}
+Čevapčiči: {is: [Ćevapi, Mititei], foods: [hovadzie_mlete, cibula, cesnak]}
+Pečené bravčové koleno: {is: [Schweinshaxe, Rostbrätel, Suckling pig], foods: [bravcovy_bok, horcica, chren]}
+Tlačenka a huspenina: {is: [Aspic, Pork jelly, Pihtije], foods: [ocot, cibula]}
+Zavináče: {is: [Rollmops, Dressed herring], foods: [cibula, ocot, uhorky_kysle]}
+Zemiakové placky: {is: [Rösti, Boxty], foods: [zemiaky, cesnak, vajce, majoran, repkovy_olej]}
+Zemiakový šalát: {is: [Potato salad, Salată de boeuf], foods: [zemiaky, majoneza, uhorky_kysle, cibula]}
+Zemiaková kaša: {is: [Mashed potato, Champ, Colcannon], foods: [zemiaky, mlieko, maslo], recipe: zemiakove_pyre}
+Pečené zemiaky: {is: [Baked potato, Potato wedges, Home fries, "Potatoes O'Brien", Potato skins], foods: [zemiaky, olivovy_olej], recipe: pecene_zemiaky_bylinky}
+Zapečené zemiaky: {is: [Gratin dauphinois, Tartiflette, Funeral potatoes], foods: [zemiaky, smotana_varenie, eidam]}
+Zemiakové šúľance: {is: [Schupfnudel, Kopytka], foods: [zemiaky, muka_hladka]}
+Špecle: {is: [Spätzle], foods: [muka_hladka, vajce, maslo]}
+Lokša a placka: {is: [Boortsog, Piadina, Flammekueche], foods: [muka_hladka]}
+Medovník: {is: [Honey cake, Moravian spice cookies, Speculaas], foods: [med, muka_hladka, skorica]}
+Makovník a orechovník: {is: [Makowiec, Nut roll, Poppyseed muffin], foods: [muka_hladka, vlasske_orechy, cukor]}
+Bábovka: {is: [Gugelhupf, Bundt cake, Babka], foods: [muka_hladka, vajce, cukor, maslo]}
+Vianočka a pletenec: {is: [Challah, Zopf, Kalach, Paska, Kulich, Panettone, Cozonac, Tsoureki], foods: [muka_hladka, maslo, vajce, hrozienka]}
+Linecké a zákusky z orechov: {is: [Linzer torte, Bündner Nusstorte], foods: [muka_hladka, maslo, dzem_marhulovy]}
+Sacherova torta: {is: [Sachertorte], foods: [cokolada_horka, dzem_marhulovy, vajce, maslo]}
+Schwarzwaldská torta: {is: [Black Forest gateau], foods: [cokolada_horka, ceresne, smotana_varenie]}
+Kompót: {is: [Kompot, Tomato compote], foods: [slivka, cukor]}
+Kyslé uhorky: {is: [Pickled cucumber, Murături], foods: [uhorky_kysle]}
+Ražný chlieb: {is: [Rye bread], foods: [chlieb_psenicnorazny]}
+Obložené chleby: {is: [Smørrebrød, Smörgåstårta], foods: [chlieb_psenicnorazny, maslo, sunka, vajce]}
+Tatarák: {is: [Steak tartare], foods: [hovadzie_zadne, cibula, horcica, vajce]}
+
+# --- Pizza, pasta, rice ---
+Pizza: {is: [Neapolitan pizza, New York-style pizza, California-style pizza, New Haven-style pizza, Chicago-style pizza, Detroit-style pizza, St. Louis-style pizza, Quad City-style pizza, Sardenara], foods: [muka_hladka, paradajkovy_pretlak, mozzarella], recipe: pizza_domaca}
+Špagety: {is: [Spaghetti, Chicken riggies], foods: [cestoviny, paradajkovy_pretlak, hovadzie_mlete, cibula, cesnak, parmezan], recipe: bolonske_spagety}
+Špagety carbonara: {is: [Carbonara], foods: [cestoviny, slanina, vajce, parmezan, cierne_korenie]}
+Špagety s cesnakom a olejom: {is: [Spaghetti aglio e olio], foods: [cestoviny, cesnak, olivovy_olej, chilli]}
+Špagety s mušľami: {is: [Spaghetti alle vongole], foods: [cestoviny, cesnak, olivovy_olej, vino_biele]}
+Cestoviny: {is: [Garganelli, Malloreddus, Pizzoccheri, Passatelli, Pansotti], foods: [cestoviny]}
+Cestovinový šalát: {is: [Pasta salad, Macaroni salad], foods: [cestoviny, majoneza, kukurica]}
+Zapekané cestoviny: {is: [Pastitsio, Johnny Marzetti, Tetrazzini, American goulash, American chop suey, Hotdish, Tuna casserole], foods: [cestoviny, eidam, hovadzie_mlete], recipe: zapecene_cestoviny_brokolica}
+Makaróny so syrom: {is: [Macaroni and cheese], foods: [cestoviny, syrova_omacka]}
+Lasagne: {is: [Lasagne], foods: [cestoviny, hovadzie_mlete, paradajky_konzerva, mlieko, mozzarella]}
+Plnené cestoviny: {is: [Toasted ravioli, Maultasche], foods: [cestoviny]}
+Rizoto: {is: [Risotto, Pilaf], foods: [ryza, cibula, maslo, parmezan], recipe: morcacie_rizoto}
+Paella: {is: [Paella, Fideuà, Arròs negre], foods: [ryza, paprika, cesnak, olivovy_olej]}
+Ryža: {is: [White rice], foods: [ryza]}
+Smažená ryža: {is: [Fried rice, Yangzhou fried rice, Chahan, Arroz chaufa, Thai fried rice, American fried rice, Hokkien fried rice, Kimchi fried rice], foods: [ryza, vajce, sojova_omacka, hrasok, cibula_jarna]}
+Smažené rezance: {is: [Chow mein, Yakisoba, Lo mein, Shanghai fried noodles, Yaki udon, Char kway teow], foods: [cestoviny, sojova_omacka, mrkva, cibula_jarna]}
+Pad thai: {is: [Pad thai], foods: [arasidy, vajce, chilli, cibula_jarna]}
+Ramen a rezancová polievka: {is: [Ramen, Lamian, Beef noodle soup, Udon, Wonton noodles], foods: [cestoviny, vyvar_kuraci, vajce, sojova_omacka, cibula_jarna]}
+Pho: {is: [Pho, Bún bò Huế], foods: [vyvar_kuraci, hovadzie_zadne, cibula_jarna, chilli]}
+Ryžový nákyp: {is: [Rice pudding, Teurgoule, Kheer], foods: [ryza, mlieko, cukor, skorica], recipe: ryzovy_nakyp}
+
+# --- Meat, fish, eggs ---
+Vyprážané kura: {is: [Fried chicken, Crispy fried chicken, Chicken nugget, Chicken fingers, Hot chicken], foods: [kuracie_prsia, muka_hladka, vajce, repkovy_olej]}
+Kuracie krídla: {is: [Buffalo wing, Swiss wing], foods: [kuracie_stehno, chilli]}
+Kura na smotane s hubami: {is: [Chicken à la King, Chicken Divan, Fricasse], foods: [kuracie_prsia, sampinony, smotana_varenie]}
+Karí: {is: [Chicken curry, Mutton curry, Butter chicken, Japanese curry, Green curry, Red curry, Massaman curry, Phanaeng curry], foods: [kuracie_prsia, cibula, cesnak, zazvor, kurkuma, chilli]}
+Tandoori kura: {is: [Tandoori chicken], foods: [kuracie_stehno, jogurt_biely, chilli, cesnak]}
+Kura Kung Pao: {is: [Kung Pao chicken], foods: [kuracie_prsia, arasidy, chilli, sojova_omacka]}
+Mäso v sladkokyslej omáčke: {is: [Sweet and sour pork, Orange chicken, Sesame chicken], foods: [bravcove_kare, ananas, paprika, cukor, ocot]}
+Pečené hovädzie: {is: [Roast beef, London broil], foods: [hovadzie_zadne]}
+Steak: {is: [Delmonico steak, Steak Diane, Chicken fried steak, Carne asada], foods: [hovadzie_zadne, cierne_korenie]}
+Roštenka s cibuľou: {is: [Vanillerostbraten, Swiss steak, Salisbury steak], foods: [hovadzie_zadne, cibula]}
+Hovädzie po burgundsky: {is: [Beef bourguignon, Carbonade flamande], foods: [hovadzie_zadne, vino_cervene, cibula, sampinony, mrkva]}
+Dusené hovädzie: {is: [Sauerbraten, Tafelspitz, Ragout, Hachee, Oxtail stew], foods: [hovadzie_zadne, mrkva, cibula], recipe: hovadzie_dusene_mrkva}
+Ražniči a kebab: {is: [Shashlik, Shish taouk, Souvlaki, Kushikatsu, Yakitori, Satay, Espetada, Arrosticini], foods: [kuracie_prsia, cibula, paprika]}
+Gyros a döner: {is: [Gyro, Shawarma, Tantuni], foods: [kuracie_prsia, chlieb_psenicnorazny, cibula, paradajka, jogurt_grecky]}
+Kačica: {is: [Peking duck, Zhangcha duck], foods: []}
+Vyprážaná ryba: {is: [Fried fish, Fish slice], foods: [treska, muka_hladka, repkovy_olej, citron]}
+Marinovaný losos: {is: [Gravlax], foods: [losos, kopor, citron]}
+Krevety: {is: [Garlic butter shrimp, Scampi, Fried shrimp, White boiled shrimp], foods: [maslo, cesnak, citron]}
+Mušle s hranolkami: {is: [Moules-frites], foods: [hranolky, vino_biele, cesnak]}
+Šunka: {is: [Jamón, Jamón serrano, Jamón ibérico, Prosciutto, Prosciutto di Norcia, Stuffed ham], foods: [sunka]}
+Saláma: {is: [Salami, Pepperoni, Mortadella, Bologna sausage, Chorizo, Fuet, Landjäger, Lebanon bologna], foods: [klobasa]}
+Paštéta: {is: [Pâté, Liver pâté, Foie gras], foods: []}
+Omeleta: {is: [Omelette], foods: [vajce, maslo], recipe: vajickova_omeleta_spenat}
+Vajcia Benedikt: {is: [Eggs Benedict, Eggs Neptune, Eggs Sardou], foods: [vajce, sunka, maslo, kaiserka]}
+Plnené vajcia: {is: [Deviled egg], foods: [vajce, majoneza, horcica]}
+Šakšuka: {is: [Shakshouka, Menemen, Huevos rancheros], foods: [vajce, paradajky_konzerva, paprika, cibula, chilli]}
+Slaný koláč quiche: {is: [Quiche], foods: [muka_hladka, vajce, smotana_varenie, eidam]}
+Chilli con carne: {is: [Chili con carne, Cincinnati chili], foods: [hovadzie_mlete, fazula, paradajky_konzerva, chilli, cibula]}
+Musaka: {is: [Moussaka], foods: [baklazan, hovadzie_mlete, paradajky_konzerva, mlieko]}
+Baklažán s parmezánom: {is: [Parmigiana, Fried eggplant], foods: [baklazan, paradajkovy_pretlak, mozzarella, parmezan]}
+
+# --- Sandwiches, snacks, sides ---
+Hamburger: {is: [Hamburger, Cheeseburger, Buffalo burger, Chili burger, Jucy Lucy, Luther Burger, Ciabatta Bacon Cheeseburger, Patty melt, Patty], foods: [hamburger, kecup, horcica, cibula]}
+Vegetariánsky burger: {is: [Veggie burger], foods: [kaiserka, salat_hlavkovy, paradajka, cibula]}
+Hotdog: {is: [Hot dog, Chicago-style hot dog, Chili dog, Coney Island hot dog, Italian hot dog, Seattle-style hot dog, Sonoran hot dog, Cheese dog, Dodger Dog, Michigan hot dog, Bagel dog, Half-smoke], foods: [parky, rozok, horcica, kecup]}
+Sendvič: {is: [Sandwich, Club sandwich, Chicken sandwich, Ham and cheese sandwich, BLT, Submarine sandwich, Tuna fish sandwich, Breakfast sandwich, Steak sandwich, Roast beef sandwich, Bologna sandwich, Sausage sandwich, Dagwood sandwich], foods: [toastovy_chlieb, sunka, eidam, salat_hlavkovy, paradajka]}
+Zapečený syrový sendvič: {is: [Cheese sandwich, Melt sandwich, Cheese dream, Welsh rarebit, Monte Cristo sandwich, Reuben sandwich], foods: [toastovy_chlieb, eidam, maslo], recipe: sunkovy_toast_syr}
+Tortilla a wrap: {is: [Wrap, Burrito, Mission burrito, Breakfast burrito, Fajita, Chimichanga], foods: [kuracie_prsia, paprika, cibula, fazula]}
+Taco: {is: [Taco, Tostada], foods: [hovadzie_mlete, cibula, paradajka, chilli]}
+Quesadilla: {is: [Quesadilla], foods: [eidam, kuracie_prsia]}
+Enchilada: {is: [Enchilada], foods: [kuracie_prsia, eidam, paradajkovy_pretlak, chilli]}
+Nachos: {is: [Nachos, Totopo], foods: [chipsy, syrova_omacka, chilli]}
+Hranolky so syrom: {is: [Cheese fries, Carne asada fries], foods: [hranolky, syrova_omacka]}
+Cibuľové krúžky: {is: [Onion ring], foods: [cibula, muka_hladka, repkovy_olej]}
+Mozzarellové tyčinky: {is: [Mozzarella sticks], foods: [mozzarella, muka_hladka, repkovy_olej]}
+Krokety: {is: [Croquette, Korokke], foods: [zemiaky, muka_hladka, repkovy_olej]}
+Falafel: {is: [Falafel], foods: [cicer, cesnak, cibula, repkovy_olej]}
+Hummus: {is: [Hummus], foods: [hummus], recipe: hummus_mrkva}
+Kuskus: {is: [Couscous, Tajine], foods: [kuskus, mrkva, cuketa], recipe: kuracie_kuskus}
+Polenta: {is: [Polenta, Mămăligă, Kačamak], foods: [polenta, maslo]}
+Jarné závitky: {is: [Popiah, Gỏi cuốn, Chả giò], foods: [mrkva, kapusta_biela, sojova_omacka]}
+Samosa: {is: [Samosa], foods: [zemiaky, hrasok, chilli, repkovy_olej]}
+Suši: {is: [Sushi, Gimbap], foods: [ryza, losos, sojova_omacka, ocot]}
+Tempura: {is: [Tempura], foods: [muka_hladka, repkovy_olej]}
+Tofu na čínsky spôsob: {is: [Mapo doufu, Stinky tofu, Agedashi dōfu], foods: [tofu, chilli, sojova_omacka], recipe: tofu_zelenina_ryza}
+Plnený chlieb a slané pečivo: {is: [Pirozhki, Pirog, Börek, Banitsa, Empanada, Stromboli], foods: [muka_hladka]}
+
+# --- Salads ---
+Grécky šalát: {is: [Greek salad], foods: [paradajka, uhorka, cibula, syr_feta, olivovy_olej], recipe: grecky_salat}
+Miešaný šalát: {is: [Garden salad, Fattoush, Michigan salad, Seven-layer salad], foods: [salat_hlavkovy, paradajka, uhorka, paprika]}
+Šalát s kuraťom a vajcom: {is: [Cobb salad], foods: [salat_hlavkovy, kuracie_prsia, vajce, slanina, avokado]}
+Šalát Nicoise: {is: [Salade niçoise], foods: [tuniak_konzerva, vajce, fazulka, paradajka, zemiaky]}
+Caprese: {is: [Caprese salad], foods: [paradajka, mozzarella, bazalka, olivovy_olej]}
+Kapustový šalát: {is: [Coleslaw], foods: [kapusta_biela, mrkva, majoneza]}
+Tabbouleh: {is: [Tabbouleh], foods: [bulgur, petrzlen_vnat, paradajka, citron]}
+Uhorkový šalát s jogurtom: {is: [Cacık, Raita], foods: [uhorka, jogurt_biely, cesnak], recipe: uhorkovy_salat_jogurt}
+Kysnutá zelenina kimči: {is: [Kimchi], foods: [kapusta_kysla, chilli, cesnak]}
+
+# --- Sweet ---
+Vafle: {is: [Waffle, Stroopwafel], foods: [muka_hladka, vajce, cukor]}
+Francúzsky toast: {is: [French toast], foods: [toastovy_chlieb, vajce, mlieko, maslo]}
+Müsli: {is: [Muesli, Parfait], foods: [ovsene_vlocky, jogurt_biely, hrozienka], recipe: jogurt_granola_cucoriedky}
+Cheesecake: {is: [Cheesecake, Vatrushka], foods: [tvaroh_polotucny, susienky, vajce, cukor]}
+Jablkový koláč: {is: [Apple pie, Apple cake, Tarte Tatin, Apple crisp], foods: [jablko, muka_hladka, maslo, cukor, skorica]}
+Ovocný koláč: {is: [Blueberry pie, Cherry pie, Blackberry pie, Zwetschgenkuchen, Clafoutis, Cobbler, Tart, Rhubarb pie], foods: [muka_hladka, maslo, cukor]}
+Jahodový dezert: {is: [Shortcake, Eton mess], foods: [jahody, smotana_varenie, cukor]}
+Brownies: {is: [Chocolate brownie, Kladdkaka, Blondie], foods: [cokolada_horka, maslo, vajce, cukor], recipe: brownies}
+Čokoládová torta: {is: ["Devil's food cake", German chocolate cake, Dobos torte, Torta caprese, Mississippi mud pie, Petit gâteau], foods: [cokolada_horka, maslo, vajce, cukor]}
+Čokoládový puding: {is: [Chocolate pudding], foods: [puding_vanilkovy, kakao, mlieko]}
+Červená zamatová torta: {is: [Red velvet cake], foods: [kakao, tvaroh_polotucny, cukor]}
+Muffin a cupcake: {is: [Cupcake], foods: [muka_hladka, vajce, cukor, maslo]}
+Sušienky: {is: [Chocolate chip cookie, Butter cookie, Peanut butter cookie, Snickerdoodle, Ammonia cookie], foods: [susienky]}
+Škoricový slimák: {is: [Cinnamon roll, Chelsea bun], foods: [muka_hladka, skorica, cukor, maslo]}
+Pain au chocolat: {is: [Pain au chocolat], foods: [croissant, cokolada_horka]}
+Veterník a ekléry: {is: [Éclair, Profiterole, Croquembouche], foods: [muka_hladka, vajce, smotana_varenie, cokolada_horka]}
+Krémeš: {is: [Mille-feuille, Tompouce], foods: [puding_vanilkovy, muka_hladka, smotana_varenie]}
+Roláda: {is: [Swiss roll, Yule log, Arctic roll], foods: [piskoty, dzem_marhulovy]}
+Makrónky: {is: [Macaron], foods: [mandle, cukor, vajce]}
+Snehové pusinky: {is: [Meringue], foods: [vajce, cukor]}
+Karamelový krém: {is: [Crème caramel, Flan, Crème brûlée], foods: [vajce, mlieko, cukor]}
+Panna cotta: {is: [Panna cotta], foods: [smotana_varenie, cukor, vanilkovy_extrakt]}
+Zmrzlinový pohár: {is: [Sundae, Banana split, Knickerbocker glory], foods: [zmrzlina_vanilkova, cokolada_mliecna, smotana_varenie]}
+Mrazený jogurt: {is: [Frozen yogurt], foods: [jogurt_biely, cukor]}
+Churros: {is: [Churro, Funnel cake], foods: [muka_hladka, cukor, skorica, repkovy_olej]}
+Baklava: {is: [Baklava, Azerbaijani pakhlava], foods: [vlasske_orechy, med, maslo]}
+Želé: {is: [Jello salad, Grass jelly], foods: [cukor]}
+Trifle: {is: [Trifle], foods: [piskoty, puding_vanilkovy, jahody], recipe: piskotova_rolada}
+Ľadová drť: {is: [Shaved ice, Shave ice, Kakigōri], foods: [cukor]}

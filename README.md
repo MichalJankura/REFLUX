@@ -9,6 +9,7 @@ Aplikácia neurčuje diagnózu a nenahrádza lekára.
 
 - denník jedál s ingredienciami, fotografiou a nutričnými hodnotami
 - symptómy s intenzitou, trvaním, liekom a okolnosťami
+- skener, ktorý z fotografie navrhne názov jedla priamo v zariadení
 - domov, 10 grafov s filtrami a porovnaním období
 - databázu potravín a viac než 100 receptov
 - týždenný jedálniček s nákupným zoznamom
@@ -18,10 +19,12 @@ Aplikácia neurčuje diagnózu a nenahrádza lekára.
 
 Čo je zatiaľ ukážkové:
 
-- **Skener jedla** fotografiu neanalyzuje. Vracia pripravené scenáre a hovorí
-  to aj v aplikácii.
 - **Nutričné hodnoty** v databáze sú orientačné demonštračné údaje.
 - **Hodnotenia a počty páči sa mi** pri pribalených receptoch sú vymyslené.
+
+Skener pozná názvy jedál, nie zloženie ani hmotnosť. Prvý návrh bol v meraní
+správny asi v dvoch tretinách prípadov, pri tmavých a rozmazaných fotografiách
+oveľa menej. Podrobnosti sú v [docs/FOOD_RECOGNITION.md](docs/FOOD_RECOGNITION.md).
 
 ## Spustenie
 
@@ -75,10 +78,15 @@ flutter test integration_test/app_flow_test.dart -d windows
 flutter test integration_test/screens_test.dart -d windows
 ```
 
+```powershell
+flutter test integration_test/scanner_flow_test.dart -d windows
+```
+
 `app_flow_test` prejde prvé spustenie, zápis, reštart a export so skutočným
 súborom databázy. `screens_test` otvorí všetky obrazovky v štyroch režimoch
-a uloží snímky do `build/screens`. Na telefóne alebo emulátore spustíš prvý z nich s `-d <id zariadenia>`.
-Oba pracujú v dočasnom priečinku
+a uloží snímky do `build/screens`. `scanner_flow_test`
+prejde skener so skutočným modelom. Na telefóne alebo emulátore spustíš prvý
+z nich s `-d <id zariadenia>`. Všetky pracujú v dočasnom priečinku
 a záznamov v nainštalovanej aplikácii sa nedotknú.
 
 Po zmene tabuliek v `lib/data/database` treba znova vygenerovať kód:
@@ -87,4 +95,5 @@ Po zmene tabuliek v `lib/data/database` treba znova vygenerovať kód:
 dart run build_runner build
 ```
 
-Ďalšie podrobnosti sú v [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+Ďalšie podrobnosti sú v [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), príprava
+modelu v [ml/README.md](ml/README.md).

@@ -1,0 +1,9 @@
+# Python 3.12. Tested on Windows 11.
+ai-edge-litert==2.5.0
+numpy==2.5.5
+pillow==13.0.0
+pyyaml==6.0.5
+# Only for the Food-101 measurement.
+pyarrow==27.0.0
+# Only for training, export and quantisation of an own model.
+tensorflow==2.22.1

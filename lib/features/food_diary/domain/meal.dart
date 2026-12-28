@@ -2,6 +2,7 @@ import '../../../core/l10n/tr.dart';
 import '../../../shared/models/food_enums.dart';
 import '../../../shared/models/ingredient.dart';
 import '../../../shared/models/nutrition.dart';
+import 'meal_recognition.dart';
 
 /// Subjective size of the portion; the weight comes from the ingredients.
 enum PortionSize {
@@ -34,6 +35,7 @@ class Meal {
     this.notes = '',
     this.recipeId,
     this.source = MealSource.manual,
+    this.recognition,
     this.isDemo = false,
   });
 
@@ -50,6 +52,9 @@ class Meal {
   final String notes;
   final String? recipeId;
   final MealSource source;
+
+  /// Set when the name was suggested from the photo.
+  final MealRecognition? recognition;
   final bool isDemo;
   final DateTime createdAt;
   final DateTime updatedAt;
@@ -67,6 +72,7 @@ class Meal {
     String? Function()? photoPath,
     String? notes,
     MealSource? source,
+    MealRecognition? Function()? recognition,
     bool? isDemo,
     DateTime? createdAt,
     DateTime? updatedAt,
@@ -84,6 +90,7 @@ class Meal {
         notes: notes ?? this.notes,
         recipeId: recipeId,
         source: source ?? this.source,
+        recognition: recognition == null ? this.recognition : recognition(),
         isDemo: isDemo ?? this.isDemo,
         createdAt: createdAt ?? this.createdAt,
         updatedAt: updatedAt ?? this.updatedAt,

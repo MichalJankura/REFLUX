@@ -14,10 +14,18 @@ String amountText(Ingredient i) =>
 
 /// Editable list of ingredients shared by meals, recipes and plans.
 class IngredientListEditor extends ConsumerWidget {
-  const IngredientListEditor({required this.ingredients, required this.onChanged, super.key});
+  const IngredientListEditor({
+    required this.ingredients,
+    required this.onChanged,
+    this.canBeUncertain = false,
+    super.key,
+  });
 
   final List<Ingredient> ingredients;
   final ValueChanged<List<Ingredient>> onChanged;
+
+  /// Lets the user say they are not sure an item was in the dish.
+  final bool canBeUncertain;
 
   void _replace(Ingredient old, Ingredient value) =>
       onChanged([for (final i in ingredients) i.id == old.id ? value : i]);
@@ -27,7 +35,12 @@ class IngredientListEditor extends ConsumerWidget {
     final foods = ref.watch(foodByIdProvider);
 
     Future<void> editAmount(Ingredient i) async {
-      final result = await showAmountSheet(context, food: foods[i.foodId], ingredient: i);
+      final result = await showAmountSheet(
+        context,
+        food: foods[i.foodId],
+        ingredient: i,
+        canBeUncertain: canBeUncertain,
+      );
       if (result != null) _replace(i, result);
     }
 
@@ -45,6 +58,7 @@ class IngredientListEditor extends ConsumerWidget {
             padding: const EdgeInsets.symmetric(horizontal: Space.xs, vertical: 6),
             title: i.name,
             subtitle: [
+              if (i.isUncertain) tr('neisté'),
               amountText(i),
               if (i.nutrition[Nutrient.kcal] case final kcal?)
                 '${Fmt.number(kcal, decimals: 0)} kcal'
@@ -55,6 +69,12 @@ class IngredientListEditor extends ConsumerWidget {
             trailing: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
+                if (i.isUncertain)
+                  AppIconButton(
+                    icon: Icons.check_rounded,
+                    tooltip: tr('Potvrdiť {n}', {'n': i.name}),
+                    onPressed: () => _replace(i, i.copyWith(isUncertain: false)),
+                  ),
                 AppIconButton(
                   icon: Icons.swap_horiz_rounded,
                   tooltip: tr('Nahradiť inou potravinou'),

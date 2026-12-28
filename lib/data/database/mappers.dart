@@ -68,6 +68,7 @@ Map<String, Expression> ingredientColumns(
       'traits': Variable(encodeEnums(i.traits)),
       'traits_known': Variable(i.traitsKnown),
       'allergens': Variable(encodeEnums(i.allergens)),
+      'is_uncertain': Variable(i.isUncertain),
       'kcal': Variable(i.nutrition[Nutrient.kcal]),
       'protein': Variable(i.nutrition[Nutrient.protein]),
       'carbs': Variable(i.nutrition[Nutrient.carbs]),
@@ -89,6 +90,7 @@ Ingredient _ingredient({
   required String traits,
   required bool traitsKnown,
   required String allergens,
+  required bool isUncertain,
   required Nutrition nutrition,
 }) =>
     Ingredient(
@@ -101,6 +103,7 @@ Ingredient _ingredient({
       traits: decodeEnums(FoodTrait.values, traits),
       traitsKnown: traitsKnown,
       allergens: decodeEnums(Allergen.values, allergens),
+      isUncertain: isUncertain,
       nutrition: nutrition,
     );
 
@@ -115,6 +118,7 @@ extension MealIngredientRowX on MealIngredientRow {
         traits: traits,
         traitsKnown: traitsKnown,
         allergens: allergens,
+        isUncertain: isUncertain,
         nutrition: nutritionFrom(
           kcal: kcal,
           protein: protein,
@@ -140,6 +144,7 @@ extension RecipeIngredientRowX on RecipeIngredientRow {
         traits: traits,
         traitsKnown: traitsKnown,
         allergens: allergens,
+        isUncertain: isUncertain,
         nutrition: nutritionFrom(
           kcal: kcal,
           protein: protein,
@@ -165,6 +170,7 @@ extension PlannedMealIngredientRowX on PlannedMealIngredientRow {
         traits: traits,
         traitsKnown: traitsKnown,
         allergens: allergens,
+        isUncertain: isUncertain,
         nutrition: nutritionFrom(
           kcal: kcal,
           protein: protein,

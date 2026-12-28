@@ -1,0 +1,128 @@
+{
+ "model_sha256": "03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650",
+ "cases": [
+  {
+   "crop": "none",
+   "crop_fraction": 1.0,
+   "input_sha256": "90f4107b7c7825735b9120fa47bd74be77c71361012e87dd99a53021cb7b6c7a",
+   "first_pixels": [
+    154,
+    106,
+    89,
+    150,
+    98,
+    74,
+    141,
+    91,
+    86,
+    148,
+    91,
+    88
+   ],
+   "top": [
+    {
+     "id": "bento",
+     "confidence": 0.460938
+    },
+    {
+     "id": "fortune_cookie",
+     "confidence": 0.0625
+    },
+    {
+     "id": "jelly_bean",
+     "confidence": 0.035156
+    },
+    {
+     "id": "wrap",
+     "confidence": 0.023438
+    },
+    {
+     "id": "onigiri",
+     "confidence": 0.023438
+    }
+   ]
+  },
+  {
+   "crop": "center",
+   "crop_fraction": 1.0,
+   "input_sha256": "1ef8e4505c2954991d2d0492f745648172f8655d493e274af07afb570075c31e",
+   "first_pixels": [
+    130,
+    100,
+    88,
+    141,
+    100,
+    82,
+    148,
+    104,
+    80,
+    141,
+    107,
+    82
+   ],
+   "top": [
+    {
+     "id": "bento",
+     "confidence": 0.101562
+    },
+    {
+     "id": "kompot",
+     "confidence": 0.089844
+    },
+    {
+     "id": "fortune_cookie",
+     "confidence": 0.058594
+    },
+    {
+     "id": "fried_rice",
+     "confidence": 0.054688
+    },
+    {
+     "id": "minestrone",
+     "confidence": 0.042969
+    }
+   ]
+  },
+  {
+   "crop": "center",
+   "crop_fraction": 0.875,
+   "input_sha256": "39d9f2c735fe58e3b1f5f1b4c273ffe183b79f031bc5ed444bcb4be8f23e58a2",
+   "first_pixels": [
+    130,
+    98,
+    72,
+    128,
+    102,
+    71,
+    144,
+    115,
+    85,
+    148,
+    112,
+    89
+   ],
+   "top": [
+    {
+     "id": "wrap",
+     "confidence": 0.105469
+    },
+    {
+     "id": "fortune_cookie",
+     "confidence": 0.09375
+    },
+    {
+     "id": "fried_rice",
+     "confidence": 0.058594
+    },
+    {
+     "id": "minestrone",
+     "confidence": 0.035156
+    },
+    {
+     "id": "bento",
+     "confidence": 0.035156
+    }
+   ]
+  }
+ ]
+}

@@ -4,318 +4,338 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/app_providers.dart';
 import '../../../app/navigation.dart';
-import '../../../core/errors/app_exception.dart';
 import '../../../core/l10n/tr.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/widgets.dart';
-import '../../../shared/models/ingredient.dart';
-import '../../../shared/widgets/ingredient_list_editor.dart';
-import '../../../shared/widgets/nutrition_panel.dart';
 import '../../../shared/widgets/photo.dart';
 import '../../food_diary/domain/meal.dart';
-import '../../food_diary/domain/meal_factory.dart';
-import '../../food_intelligence/presentation/assessment_panel.dart';
-import '../domain/food_image_analyzer.dart';
-import '../domain/ingredient_matcher.dart';
+import '../domain/food_recognition.dart';
+import 'scan_controller.dart';
+import 'scan_steps.dart';
 
-sealed class _Step {
-  const _Step();
-}
+final _cameraAvailableProvider = FutureProvider.autoDispose<bool>(
+  (ref) => ref.watch(photoPickerProvider).isCameraAvailable(),
+);
 
-class _Idle extends _Step {
-  const _Idle();
-}
-
-class _Analyzing extends _Step {
-  const _Analyzing(this.photo);
-  final String photo;
-}
-
-class _Failed extends _Step {
-  const _Failed(this.photo, this.error);
-  final String photo;
-  final Object error;
-}
-
-class _Review extends _Step {
-  const _Review(this.photo, this.result, this.candidate, this.ingredients);
-  final String photo;
-  final FoodAnalysisResult result;
-  final DishCandidate candidate;
-  final List<Ingredient> ingredients;
-}
-
-class ScannerScreen extends ConsumerStatefulWidget {
+/// Takes a photo through recognition to the diary, one decision at a time.
+class ScannerScreen extends ConsumerWidget {
   const ScannerScreen({super.key});
 
   @override
-  ConsumerState<ScannerScreen> createState() => _ScannerScreenState();
+  Widget build(BuildContext context, WidgetRef ref) {
+    final state = ref.watch(scanControllerProvider);
+    final controller = ref.read(scanControllerProvider.notifier);
+    return PopScope(
+      canPop: state.step == ScanStep.home,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) controller.back();
+      },
+      child: AppPage(
+        // A new step starts at the top.
+        key: ValueKey(state.step),
+        title: switch (state.step) {
+          ScanStep.home => tr('Skener jedla'),
+          ScanStep.preview => tr('Tvoja fotografia'),
+          ScanStep.analysis => tr('Rozpoznávanie'),
+          ScanStep.dish => tr('Čo je na fotografii?'),
+          ScanStep.ingredients => tr('Zloženie'),
+          ScanStep.profile => tr('Hodnoty a reflux'),
+          ScanStep.save => tr('Zápis do denníka'),
+        },
+        actions: [
+          if (state.step.index > ScanStep.analysis.index)
+            AppIconButton(
+              icon: Icons.close_rounded,
+              tooltip: tr('Zahodiť skenovanie'),
+              onPressed: () => _confirmDiscard(context, controller),
+            ),
+        ],
+        bottomBar: switch (state.step) {
+          ScanStep.dish ||
+          ScanStep.ingredients ||
+          ScanStep.profile ||
+          ScanStep.save =>
+            const ScanStepBar(),
+          _ => null,
+        },
+        children: switch (state.step) {
+          ScanStep.home => const [_Home()],
+          ScanStep.preview => [_Centered(child: _Preview(state.photo!))],
+          ScanStep.analysis => [_Centered(child: _Analysis(state))],
+          ScanStep.dish => const [DishStep()],
+          ScanStep.ingredients => const [IngredientsStep()],
+          ScanStep.profile => const [ProfileStep()],
+          ScanStep.save => const [SaveStep()],
+        },
+      ),
+    );
+  }
+
+  static Future<void> _confirmDiscard(BuildContext context, ScanController controller) async {
+    final confirmed = await confirmDialog(
+      context,
+      title: tr('Zahodiť skenovanie?'),
+      message: tr('Fotografia a doplnené údaje sa vymažú.'),
+      confirmLabel: tr('Zahodiť'),
+      destructive: true,
+    );
+    if (confirmed) controller.discard();
+  }
 }
 
-class _ScannerScreenState extends ConsumerState<ScannerScreen> {
-  _Step _step = const _Idle();
-  final _name = TextEditingController();
-  bool _saving = false;
+class _Centered extends StatelessWidget {
+  const _Centered({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Center(
+        child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 560), child: child),
+      );
+}
+
+class _Home extends ConsumerStatefulWidget {
+  const _Home();
+
+  @override
+  ConsumerState<_Home> createState() => _HomeState();
+}
+
+class _HomeState extends ConsumerState<_Home> {
   bool _choosing = false;
 
-  @override
-  void dispose() {
-    _name.dispose();
-    super.dispose();
-  }
-
-  Future<void> _start() async {
+  Future<void> _choose({required bool fromCamera}) async {
     setState(() => _choosing = true);
-    final photo = await choosePhoto(context, ref);
+    final photo = await importPhoto(context, ref, fromCamera: fromCamera);
     if (!mounted) return;
     setState(() => _choosing = false);
-    if (photo != null) await _analyze(photo);
-  }
-
-  Future<void> _analyze(String photo) async {
-    setState(() => _step = _Analyzing(photo));
-    try {
-      final file = ref.read(photoStorageProvider).resolve(photo);
-      if (file == null) throw const StorageException('Fotografia sa nenašla.');
-      final result = await ref.read(foodImageAnalyzerProvider).analyze(file.path);
-      if (!mounted) return;
-      // A cancelled or replaced analysis must not overwrite the current step.
-      if (_step case _Analyzing(photo: final current) when current == photo) {
-        if (result.candidates.isEmpty) {
-          throw const AppException('Na fotografii sa nepodarilo rozpoznať jedlo.');
-        }
-        _choose(photo, result, result.candidates.first);
-      }
-    } catch (e) {
-      if (mounted) setState(() => _step = _Failed(photo, e));
-    }
-  }
-
-  void _choose(String photo, FoodAnalysisResult result, DishCandidate candidate) {
-    final foods = ref.read(foodsProvider).value ?? const [];
-    _name.text = candidate.name;
-    setState(() => _step = _Review(photo, result, candidate, [
-          for (final d in candidate.ingredients) IngredientMatcher.toIngredient(d, foods),
-        ]));
-  }
-
-  Future<void> _discard(String photo) async {
-    setState(() => _step = const _Idle());
-    await ref.read(photoStorageProvider).delete(photo);
-  }
-
-  Meal _meal(_Review r) => MealFactory.blank().copyWith(
-        name: _name.text.trim().isEmpty ? r.candidate.name : _name.text.trim(),
-        ingredients: r.ingredients,
-        photoPath: () => r.photo,
-        preparationMethod: () => r.candidate.preparation,
-        source: MealSource.scanner,
-      );
-
-  Future<void> _save(_Review r) async {
-    setState(() => _saving = true);
-    final meal = _meal(r);
-    final ok = await runWithFeedback(
-      () => ref.read(mealRepositoryProvider).saveMeal(meal),
-      success: tr('Jedlo je zapísané v denníku.'),
-    );
-    if (!mounted) return;
-    setState(() {
-      _saving = false;
-      if (ok) _step = const _Idle();
-    });
-    if (ok) context.push(Routes.meal(meal.id));
-  }
-
-  Future<void> _openEditor(_Review r) async {
-    final meal = _meal(r);
-    await context.push(Routes.mealEdit, extra: meal);
-    if (!mounted) return;
-    // Saved there: do not offer to save the same photo again.
-    if (await ref.read(mealRepositoryProvider).getMealById(meal.id) != null && mounted) {
-      setState(() => _step = const _Idle());
-    }
+    if (photo != null) ref.read(scanControllerProvider.notifier).usePhoto(photo);
   }
 
   @override
   Widget build(BuildContext context) {
-    final step = _step;
-    return AppPage(
-      title: tr('Skener jedla'),
-      children: switch (step) {
-        _Idle() => [_intro()],
-        _Analyzing(:final photo) => [_analyzing(photo)],
-        _Failed(:final photo, :final error) => [
-            AppErrorState(error: error, onRetry: () => _analyze(photo)),
-            Center(
-              child: AppButton(
-                label: tr('Vybrať inú fotografiu'),
-                style: AppButtonStyle.plain,
-                onPressed: () => _discard(photo),
+    final hasCamera = ref.watch(_cameraAvailableProvider).value ?? false;
+    final recent = [
+      for (final m in ref.watch(mealsProvider).value ?? const <Meal>[])
+        if (m.source == MealSource.scanner) m,
+    ].take(5).toList();
+    return TwoPane(
+      main: [
+        AppCard(
+          padding: const EdgeInsets.all(Space.xxl),
+          child: Column(
+            children: [
+              const IconTile(Icons.center_focus_strong_rounded, size: 76),
+              const SizedBox(height: Space.xl),
+              Text(
+                tr('Odfoť jedlo a potvrď návrh'),
+                style: context.text.title2,
+                textAlign: TextAlign.center,
               ),
+              const SizedBox(height: Space.s),
+              Text(
+                tr('Aplikácia navrhne názov jedla. Zloženie a množstvo doplníš a potvrdíš ty.'),
+                style: context.text.subhead,
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(height: Space.xl),
+              Wrap(
+                alignment: WrapAlignment.center,
+                spacing: Space.m,
+                runSpacing: Space.m,
+                children: [
+                  if (hasCamera)
+                    AppButton(
+                      label: tr('Odfotiť jedlo'),
+                      icon: Icons.camera_alt_rounded,
+                      isLoading: _choosing,
+                      onPressed: () => _choose(fromCamera: true),
+                    ),
+                  AppButton(
+                    label: tr('Vybrať fotografiu'),
+                    icon: Icons.photo_library_rounded,
+                    style: hasCamera ? AppButtonStyle.secondary : AppButtonStyle.primary,
+                    isLoading: _choosing && !hasCamera,
+                    onPressed: _choosing ? null : () => _choose(fromCamera: false),
+                  ),
+                ],
+              ),
+              const SizedBox(height: Space.xl),
+              const _ModelStatusView(),
+            ],
+          ),
+        ),
+        if (recent.isNotEmpty)
+          AppSection(
+            title: tr('Nedávno naskenované'),
+            child: Column(
+              children: [
+                for (final m in recent)
+                  AppListRow(
+                    padding: const EdgeInsets.symmetric(vertical: 7),
+                    leading: AppPhoto(name: m.photoPath, width: 48, height: 48),
+                    title: m.name,
+                    subtitle: Fmt.dateTime(m.consumedAt),
+                    showChevron: true,
+                    onTap: () => context.push(Routes.meal(m.id)),
+                  ),
+              ],
             ),
-          ],
-        _Review() => _review(step),
-      },
+          ),
+      ],
+      side: [
+        AppSection(
+          title: tr('Ako to funguje'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final (icon, text) in [
+                (
+                  Icons.lock_rounded,
+                  tr('Fotografia zostáva v tomto zariadení. Rozpoznávanie funguje aj bez internetu.'),
+                ),
+                (
+                  Icons.restaurant_rounded,
+                  tr('Najlepšie funguje jedno jedlo zblízka, na dobrom svetle.'),
+                ),
+                (
+                  Icons.help_rounded,
+                  tr('Model pozná názvy jedál, nie zloženie, alergény ani hmotnosť. Môže sa '
+                      'pomýliť, preto každý návrh skontroluj.'),
+                ),
+              ])
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: Space.s),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Icon(icon, size: 20, color: context.colors.accent),
+                      const SizedBox(width: Space.m),
+                      Expanded(child: Text(text, style: context.text.callout)),
+                    ],
+                  ),
+                ),
+            ],
+          ),
+        ),
+      ],
     );
-  }
-
-  Widget _intro() => Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 560),
-          child: AppCard(
-            padding: const EdgeInsets.all(Space.xxl),
-            child: Column(
-              children: [
-                const IconTile(Icons.center_focus_strong_rounded, size: 76),
-                const SizedBox(height: Space.xl),
-                Text(
-                  tr('Odfoť jedlo a uprav návrh'),
-                  style: context.text.title2,
-                  textAlign: TextAlign.center,
-                ),
-                const SizedBox(height: Space.s),
-                Text(
-                  tr('Navrhne sa názov a ingrediencie. Všetko môžeš pred uložením opraviť.'),
-                  style: context.text.subhead,
-                  textAlign: TextAlign.center,
-                ),
-                const SizedBox(height: Space.xl),
-                AppButton(
-                  label: tr('Vybrať fotografiu'),
-                  icon: Icons.add_a_photo_rounded,
-                  isLoading: _choosing,
-                  onPressed: _start,
-                ),
-                const SizedBox(height: Space.xl),
-                const _SimulationNotice(),
-              ],
-            ),
-          ),
-        ),
-      );
-
-  Widget _analyzing(String photo) => Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 560),
-          child: AppCard(
-            child: Column(
-              children: [
-                AppPhoto(name: photo, height: 280, width: double.infinity),
-                AppLoadingState(message: tr('Pripravuje sa ukážkový návrh')),
-                AppButton(
-                  label: tr('Zrušiť'),
-                  style: AppButtonStyle.secondary,
-                  small: true,
-                  onPressed: () => _discard(photo),
-                ),
-              ],
-            ),
-          ),
-        ),
-      );
-
-  List<Widget> _review(_Review r) {
-    final unmatched = r.ingredients.where((i) => i.foodId == null).length;
-    return [
-      if (r.result.isSimulated) const _SimulationNotice(),
-      TwoPane(
-        main: [
-          AppCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                AppPhoto(name: r.photo, height: 240, width: double.infinity),
-                const SizedBox(height: Space.l),
-                FieldLabel(tr('Čo je na fotografii?')),
-                Wrap(
-                  spacing: Space.s,
-                  runSpacing: Space.s,
-                  children: [
-                    for (final c in r.result.candidates)
-                      AppChip(
-                        label: '${c.name} · ${Fmt.percent(c.confidence)}',
-                        selected: identical(c, r.candidate),
-                        onTap: () => _choose(r.photo, r.result, c),
-                      ),
-                  ],
-                ),
-                const SizedBox(height: Space.l),
-                AppTextField(controller: _name, label: tr('Názov jedla'), maxLength: 120),
-              ],
-            ),
-          ),
-          AppSection(
-            title: tr('Navrhnuté ingrediencie'),
-            subtitle: unmatched == 0
-                ? tr('Množstvá sú len odhad, uprav ich podľa skutočnosti.')
-                : tr('Bez zhody v databáze: {n}. Nahraď ich potravinou, aby sa započítali.',
-                    {'n': unmatched}),
-            child: IngredientListEditor(
-              ingredients: r.ingredients,
-              onChanged: (items) =>
-                  setState(() => _step = _Review(r.photo, r.result, r.candidate, items)),
-            ),
-          ),
-        ],
-        side: [
-          AppSection(
-            title: tr('Nutričné hodnoty'),
-            child: NutritionTable(r.ingredients.nutrition),
-          ),
-          AssessmentPanel(ingredients: r.ingredients, preparation: r.candidate.preparation),
-        ],
-      ),
-      Wrap(
-        spacing: Space.m,
-        runSpacing: Space.m,
-        children: [
-          AppButton(
-            label: tr('Uložiť do denníka'),
-            icon: Icons.check_rounded,
-            isLoading: _saving,
-            onPressed: () => _save(r),
-          ),
-          AppButton(
-            label: tr('Doplniť podrobnosti'),
-            style: AppButtonStyle.secondary,
-            onPressed: () => _openEditor(r),
-          ),
-          AppButton(
-            label: tr('Zahodiť'),
-            style: AppButtonStyle.plain,
-            onPressed: () => _discard(r.photo),
-          ),
-        ],
-      ),
-    ];
   }
 }
 
-class _SimulationNotice extends StatelessWidget {
-  const _SimulationNotice();
+/// Says whether recognition works on this device, and why not.
+class _ModelStatusView extends ConsumerWidget {
+  const _ModelStatusView();
 
   @override
-  Widget build(BuildContext context) {
-    final c = context.colors;
-    return Container(
-      padding: const EdgeInsets.all(Space.l),
-      decoration: BoxDecoration(
-        color: c.tint(c.warning),
-        borderRadius: BorderRadius.circular(Radii.m),
-      ),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
+  Widget build(BuildContext context, WidgetRef ref) {
+    final status = ref.watch(modelStatusProvider).value;
+    if (status == null) {
+      return AppBadge(tr('Pripravuje sa rozpoznávanie'), icon: Icons.hourglass_top_rounded);
+    }
+    if (status.isSimulated) return const SimulationNotice();
+    if (status.availability == ModelAvailability.failed) {
+      return NoticeBox(
+        icon: Icons.error_outline_rounded,
+        text: '${tr(status.error?.message ?? 'Rozpoznávanie nie je dostupné.')} '
+            '${tr('Jedlo s fotografiou môžeš zapísať aj ručne.')}',
+        actionLabel: tr('Skúsiť znova'),
+        onAction: () => ref.invalidate(modelStatusProvider),
+      );
+    }
+    return AppBadge(
+      tr('Rozpoznávanie je pripravené v zariadení'),
+      tone: BadgeTone.positive,
+      icon: Icons.check_circle_rounded,
+    );
+  }
+}
+
+class _Preview extends ConsumerWidget {
+  const _Preview(this.photo);
+
+  final String photo;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final controller = ref.read(scanControllerProvider.notifier);
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Icon(Icons.science_rounded, size: 20, color: c.warning),
-          const SizedBox(width: Space.m),
-          Expanded(
-            child: Text(
-              tr('Simulované rozpoznávanie. Táto verzia fotografiu neanalyzuje, návrh je '
-                  'ukážkový a nemusí zodpovedať tvojmu jedlu.'),
-              style: context.text.callout,
-            ),
+          AppPhoto(name: photo, height: 320, width: double.infinity),
+          const SizedBox(height: Space.l),
+          Text(
+            tr('Je jedlo celé, ostré a dobre viditeľné?'),
+            style: context.text.callout,
+            textAlign: TextAlign.center,
           ),
+          const SizedBox(height: Space.l),
+          AppButton(
+            label: tr('Rozpoznať jedlo'),
+            icon: Icons.center_focus_strong_rounded,
+            onPressed: controller.analyze,
+          ),
+          const SizedBox(height: Space.m),
+          AppButton(
+            label: tr('Použiť inú fotografiu'),
+            style: AppButtonStyle.secondary,
+            onPressed: () async {
+              final other = await choosePhoto(context, ref);
+              if (other != null) controller.usePhoto(other);
+            },
+          ),
+          const SizedBox(height: Space.s),
+          AppButton(
+            label: tr('Zapísať bez rozpoznávania'),
+            style: AppButtonStyle.plain,
+            onPressed: controller.skipRecognition,
+          ),
+          AppButton(
+            label: tr('Zrušiť'),
+            style: AppButtonStyle.plain,
+            onPressed: controller.discard,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Analysis extends ConsumerWidget {
+  const _Analysis(this.state);
+
+  final ScanState state;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final controller = ref.read(scanControllerProvider.notifier);
+    final error = state.error;
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AppPhoto(name: state.photo, height: 280, width: double.infinity),
+          if (error == null) ...[
+            AppLoadingState(message: tr('Fotografia sa analyzuje v tomto zariadení')),
+            AppButton(
+              label: tr('Zrušiť'),
+              style: AppButtonStyle.secondary,
+              onPressed: controller.cancelAnalysis,
+            ),
+          ] else ...[
+            AppErrorState(error: error, onRetry: controller.analyze),
+            AppButton(
+              label: tr('Zapísať bez rozpoznávania'),
+              style: AppButtonStyle.secondary,
+              onPressed: controller.skipRecognition,
+            ),
+            AppButton(
+              label: tr('Späť na fotografiu'),
+              style: AppButtonStyle.plain,
+              onPressed: controller.cancelAnalysis,
+            ),
+          ],
         ],
       ),
     );

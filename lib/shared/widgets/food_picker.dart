@@ -132,18 +132,20 @@ Future<Ingredient?> showAmountSheet(
   BuildContext context, {
   Food? food,
   Ingredient? ingredient,
+  bool canBeUncertain = false,
 }) =>
     showAppSheet<Ingredient>(
       context,
       maxWidth: 440,
-      (_) => _AmountSheet(food: food, ingredient: ingredient),
+      (_) => _AmountSheet(food: food, ingredient: ingredient, canBeUncertain: canBeUncertain),
     );
 
 class _AmountSheet extends StatefulWidget {
-  const _AmountSheet({this.food, this.ingredient});
+  const _AmountSheet({this.food, this.ingredient, required this.canBeUncertain});
 
   final Food? food;
   final Ingredient? ingredient;
+  final bool canBeUncertain;
 
   @override
   State<_AmountSheet> createState() => _AmountSheetState();
@@ -151,6 +153,7 @@ class _AmountSheet extends StatefulWidget {
 
 class _AmountSheetState extends State<_AmountSheet> {
   final _form = GlobalKey<FormState>();
+  late bool _isUncertain = widget.ingredient?.isUncertain ?? false;
   late final List<MeasureUnit> _units = widget.food != null
       ? IngredientCalculator.unitsFor(widget.food!)
       : widget.ingredient!.baseAmount != null
@@ -183,7 +186,9 @@ class _AmountSheetState extends State<_AmountSheet> {
     super.dispose();
   }
 
-  Ingredient _result() {
+  Ingredient _result() => _computed().copyWith(isUncertain: _isUncertain);
+
+  Ingredient _computed() {
     final amount = parseDecimal(_amount.text);
     final current = widget.ingredient;
     if (widget.food case final food?) {
@@ -240,6 +245,24 @@ class _AmountSheetState extends State<_AmountSheet> {
               )
             else
               NutritionHeadline(NutritionSummary.sum([preview.nutrition])),
+            if (widget.canBeUncertain) ...[
+              const SizedBox(height: Space.l),
+              Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      tr('Nie som si istá, že to v jedle bolo'),
+                      style: context.text.callout,
+                    ),
+                  ),
+                  AppSwitch(
+                    label: tr('Nie som si istá, že to v jedle bolo'),
+                    value: _isUncertain,
+                    onChanged: (v) => setState(() => _isUncertain = v),
+                  ),
+                ],
+              ),
+            ],
           ],
         ),
       ),

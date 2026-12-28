@@ -15,6 +15,8 @@ import 'package:reflux_diary/core/services/notification_service.dart';
 import 'package:reflux_diary/core/services/photo_picker.dart';
 import 'package:reflux_diary/core/services/photo_storage.dart';
 import 'package:reflux_diary/data/database/app_database.dart';
+import 'package:reflux_diary/features/food_scanner/data/mock_food_recognition_service.dart';
+import 'package:reflux_diary/features/food_scanner/domain/food_recognition.dart';
 import 'package:reflux_diary/features/settings/domain/app_settings.dart';
 
 class MemoryPhotoStorage implements PhotoStorage {
@@ -78,6 +80,9 @@ class TestApp {
     bool onboarded = true,
     bool demo = false,
     Size size = const Size(1300, 1000),
+    FoodRecognitionService? recognition,
+    PhotoStorage? photos,
+    PhotoPicker? picker,
   }) async {
     driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
     tester.view.devicePixelRatio = 1;
@@ -91,9 +96,11 @@ class TestApp {
           ref.onDispose(db.close);
           return db;
         }),
-        photoStorageProvider.overrideWithValue(MemoryPhotoStorage()),
-        photoPickerProvider.overrideWithValue(NoPhotos()),
+        photoStorageProvider.overrideWithValue(photos ?? MemoryPhotoStorage()),
+        photoPickerProvider.overrideWithValue(picker ?? NoPhotos()),
         fileExchangeProvider.overrideWithValue(files),
+        // Widget tests check the screens; the real model has its own tests.
+        foodRecognitionServiceProvider.overrideWithValue(recognition ?? MockFoodRecognitionService()),
         notificationServiceProvider.overrideWithValue(const NoopNotificationService()),
       ],
     );

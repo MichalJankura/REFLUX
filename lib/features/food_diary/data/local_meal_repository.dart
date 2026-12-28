@@ -6,6 +6,7 @@ import '../../../data/database/repository_support.dart';
 import '../../../shared/models/food_enums.dart';
 import '../../../shared/models/ingredient.dart';
 import '../domain/meal.dart';
+import '../domain/meal_recognition.dart';
 import '../domain/meal_repository.dart';
 
 class LocalMealRepository implements MealRepository {
@@ -90,6 +91,7 @@ class LocalMealRepository implements MealRepository {
         notes: r.notes,
         recipeId: r.recipeId,
         source: enumByName(MealSource.values, r.source, MealSource.manual),
+        recognition: MealRecognition.decode(r.recognition),
         isDemo: r.isDemo,
         createdAt: r.createdAt.toLocal(),
         updatedAt: r.updatedAt.toLocal(),
@@ -106,6 +108,7 @@ class LocalMealRepository implements MealRepository {
         notes: m.notes,
         recipeId: m.recipeId,
         source: m.source.name,
+        recognition: m.recognition?.encode(),
         isDemo: m.isDemo,
         createdAt: m.createdAt.toUtc(),
         updatedAt: m.updatedAt.toUtc(),

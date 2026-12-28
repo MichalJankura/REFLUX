@@ -250,6 +250,7 @@ class _MealEditorScreenState extends ConsumerState<MealEditorScreen> {
             : null,
         child: IngredientListEditor(
           ingredients: _meal.ingredients,
+          canBeUncertain: true,
           onChanged: (List<Ingredient> items) => _change(_meal.copyWith(ingredients: items)),
         ),
       );

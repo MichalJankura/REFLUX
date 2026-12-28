@@ -4,13 +4,24 @@ import 'package:drift/drift.dart';
 ///
 /// 1 – initial tables
 /// 2 – indexes for the diary, analytics and planner queries
-const currentSchemaVersion = 2;
+/// 3 – photo recognition of a meal, uncertain ingredients
+const currentSchemaVersion = 3;
 
 typedef MigrationStep = Future<void> Function(Migrator m, GeneratedDatabase db);
 
 /// Step `n` upgrades the database from version `n - 1` to `n`.
 final Map<int, MigrationStep> migrationSteps = {
   2: (m, db) => createIndexes(db),
+  // Plain SQL: a step describes the schema of its time, not today's tables.
+  3: (m, db) async {
+    await db.customStatement('ALTER TABLE meals ADD COLUMN recognition TEXT NULL');
+    for (final table in ['meal_ingredients', 'recipe_ingredients', 'planned_meal_ingredients']) {
+      await db.customStatement(
+        'ALTER TABLE $table ADD COLUMN is_uncertain INTEGER NOT NULL DEFAULT 0 '
+        'CHECK ("is_uncertain" IN (0, 1))',
+      );
+    }
+  },
 };
 
 const _indexes = {

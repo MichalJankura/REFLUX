@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+# Pictures belong to their authors; only the manifests are versioned.
+datasets/raw/
+datasets/prepared/
+evaluation/test_images/*
+!evaluation/test_images/.gitkeep
+!evaluation/test_images/manifest.json
+# Re-creatable: see README.md.
+models/source/*
+!models/source/.gitkeep
+models/exported/*
+!models/exported/.gitkeep
+training/runs/
+# Per-picture answers; the summaries (.json, .csv) are versioned.
+evaluation/results/*.npz

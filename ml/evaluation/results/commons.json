@@ -1,0 +1,355 @@
+{
+ "dataset": "commons",
+ "model_id": "food_classifier_v1",
+ "crop": "none",
+ "degrade": null,
+ "images": 359,
+ "images_of_supported_dishes": 257,
+ "supported_classes": 24,
+ "classes": 33,
+ "raw_classes": {
+  "top1": {
+   "value": 0.6459143968871596,
+   "ci95": [
+    0.5856880641828248,
+    0.7018427591214333
+   ]
+  },
+  "top3": {
+   "value": 0.7937743190661478,
+   "ci95": [
+    0.7401567550751222,
+    0.8387386358441176
+   ]
+  },
+  "top5": {
+   "value": 0.8287937743190662,
+   "ci95": [
+    0.7779814881967008,
+    0.8699213003155611
+   ]
+  }
+ },
+ "grouped_dishes": {
+  "top1": {
+   "value": 0.6498054474708171,
+   "ci95": [
+    0.5896657349380657,
+    0.7055325769876394
+   ]
+  },
+  "top3": {
+   "value": 0.8015564202334631,
+   "ci95": [
+    0.7485109729563906,
+    0.8457193952057431
+   ]
+  },
+  "top5": {
+   "value": 0.8443579766536965,
+   "ci95": [
+    0.795000916489344,
+    0.8835718265087052
+   ]
+  }
+ },
+ "threshold_sweep_on_tuning_half": [
+  {
+   "threshold": 0.0,
+   "answered_known": 1.0,
+   "precision_when_answered": 0.49444444444444446,
+   "answered_unknown": 1.0
+  },
+  {
+   "threshold": 0.05,
+   "answered_known": 0.9921875,
+   "precision_when_answered": 0.5056818181818182,
+   "answered_unknown": 0.9423076923076923
+  },
+  {
+   "threshold": 0.1,
+   "answered_known": 0.984375,
+   "precision_when_answered": 0.5527950310559007,
+   "answered_unknown": 0.6730769230769231
+  },
+  {
+   "threshold": 0.15,
+   "answered_known": 0.9375,
+   "precision_when_answered": 0.6153846153846154,
+   "answered_unknown": 0.4423076923076923
+  },
+  {
+   "threshold": 0.2,
+   "answered_known": 0.90625,
+   "precision_when_answered": 0.6466165413533834,
+   "answered_unknown": 0.3269230769230769
+  },
+  {
+   "threshold": 0.25,
+   "answered_known": 0.84375,
+   "precision_when_answered": 0.7,
+   "answered_unknown": 0.23076923076923078
+  },
+  {
+   "threshold": 0.3,
+   "answered_known": 0.796875,
+   "precision_when_answered": 0.7256637168141593,
+   "answered_unknown": 0.21153846153846154
+  },
+  {
+   "threshold": 0.35,
+   "answered_known": 0.75,
+   "precision_when_answered": 0.7669902912621359,
+   "answered_unknown": 0.1346153846153846
+  },
+  {
+   "threshold": 0.4,
+   "answered_known": 0.6640625,
+   "precision_when_answered": 0.8522727272727273,
+   "answered_unknown": 0.057692307692307696
+  },
+  {
+   "threshold": 0.45,
+   "answered_known": 0.6328125,
+   "precision_when_answered": 0.8690476190476191,
+   "answered_unknown": 0.057692307692307696
+  },
+  {
+   "threshold": 0.5,
+   "answered_known": 0.578125,
+   "precision_when_answered": 0.8831168831168831,
+   "answered_unknown": 0.057692307692307696
+  },
+  {
+   "threshold": 0.55,
+   "answered_known": 0.53125,
+   "precision_when_answered": 0.9142857142857143,
+   "answered_unknown": 0.038461538461538464
+  },
+  {
+   "threshold": 0.6,
+   "answered_known": 0.4609375,
+   "precision_when_answered": 0.95,
+   "answered_unknown": 0.019230769230769232
+  },
+  {
+   "threshold": 0.65,
+   "answered_known": 0.4453125,
+   "precision_when_answered": 0.9482758620689655,
+   "answered_unknown": 0.019230769230769232
+  },
+  {
+   "threshold": 0.7,
+   "answered_known": 0.3828125,
+   "precision_when_answered": 0.94,
+   "answered_unknown": 0.019230769230769232
+  },
+  {
+   "threshold": 0.75,
+   "answered_known": 0.3671875,
+   "precision_when_answered": 0.9583333333333334,
+   "answered_unknown": 0.019230769230769232
+  },
+  {
+   "threshold": 0.8,
+   "answered_known": 0.3359375,
+   "precision_when_answered": 0.9772727272727273,
+   "answered_unknown": 0.019230769230769232
+  },
+  {
+   "threshold": 0.85,
+   "answered_known": 0.2734375,
+   "precision_when_answered": 1.0,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.9,
+   "answered_known": 0.25,
+   "precision_when_answered": 1.0,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.95,
+   "answered_known": 0.15625,
+   "precision_when_answered": 1.0,
+   "answered_unknown": 0.0
+  }
+ ],
+ "thresholds_on_test_half": {
+  "uncertain_below": {
+   "threshold": 0.6,
+   "answered_known": 0.4186046511627907,
+   "precision_when_answered": 0.8,
+   "answered_unknown": 0.02
+  },
+  "reject_below": {
+   "threshold": 0.2,
+   "answered_known": 0.8372093023255814,
+   "precision_when_answered": 0.5873015873015873,
+   "answered_unknown": 0.36
+  }
+ },
+ "per_class": {
+  "borscht": {
+   "n": 10,
+   "precision": 1.0,
+   "recall": 0.6,
+   "f1": 0.7499999999999999
+  },
+  "bryndzove_halusky": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.6923076923076923,
+   "f1": 0.8181818181818181
+  },
+  "cabbage_rolls": {
+   "n": 9,
+   "precision": 1.0,
+   "recall": 0.4444444444444444,
+   "f1": 0.6153846153846153
+  },
+  "cheesecake": {
+   "n": 11,
+   "precision": 0.8,
+   "recall": 0.36363636363636365,
+   "f1": 0.5000000000000001
+  },
+  "crepes": {
+   "n": 11,
+   "precision": 0.7272727272727273,
+   "recall": 0.7272727272727273,
+   "f1": 0.7272727272727273
+  },
+  "doughnut": {
+   "n": 5,
+   "precision": 1.0,
+   "recall": 0.6,
+   "f1": 0.7499999999999999
+  },
+  "fried_cheese": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.38461538461538464,
+   "f1": 0.5555555555555556
+  },
+  "goulash": {
+   "n": 9,
+   "precision": 1.0,
+   "recall": 0.4444444444444444,
+   "f1": 0.6153846153846153
+  },
+  "greek_salad": {
+   "n": 12,
+   "precision": 1.0,
+   "recall": 0.8333333333333334,
+   "f1": 0.9090909090909091
+  },
+  "hamburger": {
+   "n": 12,
+   "precision": 0.8888888888888888,
+   "recall": 0.6666666666666666,
+   "f1": 0.761904761904762
+  },
+  "langos": {
+   "n": 9,
+   "precision": 1.0,
+   "recall": 0.7777777777777778,
+   "f1": 0.8750000000000001
+  },
+  "lasagne": {
+   "n": 14,
+   "precision": 1.0,
+   "recall": 0.7857142857142857,
+   "f1": 0.88
+  },
+  "leco": {
+   "n": 9,
+   "precision": 0.5,
+   "recall": 0.1111111111111111,
+   "f1": 0.1818181818181818
+  },
+  "omelette": {
+   "n": 12,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6666666666666666
+  },
+  "pierogi": {
+   "n": 9,
+   "precision": 0.8,
+   "recall": 0.4444444444444444,
+   "f1": 0.5714285714285714
+  },
+  "pizza": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.6153846153846154,
+   "f1": 0.761904761904762
+  },
+  "risotto": {
+   "n": 14,
+   "precision": 0.9230769230769231,
+   "recall": 0.8571428571428571,
+   "f1": 0.888888888888889
+  },
+  "schnitzel": {
+   "n": 14,
+   "precision": 0.7368421052631579,
+   "recall": 1.0,
+   "f1": 0.8484848484848484
+  },
+  "spaghetti": {
+   "n": 12,
+   "precision": 0.8333333333333334,
+   "recall": 0.8333333333333334,
+   "f1": 0.8333333333333334
+  },
+  "strudel": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.7692307692307693,
+   "f1": 0.8695652173913044
+  },
+  "stuffed_peppers": {
+   "n": 5,
+   "precision": 1.0,
+   "recall": 0.6,
+   "f1": 0.7499999999999999
+  },
+  "sushi": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.46153846153846156,
+   "f1": 0.631578947368421
+  },
+  "svickova": {
+   "n": 4,
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8
+  },
+  "trdelnik": {
+   "n": 11,
+   "precision": 1.0,
+   "recall": 0.9090909090909091,
+   "f1": 0.9523809523809523
+  }
+ },
+ "answered_over_all_pictures": {
+  "uncertain_below": {
+   "threshold": 0.6,
+   "answered_known": 0.4396887159533074,
+   "precision_when_answered": 0.8782608695652174,
+   "answered_unknown": 0.0196078431372549
+  },
+  "reject_below": {
+   "threshold": 0.2,
+   "answered_known": 0.8715953307392996,
+   "precision_when_answered": 0.6177606177606177,
+   "answered_unknown": 0.3431372549019608
+  }
+ },
+ "macro_precision": 0.9115033601875707,
+ "macro_recall": 0.6425620675620676,
+ "macro_f1": 0.7297427238517056
+}

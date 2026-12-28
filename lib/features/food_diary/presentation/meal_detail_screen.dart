@@ -16,6 +16,7 @@ import '../../symptoms/domain/symptom.dart';
 import '../../symptoms/presentation/symptom_editor.dart';
 import '../../symptoms/presentation/symptom_tile.dart';
 import '../domain/meal.dart';
+import '../domain/meal_recognition.dart';
 import 'meal_actions.dart';
 
 class MealDetailScreen extends ConsumerWidget {
@@ -124,6 +125,7 @@ class MealDetailScreen extends ConsumerWidget {
               ingredients: meal.ingredients,
               preparation: meal.preparationMethod,
             ),
+            if (meal.recognition case final r?) _RecognitionSection(r),
           ],
         ),
       ],
@@ -177,6 +179,51 @@ class _Header extends StatelessWidget {
       );
 }
 
+/// Keeps visible which part of the entry came from the model.
+class _RecognitionSection extends StatelessWidget {
+  const _RecognitionSection(this.recognition);
+
+  final MealRecognition recognition;
+
+  @override
+  Widget build(BuildContext context) {
+    final r = recognition;
+    return AppSection(
+      title: tr('Rozpoznanie z fotografie'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          for (final c in r.candidates.take(3))
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 5),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      c.foodId == r.confirmedFoodId
+                          ? tr('{n} (potvrdené)', {'n': c.name})
+                          : c.name,
+                      style: context.text.callout,
+                    ),
+                  ),
+                  Text(Fmt.percent(c.confidence), style: context.text.subhead.tabular),
+                ],
+              ),
+            ),
+          const SizedBox(height: Space.s),
+          Text(
+            [
+              if (r.confirmed == null) tr('Názov jedla je zadaný ručne.'),
+              tr('Percentá sú odhad modelu. Rozpoznávanie prebehlo v tomto zariadení.'),
+            ].join(' '),
+            style: context.text.footnote,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// Read-only ingredient list used by meal and recipe details.
 class IngredientTable extends StatelessWidget {
   const IngredientTable(this.ingredients, {super.key});
@@ -192,7 +239,12 @@ class IngredientTable extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: 9),
               child: Row(
                 children: [
-                  Expanded(child: Text(i.name, style: context.text.callout)),
+                  Expanded(
+                    child: Text(
+                      i.isUncertain ? tr('{n} (neisté)', {'n': i.name}) : i.name,
+                      style: context.text.callout,
+                    ),
+                  ),
                   const SizedBox(width: Space.m),
                   Text(amountText(i), style: context.text.subhead.tabular),
                 ],

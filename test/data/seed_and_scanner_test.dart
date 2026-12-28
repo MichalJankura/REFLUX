@@ -10,8 +10,8 @@ import 'package:reflux_diary/core/errors/app_exception.dart';
 import 'package:reflux_diary/core/services/photo_storage.dart';
 import 'package:reflux_diary/data/database/app_database.dart';
 import 'package:reflux_diary/data/seed/seed_loader.dart';
-import 'package:reflux_diary/features/food_scanner/data/mock_food_image_analyzer.dart';
-import 'package:reflux_diary/features/food_scanner/domain/ingredient_matcher.dart';
+import 'package:reflux_diary/core/utils/ids.dart';
+import 'package:reflux_diary/features/food_scanner/domain/model_package.dart';
 import 'package:reflux_diary/features/symptoms/domain/symptom.dart';
 import 'package:reflux_diary/shared/models/nutrition.dart';
 
@@ -95,18 +95,27 @@ void main() {
       expect(after.where((t) => t.id == second.id), isEmpty);
     });
 
-    test('scanner results map to foods, except the one meant to be unknown', () async {
-      final foods = await container.read(foodRepositoryProvider).getAllFoods();
-      final problems = <String>[];
-      for (final dish in MockFoodImageAnalyzer.scenarios) {
-        for (final d in dish.ingredients) {
-          final i = IngredientMatcher.toIngredient(d, foods);
-          if (i.foodId == null) problems.add('nenájdené: ${d.name}');
-          if (i.baseAmount == null) problems.add('bez prepočtu: ${d.name} (${d.unit.name})');
-        }
-      }
-      expect(problems, ['nenájdené: Neznámy dresing', 'bez prepočtu: Neznámy dresing (gram)']);
-      expect(IngredientMatcher.match('Úplne neznáma vec', foods), isNull);
+    test('every suggestion of the dish labels exists in the food data', () async {
+      final foods = {
+        for (final f in await container.read(foodRepositoryProvider).getAllFoods()) f.id,
+      };
+      final recipes = {
+        for (final r in await container.read(recipeRepositoryProvider).getRecipes()) r.id,
+      };
+      const directory = 'assets/ml/food_classifier_v1';
+      final dishes = DishLabel.parseAll(
+        File('$directory/labels.json').readAsStringSync(),
+        ModelMetadata.parse(File('$directory/metadata.json').readAsStringSync()),
+      );
+      expect(dishes.map((d) => d.id).toSet(), hasLength(dishes.length));
+      expect([
+        for (final d in dishes) ...[
+          for (final key in d.foodKeys)
+            if (!foods.contains(seedFoodId(key))) '${d.id}: $key',
+          if (d.recipeKey case final key? when !recipes.contains(seedRecipeId(key)))
+            '${d.id}: recept $key',
+        ],
+      ], isEmpty);
     });
   });
 
@@ -114,16 +123,6 @@ void main() {
     late Directory dir;
     setUp(() async => dir = await Directory.systemTemp.createTemp('reflux_files'));
     tearDown(() => dir.delete(recursive: true));
-
-    test('scanner is honest about being simulated and repeatable', () async {
-      final file = File(p.join(dir.path, 'a.jpg'))..writeAsBytesSync([1, 2, 3]);
-      const analyzer = MockFoodImageAnalyzer(delay: Duration.zero);
-      final first = await analyzer.analyze(file.path);
-      final second = await analyzer.analyze(file.path);
-      expect(first.isSimulated, isTrue);
-      expect(first.candidates.first.name, second.candidates.first.name);
-      await expectLater(analyzer.analyze('${dir.path}/nie.jpg'), throwsA(isA<AppException>()));
-    });
 
     test('photos: import, read, delete', () async {
       final source = File(p.join(dir.path, 'Moja fotka.JPG'))..writeAsBytesSync([9, 8]);

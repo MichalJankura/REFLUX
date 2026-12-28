@@ -17,6 +17,7 @@ class Ingredient {
     this.traits = const {},
     this.traitsKnown = false,
     this.allergens = const {},
+    this.isUncertain = false,
   });
 
   final String id;
@@ -36,7 +37,17 @@ class Ingredient {
   final bool traitsKnown;
   final Set<Allergen> allergens;
 
-  Ingredient copyWith({String? id, double? amount, double? baseAmount, Nutrition? nutrition}) =>
+  /// The user is not sure it was in the dish. It still counts, but findings
+  /// that rest on it say so.
+  final bool isUncertain;
+
+  Ingredient copyWith({
+    String? id,
+    double? amount,
+    double? baseAmount,
+    Nutrition? nutrition,
+    bool? isUncertain,
+  }) =>
       Ingredient(
         id: id ?? this.id,
         foodId: foodId,
@@ -48,6 +59,7 @@ class Ingredient {
         traits: traits,
         traitsKnown: traitsKnown,
         allergens: allergens,
+        isUncertain: isUncertain ?? this.isUncertain,
       );
 
   /// Same ingredient for a different number of servings.

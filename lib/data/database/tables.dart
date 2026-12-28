@@ -41,6 +41,7 @@ mixin IngredientColumns on Table {
   TextColumn get traits => text().withDefault(const Constant('[]'))();
   BoolColumn get traitsKnown => boolean().withDefault(const Constant(false))();
   TextColumn get allergens => text().withDefault(const Constant('[]'))();
+  BoolColumn get isUncertain => boolean().withDefault(const Constant(false))();
 
   @override
   Set<Column> get primaryKey => {id};
@@ -75,6 +76,9 @@ class Meals extends Table with SyncColumns {
   TextColumn get notes => text().withDefault(const Constant(''))();
   TextColumn get recipeId => text().nullable()();
   TextColumn get source => text()();
+
+  /// JSON of the photo recognition, see `MealRecognition`.
+  TextColumn get recognition => text().nullable()();
   BoolColumn get isDemo => boolean().withDefault(const Constant(false))();
 }
 

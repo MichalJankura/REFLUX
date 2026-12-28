@@ -60,7 +60,6 @@ class AppPhoto extends ConsumerWidget {
 /// Returns the stored file name, or null when cancelled.
 Future<String?> choosePhoto(BuildContext context, WidgetRef ref) async {
   final picker = ref.read(photoPickerProvider);
-  final storage = ref.read(photoStorageProvider);
   try {
     var useCamera = false;
     if (await picker.isCameraAvailable()) {
@@ -93,7 +92,23 @@ Future<String?> choosePhoto(BuildContext context, WidgetRef ref) async {
       useCamera = choice;
     }
     if (!context.mounted) return null;
-    final path = useCamera ? await picker.takePhoto(context) : await picker.pickImage();
+    return await importPhoto(context, ref, fromCamera: useCamera);
+  } catch (e) {
+    showAppMessage(tr(userMessageFor(e)));
+    return null;
+  }
+}
+
+/// Same as [choosePhoto] when the source is already known.
+Future<String?> importPhoto(
+  BuildContext context,
+  WidgetRef ref, {
+  required bool fromCamera,
+}) async {
+  final picker = ref.read(photoPickerProvider);
+  final storage = ref.read(photoStorageProvider);
+  try {
+    final path = fromCamera ? await picker.takePhoto(context) : await picker.pickImage();
     return path == null ? null : await storage.import(path);
   } catch (e) {
     showAppMessage(tr(userMessageFor(e)));

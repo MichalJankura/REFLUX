@@ -1561,6 +1561,17 @@ class $MealsTable extends Meals with TableInfo<$MealsTable, MealRow> {
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _recognitionMeta = const VerificationMeta(
+    'recognition',
+  );
+  @override
+  late final GeneratedColumn<String> recognition = GeneratedColumn<String>(
+    'recognition',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _isDemoMeta = const VerificationMeta('isDemo');
   @override
   late final GeneratedColumn<bool> isDemo = GeneratedColumn<bool>(
@@ -1589,6 +1600,7 @@ class $MealsTable extends Meals with TableInfo<$MealsTable, MealRow> {
     notes,
     recipeId,
     source,
+    recognition,
     isDemo,
   ];
   @override
@@ -1700,6 +1712,15 @@ class $MealsTable extends Meals with TableInfo<$MealsTable, MealRow> {
     } else if (isInserting) {
       context.missing(_sourceMeta);
     }
+    if (data.containsKey('recognition')) {
+      context.handle(
+        _recognitionMeta,
+        recognition.isAcceptableOrUnknown(
+          data['recognition']!,
+          _recognitionMeta,
+        ),
+      );
+    }
     if (data.containsKey('is_demo')) {
       context.handle(
         _isDemoMeta,
@@ -1767,6 +1788,10 @@ class $MealsTable extends Meals with TableInfo<$MealsTable, MealRow> {
         DriftSqlType.string,
         data['${effectivePrefix}source'],
       )!,
+      recognition: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}recognition'],
+      ),
       isDemo: attachedDatabase.typeMapping.read(
         DriftSqlType.bool,
         data['${effectivePrefix}is_demo'],
@@ -1794,6 +1819,9 @@ class MealRow extends DataClass implements Insertable<MealRow> {
   final String notes;
   final String? recipeId;
   final String source;
+
+  /// JSON of the photo recognition, see `MealRecognition`.
+  final String? recognition;
   final bool isDemo;
   const MealRow({
     required this.id,
@@ -1809,6 +1837,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
     required this.notes,
     this.recipeId,
     required this.source,
+    this.recognition,
     required this.isDemo,
   });
   @override
@@ -1835,6 +1864,9 @@ class MealRow extends DataClass implements Insertable<MealRow> {
       map['recipe_id'] = Variable<String>(recipeId);
     }
     map['source'] = Variable<String>(source);
+    if (!nullToAbsent || recognition != null) {
+      map['recognition'] = Variable<String>(recognition);
+    }
     map['is_demo'] = Variable<bool>(isDemo);
     return map;
   }
@@ -1862,6 +1894,9 @@ class MealRow extends DataClass implements Insertable<MealRow> {
           ? const Value.absent()
           : Value(recipeId),
       source: Value(source),
+      recognition: recognition == null && nullToAbsent
+          ? const Value.absent()
+          : Value(recognition),
       isDemo: Value(isDemo),
     );
   }
@@ -1887,6 +1922,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
       notes: serializer.fromJson<String>(json['notes']),
       recipeId: serializer.fromJson<String?>(json['recipeId']),
       source: serializer.fromJson<String>(json['source']),
+      recognition: serializer.fromJson<String?>(json['recognition']),
       isDemo: serializer.fromJson<bool>(json['isDemo']),
     );
   }
@@ -1907,6 +1943,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
       'notes': serializer.toJson<String>(notes),
       'recipeId': serializer.toJson<String?>(recipeId),
       'source': serializer.toJson<String>(source),
+      'recognition': serializer.toJson<String?>(recognition),
       'isDemo': serializer.toJson<bool>(isDemo),
     };
   }
@@ -1925,6 +1962,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
     String? notes,
     Value<String?> recipeId = const Value.absent(),
     String? source,
+    Value<String?> recognition = const Value.absent(),
     bool? isDemo,
   }) => MealRow(
     id: id ?? this.id,
@@ -1942,6 +1980,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
     notes: notes ?? this.notes,
     recipeId: recipeId.present ? recipeId.value : this.recipeId,
     source: source ?? this.source,
+    recognition: recognition.present ? recognition.value : this.recognition,
     isDemo: isDemo ?? this.isDemo,
   );
   MealRow copyWithCompanion(MealsCompanion data) {
@@ -1965,6 +2004,9 @@ class MealRow extends DataClass implements Insertable<MealRow> {
       notes: data.notes.present ? data.notes.value : this.notes,
       recipeId: data.recipeId.present ? data.recipeId.value : this.recipeId,
       source: data.source.present ? data.source.value : this.source,
+      recognition: data.recognition.present
+          ? data.recognition.value
+          : this.recognition,
       isDemo: data.isDemo.present ? data.isDemo.value : this.isDemo,
     );
   }
@@ -1985,6 +2027,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
           ..write('notes: $notes, ')
           ..write('recipeId: $recipeId, ')
           ..write('source: $source, ')
+          ..write('recognition: $recognition, ')
           ..write('isDemo: $isDemo')
           ..write(')'))
         .toString();
@@ -2005,6 +2048,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
     notes,
     recipeId,
     source,
+    recognition,
     isDemo,
   );
   @override
@@ -2024,6 +2068,7 @@ class MealRow extends DataClass implements Insertable<MealRow> {
           other.notes == this.notes &&
           other.recipeId == this.recipeId &&
           other.source == this.source &&
+          other.recognition == this.recognition &&
           other.isDemo == this.isDemo);
 }
 
@@ -2041,6 +2086,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
   final Value<String> notes;
   final Value<String?> recipeId;
   final Value<String> source;
+  final Value<String?> recognition;
   final Value<bool> isDemo;
   final Value<int> rowid;
   const MealsCompanion({
@@ -2057,6 +2103,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
     this.notes = const Value.absent(),
     this.recipeId = const Value.absent(),
     this.source = const Value.absent(),
+    this.recognition = const Value.absent(),
     this.isDemo = const Value.absent(),
     this.rowid = const Value.absent(),
   });
@@ -2074,6 +2121,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
     this.notes = const Value.absent(),
     this.recipeId = const Value.absent(),
     required String source,
+    this.recognition = const Value.absent(),
     this.isDemo = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : id = Value(id),
@@ -2098,6 +2146,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
     Expression<String>? notes,
     Expression<String>? recipeId,
     Expression<String>? source,
+    Expression<String>? recognition,
     Expression<bool>? isDemo,
     Expression<int>? rowid,
   }) {
@@ -2115,6 +2164,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
       if (notes != null) 'notes': notes,
       if (recipeId != null) 'recipe_id': recipeId,
       if (source != null) 'source': source,
+      if (recognition != null) 'recognition': recognition,
       if (isDemo != null) 'is_demo': isDemo,
       if (rowid != null) 'rowid': rowid,
     });
@@ -2134,6 +2184,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
     Value<String>? notes,
     Value<String?>? recipeId,
     Value<String>? source,
+    Value<String?>? recognition,
     Value<bool>? isDemo,
     Value<int>? rowid,
   }) {
@@ -2151,6 +2202,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
       notes: notes ?? this.notes,
       recipeId: recipeId ?? this.recipeId,
       source: source ?? this.source,
+      recognition: recognition ?? this.recognition,
       isDemo: isDemo ?? this.isDemo,
       rowid: rowid ?? this.rowid,
     );
@@ -2198,6 +2250,9 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
     if (source.present) {
       map['source'] = Variable<String>(source.value);
     }
+    if (recognition.present) {
+      map['recognition'] = Variable<String>(recognition.value);
+    }
     if (isDemo.present) {
       map['is_demo'] = Variable<bool>(isDemo.value);
     }
@@ -2223,6 +2278,7 @@ class MealsCompanion extends UpdateCompanion<MealRow> {
           ..write('notes: $notes, ')
           ..write('recipeId: $recipeId, ')
           ..write('source: $source, ')
+          ..write('recognition: $recognition, ')
           ..write('isDemo: $isDemo, ')
           ..write('rowid: $rowid')
           ..write(')'))
@@ -2340,6 +2396,21 @@ class $MealIngredientsTable extends MealIngredients
     requiredDuringInsert: false,
     defaultValue: const Constant('[]'),
   );
+  static const VerificationMeta _isUncertainMeta = const VerificationMeta(
+    'isUncertain',
+  );
+  @override
+  late final GeneratedColumn<bool> isUncertain = GeneratedColumn<bool>(
+    'is_uncertain',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("is_uncertain" IN (0, 1))',
+    ),
+    defaultValue: const Constant(false),
+  );
   static const VerificationMeta _kcalMeta = const VerificationMeta('kcal');
   @override
   late final GeneratedColumn<double> kcal = GeneratedColumn<double>(
@@ -2451,6 +2522,7 @@ class $MealIngredientsTable extends MealIngredients
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -2540,6 +2612,15 @@ class $MealIngredientsTable extends MealIngredients
       context.handle(
         _allergensMeta,
         allergens.isAcceptableOrUnknown(data['allergens']!, _allergensMeta),
+      );
+    }
+    if (data.containsKey('is_uncertain')) {
+      context.handle(
+        _isUncertainMeta,
+        isUncertain.isAcceptableOrUnknown(
+          data['is_uncertain']!,
+          _isUncertainMeta,
+        ),
       );
     }
     if (data.containsKey('kcal')) {
@@ -2656,6 +2737,10 @@ class $MealIngredientsTable extends MealIngredients
         DriftSqlType.string,
         data['${effectivePrefix}allergens'],
       )!,
+      isUncertain: attachedDatabase.typeMapping.read(
+        DriftSqlType.bool,
+        data['${effectivePrefix}is_uncertain'],
+      )!,
       kcal: attachedDatabase.typeMapping.read(
         DriftSqlType.double,
         data['${effectivePrefix}kcal'],
@@ -2717,6 +2802,7 @@ class MealIngredientRow extends DataClass
   final String traits;
   final bool traitsKnown;
   final String allergens;
+  final bool isUncertain;
   final double? kcal;
   final double? protein;
   final double? carbs;
@@ -2738,6 +2824,7 @@ class MealIngredientRow extends DataClass
     required this.traits,
     required this.traitsKnown,
     required this.allergens,
+    required this.isUncertain,
     this.kcal,
     this.protein,
     this.carbs,
@@ -2768,6 +2855,7 @@ class MealIngredientRow extends DataClass
     map['traits'] = Variable<String>(traits);
     map['traits_known'] = Variable<bool>(traitsKnown);
     map['allergens'] = Variable<String>(allergens);
+    map['is_uncertain'] = Variable<bool>(isUncertain);
     if (!nullToAbsent || kcal != null) {
       map['kcal'] = Variable<double>(kcal);
     }
@@ -2817,6 +2905,7 @@ class MealIngredientRow extends DataClass
       traits: Value(traits),
       traitsKnown: Value(traitsKnown),
       allergens: Value(allergens),
+      isUncertain: Value(isUncertain),
       kcal: kcal == null && nullToAbsent ? const Value.absent() : Value(kcal),
       protein: protein == null && nullToAbsent
           ? const Value.absent()
@@ -2858,6 +2947,7 @@ class MealIngredientRow extends DataClass
       traits: serializer.fromJson<String>(json['traits']),
       traitsKnown: serializer.fromJson<bool>(json['traitsKnown']),
       allergens: serializer.fromJson<String>(json['allergens']),
+      isUncertain: serializer.fromJson<bool>(json['isUncertain']),
       kcal: serializer.fromJson<double?>(json['kcal']),
       protein: serializer.fromJson<double?>(json['protein']),
       carbs: serializer.fromJson<double?>(json['carbs']),
@@ -2884,6 +2974,7 @@ class MealIngredientRow extends DataClass
       'traits': serializer.toJson<String>(traits),
       'traitsKnown': serializer.toJson<bool>(traitsKnown),
       'allergens': serializer.toJson<String>(allergens),
+      'isUncertain': serializer.toJson<bool>(isUncertain),
       'kcal': serializer.toJson<double?>(kcal),
       'protein': serializer.toJson<double?>(protein),
       'carbs': serializer.toJson<double?>(carbs),
@@ -2908,6 +2999,7 @@ class MealIngredientRow extends DataClass
     String? traits,
     bool? traitsKnown,
     String? allergens,
+    bool? isUncertain,
     Value<double?> kcal = const Value.absent(),
     Value<double?> protein = const Value.absent(),
     Value<double?> carbs = const Value.absent(),
@@ -2929,6 +3021,7 @@ class MealIngredientRow extends DataClass
     traits: traits ?? this.traits,
     traitsKnown: traitsKnown ?? this.traitsKnown,
     allergens: allergens ?? this.allergens,
+    isUncertain: isUncertain ?? this.isUncertain,
     kcal: kcal.present ? kcal.value : this.kcal,
     protein: protein.present ? protein.value : this.protein,
     carbs: carbs.present ? carbs.value : this.carbs,
@@ -2956,6 +3049,9 @@ class MealIngredientRow extends DataClass
           ? data.traitsKnown.value
           : this.traitsKnown,
       allergens: data.allergens.present ? data.allergens.value : this.allergens,
+      isUncertain: data.isUncertain.present
+          ? data.isUncertain.value
+          : this.isUncertain,
       kcal: data.kcal.present ? data.kcal.value : this.kcal,
       protein: data.protein.present ? data.protein.value : this.protein,
       carbs: data.carbs.present ? data.carbs.value : this.carbs,
@@ -2984,6 +3080,7 @@ class MealIngredientRow extends DataClass
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -2999,7 +3096,7 @@ class MealIngredientRow extends DataClass
   }
 
   @override
-  int get hashCode => Object.hash(
+  int get hashCode => Object.hashAll([
     id,
     position,
     foodId,
@@ -3010,6 +3107,7 @@ class MealIngredientRow extends DataClass
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -3020,7 +3118,7 @@ class MealIngredientRow extends DataClass
     salt,
     caffeine,
     mealId,
-  );
+  ]);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -3035,6 +3133,7 @@ class MealIngredientRow extends DataClass
           other.traits == this.traits &&
           other.traitsKnown == this.traitsKnown &&
           other.allergens == this.allergens &&
+          other.isUncertain == this.isUncertain &&
           other.kcal == this.kcal &&
           other.protein == this.protein &&
           other.carbs == this.carbs &&
@@ -3058,6 +3157,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
   final Value<String> traits;
   final Value<bool> traitsKnown;
   final Value<String> allergens;
+  final Value<bool> isUncertain;
   final Value<double?> kcal;
   final Value<double?> protein;
   final Value<double?> carbs;
@@ -3080,6 +3180,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -3103,6 +3204,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -3130,6 +3232,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
     Expression<String>? traits,
     Expression<bool>? traitsKnown,
     Expression<String>? allergens,
+    Expression<bool>? isUncertain,
     Expression<double>? kcal,
     Expression<double>? protein,
     Expression<double>? carbs,
@@ -3153,6 +3256,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
       if (traits != null) 'traits': traits,
       if (traitsKnown != null) 'traits_known': traitsKnown,
       if (allergens != null) 'allergens': allergens,
+      if (isUncertain != null) 'is_uncertain': isUncertain,
       if (kcal != null) 'kcal': kcal,
       if (protein != null) 'protein': protein,
       if (carbs != null) 'carbs': carbs,
@@ -3178,6 +3282,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
     Value<String>? traits,
     Value<bool>? traitsKnown,
     Value<String>? allergens,
+    Value<bool>? isUncertain,
     Value<double?>? kcal,
     Value<double?>? protein,
     Value<double?>? carbs,
@@ -3201,6 +3306,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
       traits: traits ?? this.traits,
       traitsKnown: traitsKnown ?? this.traitsKnown,
       allergens: allergens ?? this.allergens,
+      isUncertain: isUncertain ?? this.isUncertain,
       kcal: kcal ?? this.kcal,
       protein: protein ?? this.protein,
       carbs: carbs ?? this.carbs,
@@ -3247,6 +3353,9 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
     }
     if (allergens.present) {
       map['allergens'] = Variable<String>(allergens.value);
+    }
+    if (isUncertain.present) {
+      map['is_uncertain'] = Variable<bool>(isUncertain.value);
     }
     if (kcal.present) {
       map['kcal'] = Variable<double>(kcal.value);
@@ -3297,6 +3406,7 @@ class MealIngredientsCompanion extends UpdateCompanion<MealIngredientRow> {
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -5972,6 +6082,21 @@ class $RecipeIngredientsTable extends RecipeIngredients
     requiredDuringInsert: false,
     defaultValue: const Constant('[]'),
   );
+  static const VerificationMeta _isUncertainMeta = const VerificationMeta(
+    'isUncertain',
+  );
+  @override
+  late final GeneratedColumn<bool> isUncertain = GeneratedColumn<bool>(
+    'is_uncertain',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("is_uncertain" IN (0, 1))',
+    ),
+    defaultValue: const Constant(false),
+  );
   static const VerificationMeta _kcalMeta = const VerificationMeta('kcal');
   @override
   late final GeneratedColumn<double> kcal = GeneratedColumn<double>(
@@ -6085,6 +6210,7 @@ class $RecipeIngredientsTable extends RecipeIngredients
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -6174,6 +6300,15 @@ class $RecipeIngredientsTable extends RecipeIngredients
       context.handle(
         _allergensMeta,
         allergens.isAcceptableOrUnknown(data['allergens']!, _allergensMeta),
+      );
+    }
+    if (data.containsKey('is_uncertain')) {
+      context.handle(
+        _isUncertainMeta,
+        isUncertain.isAcceptableOrUnknown(
+          data['is_uncertain']!,
+          _isUncertainMeta,
+        ),
       );
     }
     if (data.containsKey('kcal')) {
@@ -6290,6 +6425,10 @@ class $RecipeIngredientsTable extends RecipeIngredients
         DriftSqlType.string,
         data['${effectivePrefix}allergens'],
       )!,
+      isUncertain: attachedDatabase.typeMapping.read(
+        DriftSqlType.bool,
+        data['${effectivePrefix}is_uncertain'],
+      )!,
       kcal: attachedDatabase.typeMapping.read(
         DriftSqlType.double,
         data['${effectivePrefix}kcal'],
@@ -6351,6 +6490,7 @@ class RecipeIngredientRow extends DataClass
   final String traits;
   final bool traitsKnown;
   final String allergens;
+  final bool isUncertain;
   final double? kcal;
   final double? protein;
   final double? carbs;
@@ -6372,6 +6512,7 @@ class RecipeIngredientRow extends DataClass
     required this.traits,
     required this.traitsKnown,
     required this.allergens,
+    required this.isUncertain,
     this.kcal,
     this.protein,
     this.carbs,
@@ -6402,6 +6543,7 @@ class RecipeIngredientRow extends DataClass
     map['traits'] = Variable<String>(traits);
     map['traits_known'] = Variable<bool>(traitsKnown);
     map['allergens'] = Variable<String>(allergens);
+    map['is_uncertain'] = Variable<bool>(isUncertain);
     if (!nullToAbsent || kcal != null) {
       map['kcal'] = Variable<double>(kcal);
     }
@@ -6451,6 +6593,7 @@ class RecipeIngredientRow extends DataClass
       traits: Value(traits),
       traitsKnown: Value(traitsKnown),
       allergens: Value(allergens),
+      isUncertain: Value(isUncertain),
       kcal: kcal == null && nullToAbsent ? const Value.absent() : Value(kcal),
       protein: protein == null && nullToAbsent
           ? const Value.absent()
@@ -6492,6 +6635,7 @@ class RecipeIngredientRow extends DataClass
       traits: serializer.fromJson<String>(json['traits']),
       traitsKnown: serializer.fromJson<bool>(json['traitsKnown']),
       allergens: serializer.fromJson<String>(json['allergens']),
+      isUncertain: serializer.fromJson<bool>(json['isUncertain']),
       kcal: serializer.fromJson<double?>(json['kcal']),
       protein: serializer.fromJson<double?>(json['protein']),
       carbs: serializer.fromJson<double?>(json['carbs']),
@@ -6518,6 +6662,7 @@ class RecipeIngredientRow extends DataClass
       'traits': serializer.toJson<String>(traits),
       'traitsKnown': serializer.toJson<bool>(traitsKnown),
       'allergens': serializer.toJson<String>(allergens),
+      'isUncertain': serializer.toJson<bool>(isUncertain),
       'kcal': serializer.toJson<double?>(kcal),
       'protein': serializer.toJson<double?>(protein),
       'carbs': serializer.toJson<double?>(carbs),
@@ -6542,6 +6687,7 @@ class RecipeIngredientRow extends DataClass
     String? traits,
     bool? traitsKnown,
     String? allergens,
+    bool? isUncertain,
     Value<double?> kcal = const Value.absent(),
     Value<double?> protein = const Value.absent(),
     Value<double?> carbs = const Value.absent(),
@@ -6563,6 +6709,7 @@ class RecipeIngredientRow extends DataClass
     traits: traits ?? this.traits,
     traitsKnown: traitsKnown ?? this.traitsKnown,
     allergens: allergens ?? this.allergens,
+    isUncertain: isUncertain ?? this.isUncertain,
     kcal: kcal.present ? kcal.value : this.kcal,
     protein: protein.present ? protein.value : this.protein,
     carbs: carbs.present ? carbs.value : this.carbs,
@@ -6590,6 +6737,9 @@ class RecipeIngredientRow extends DataClass
           ? data.traitsKnown.value
           : this.traitsKnown,
       allergens: data.allergens.present ? data.allergens.value : this.allergens,
+      isUncertain: data.isUncertain.present
+          ? data.isUncertain.value
+          : this.isUncertain,
       kcal: data.kcal.present ? data.kcal.value : this.kcal,
       protein: data.protein.present ? data.protein.value : this.protein,
       carbs: data.carbs.present ? data.carbs.value : this.carbs,
@@ -6618,6 +6768,7 @@ class RecipeIngredientRow extends DataClass
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -6633,7 +6784,7 @@ class RecipeIngredientRow extends DataClass
   }
 
   @override
-  int get hashCode => Object.hash(
+  int get hashCode => Object.hashAll([
     id,
     position,
     foodId,
@@ -6644,6 +6795,7 @@ class RecipeIngredientRow extends DataClass
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -6654,7 +6806,7 @@ class RecipeIngredientRow extends DataClass
     salt,
     caffeine,
     recipeId,
-  );
+  ]);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -6669,6 +6821,7 @@ class RecipeIngredientRow extends DataClass
           other.traits == this.traits &&
           other.traitsKnown == this.traitsKnown &&
           other.allergens == this.allergens &&
+          other.isUncertain == this.isUncertain &&
           other.kcal == this.kcal &&
           other.protein == this.protein &&
           other.carbs == this.carbs &&
@@ -6692,6 +6845,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
   final Value<String> traits;
   final Value<bool> traitsKnown;
   final Value<String> allergens;
+  final Value<bool> isUncertain;
   final Value<double?> kcal;
   final Value<double?> protein;
   final Value<double?> carbs;
@@ -6714,6 +6868,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -6737,6 +6892,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -6764,6 +6920,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
     Expression<String>? traits,
     Expression<bool>? traitsKnown,
     Expression<String>? allergens,
+    Expression<bool>? isUncertain,
     Expression<double>? kcal,
     Expression<double>? protein,
     Expression<double>? carbs,
@@ -6787,6 +6944,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
       if (traits != null) 'traits': traits,
       if (traitsKnown != null) 'traits_known': traitsKnown,
       if (allergens != null) 'allergens': allergens,
+      if (isUncertain != null) 'is_uncertain': isUncertain,
       if (kcal != null) 'kcal': kcal,
       if (protein != null) 'protein': protein,
       if (carbs != null) 'carbs': carbs,
@@ -6812,6 +6970,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
     Value<String>? traits,
     Value<bool>? traitsKnown,
     Value<String>? allergens,
+    Value<bool>? isUncertain,
     Value<double?>? kcal,
     Value<double?>? protein,
     Value<double?>? carbs,
@@ -6835,6 +6994,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
       traits: traits ?? this.traits,
       traitsKnown: traitsKnown ?? this.traitsKnown,
       allergens: allergens ?? this.allergens,
+      isUncertain: isUncertain ?? this.isUncertain,
       kcal: kcal ?? this.kcal,
       protein: protein ?? this.protein,
       carbs: carbs ?? this.carbs,
@@ -6881,6 +7041,9 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
     }
     if (allergens.present) {
       map['allergens'] = Variable<String>(allergens.value);
+    }
+    if (isUncertain.present) {
+      map['is_uncertain'] = Variable<bool>(isUncertain.value);
     }
     if (kcal.present) {
       map['kcal'] = Variable<double>(kcal.value);
@@ -6931,6 +7094,7 @@ class RecipeIngredientsCompanion extends UpdateCompanion<RecipeIngredientRow> {
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -8182,6 +8346,21 @@ class $PlannedMealIngredientsTable extends PlannedMealIngredients
     requiredDuringInsert: false,
     defaultValue: const Constant('[]'),
   );
+  static const VerificationMeta _isUncertainMeta = const VerificationMeta(
+    'isUncertain',
+  );
+  @override
+  late final GeneratedColumn<bool> isUncertain = GeneratedColumn<bool>(
+    'is_uncertain',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("is_uncertain" IN (0, 1))',
+    ),
+    defaultValue: const Constant(false),
+  );
   static const VerificationMeta _kcalMeta = const VerificationMeta('kcal');
   @override
   late final GeneratedColumn<double> kcal = GeneratedColumn<double>(
@@ -8295,6 +8474,7 @@ class $PlannedMealIngredientsTable extends PlannedMealIngredients
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -8384,6 +8564,15 @@ class $PlannedMealIngredientsTable extends PlannedMealIngredients
       context.handle(
         _allergensMeta,
         allergens.isAcceptableOrUnknown(data['allergens']!, _allergensMeta),
+      );
+    }
+    if (data.containsKey('is_uncertain')) {
+      context.handle(
+        _isUncertainMeta,
+        isUncertain.isAcceptableOrUnknown(
+          data['is_uncertain']!,
+          _isUncertainMeta,
+        ),
       );
     }
     if (data.containsKey('kcal')) {
@@ -8506,6 +8695,10 @@ class $PlannedMealIngredientsTable extends PlannedMealIngredients
         DriftSqlType.string,
         data['${effectivePrefix}allergens'],
       )!,
+      isUncertain: attachedDatabase.typeMapping.read(
+        DriftSqlType.bool,
+        data['${effectivePrefix}is_uncertain'],
+      )!,
       kcal: attachedDatabase.typeMapping.read(
         DriftSqlType.double,
         data['${effectivePrefix}kcal'],
@@ -8567,6 +8760,7 @@ class PlannedMealIngredientRow extends DataClass
   final String traits;
   final bool traitsKnown;
   final String allergens;
+  final bool isUncertain;
   final double? kcal;
   final double? protein;
   final double? carbs;
@@ -8588,6 +8782,7 @@ class PlannedMealIngredientRow extends DataClass
     required this.traits,
     required this.traitsKnown,
     required this.allergens,
+    required this.isUncertain,
     this.kcal,
     this.protein,
     this.carbs,
@@ -8618,6 +8813,7 @@ class PlannedMealIngredientRow extends DataClass
     map['traits'] = Variable<String>(traits);
     map['traits_known'] = Variable<bool>(traitsKnown);
     map['allergens'] = Variable<String>(allergens);
+    map['is_uncertain'] = Variable<bool>(isUncertain);
     if (!nullToAbsent || kcal != null) {
       map['kcal'] = Variable<double>(kcal);
     }
@@ -8667,6 +8863,7 @@ class PlannedMealIngredientRow extends DataClass
       traits: Value(traits),
       traitsKnown: Value(traitsKnown),
       allergens: Value(allergens),
+      isUncertain: Value(isUncertain),
       kcal: kcal == null && nullToAbsent ? const Value.absent() : Value(kcal),
       protein: protein == null && nullToAbsent
           ? const Value.absent()
@@ -8708,6 +8905,7 @@ class PlannedMealIngredientRow extends DataClass
       traits: serializer.fromJson<String>(json['traits']),
       traitsKnown: serializer.fromJson<bool>(json['traitsKnown']),
       allergens: serializer.fromJson<String>(json['allergens']),
+      isUncertain: serializer.fromJson<bool>(json['isUncertain']),
       kcal: serializer.fromJson<double?>(json['kcal']),
       protein: serializer.fromJson<double?>(json['protein']),
       carbs: serializer.fromJson<double?>(json['carbs']),
@@ -8734,6 +8932,7 @@ class PlannedMealIngredientRow extends DataClass
       'traits': serializer.toJson<String>(traits),
       'traitsKnown': serializer.toJson<bool>(traitsKnown),
       'allergens': serializer.toJson<String>(allergens),
+      'isUncertain': serializer.toJson<bool>(isUncertain),
       'kcal': serializer.toJson<double?>(kcal),
       'protein': serializer.toJson<double?>(protein),
       'carbs': serializer.toJson<double?>(carbs),
@@ -8758,6 +8957,7 @@ class PlannedMealIngredientRow extends DataClass
     String? traits,
     bool? traitsKnown,
     String? allergens,
+    bool? isUncertain,
     Value<double?> kcal = const Value.absent(),
     Value<double?> protein = const Value.absent(),
     Value<double?> carbs = const Value.absent(),
@@ -8779,6 +8979,7 @@ class PlannedMealIngredientRow extends DataClass
     traits: traits ?? this.traits,
     traitsKnown: traitsKnown ?? this.traitsKnown,
     allergens: allergens ?? this.allergens,
+    isUncertain: isUncertain ?? this.isUncertain,
     kcal: kcal.present ? kcal.value : this.kcal,
     protein: protein.present ? protein.value : this.protein,
     carbs: carbs.present ? carbs.value : this.carbs,
@@ -8808,6 +9009,9 @@ class PlannedMealIngredientRow extends DataClass
           ? data.traitsKnown.value
           : this.traitsKnown,
       allergens: data.allergens.present ? data.allergens.value : this.allergens,
+      isUncertain: data.isUncertain.present
+          ? data.isUncertain.value
+          : this.isUncertain,
       kcal: data.kcal.present ? data.kcal.value : this.kcal,
       protein: data.protein.present ? data.protein.value : this.protein,
       carbs: data.carbs.present ? data.carbs.value : this.carbs,
@@ -8838,6 +9042,7 @@ class PlannedMealIngredientRow extends DataClass
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -8853,7 +9058,7 @@ class PlannedMealIngredientRow extends DataClass
   }
 
   @override
-  int get hashCode => Object.hash(
+  int get hashCode => Object.hashAll([
     id,
     position,
     foodId,
@@ -8864,6 +9069,7 @@ class PlannedMealIngredientRow extends DataClass
     traits,
     traitsKnown,
     allergens,
+    isUncertain,
     kcal,
     protein,
     carbs,
@@ -8874,7 +9080,7 @@ class PlannedMealIngredientRow extends DataClass
     salt,
     caffeine,
     plannedMealId,
-  );
+  ]);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -8889,6 +9095,7 @@ class PlannedMealIngredientRow extends DataClass
           other.traits == this.traits &&
           other.traitsKnown == this.traitsKnown &&
           other.allergens == this.allergens &&
+          other.isUncertain == this.isUncertain &&
           other.kcal == this.kcal &&
           other.protein == this.protein &&
           other.carbs == this.carbs &&
@@ -8913,6 +9120,7 @@ class PlannedMealIngredientsCompanion
   final Value<String> traits;
   final Value<bool> traitsKnown;
   final Value<String> allergens;
+  final Value<bool> isUncertain;
   final Value<double?> kcal;
   final Value<double?> protein;
   final Value<double?> carbs;
@@ -8935,6 +9143,7 @@ class PlannedMealIngredientsCompanion
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -8958,6 +9167,7 @@ class PlannedMealIngredientsCompanion
     this.traits = const Value.absent(),
     this.traitsKnown = const Value.absent(),
     this.allergens = const Value.absent(),
+    this.isUncertain = const Value.absent(),
     this.kcal = const Value.absent(),
     this.protein = const Value.absent(),
     this.carbs = const Value.absent(),
@@ -8985,6 +9195,7 @@ class PlannedMealIngredientsCompanion
     Expression<String>? traits,
     Expression<bool>? traitsKnown,
     Expression<String>? allergens,
+    Expression<bool>? isUncertain,
     Expression<double>? kcal,
     Expression<double>? protein,
     Expression<double>? carbs,
@@ -9008,6 +9219,7 @@ class PlannedMealIngredientsCompanion
       if (traits != null) 'traits': traits,
       if (traitsKnown != null) 'traits_known': traitsKnown,
       if (allergens != null) 'allergens': allergens,
+      if (isUncertain != null) 'is_uncertain': isUncertain,
       if (kcal != null) 'kcal': kcal,
       if (protein != null) 'protein': protein,
       if (carbs != null) 'carbs': carbs,
@@ -9033,6 +9245,7 @@ class PlannedMealIngredientsCompanion
     Value<String>? traits,
     Value<bool>? traitsKnown,
     Value<String>? allergens,
+    Value<bool>? isUncertain,
     Value<double?>? kcal,
     Value<double?>? protein,
     Value<double?>? carbs,
@@ -9056,6 +9269,7 @@ class PlannedMealIngredientsCompanion
       traits: traits ?? this.traits,
       traitsKnown: traitsKnown ?? this.traitsKnown,
       allergens: allergens ?? this.allergens,
+      isUncertain: isUncertain ?? this.isUncertain,
       kcal: kcal ?? this.kcal,
       protein: protein ?? this.protein,
       carbs: carbs ?? this.carbs,
@@ -9102,6 +9316,9 @@ class PlannedMealIngredientsCompanion
     }
     if (allergens.present) {
       map['allergens'] = Variable<String>(allergens.value);
+    }
+    if (isUncertain.present) {
+      map['is_uncertain'] = Variable<bool>(isUncertain.value);
     }
     if (kcal.present) {
       map['kcal'] = Variable<double>(kcal.value);
@@ -9152,6 +9369,7 @@ class PlannedMealIngredientsCompanion
           ..write('traits: $traits, ')
           ..write('traitsKnown: $traitsKnown, ')
           ..write('allergens: $allergens, ')
+          ..write('isUncertain: $isUncertain, ')
           ..write('kcal: $kcal, ')
           ..write('protein: $protein, ')
           ..write('carbs: $carbs, ')
@@ -11605,6 +11823,7 @@ typedef $$MealsTableCreateCompanionBuilder = MealsCompanion Function({
   Value<String> notes,
   Value<String?> recipeId,
   required String source,
+  Value<String?> recognition,
   Value<bool> isDemo,
   Value<int> rowid,
 });
@@ -11622,6 +11841,7 @@ typedef $$MealsTableUpdateCompanionBuilder = MealsCompanion Function({
   Value<String> notes,
   Value<String?> recipeId,
   Value<String> source,
+  Value<String?> recognition,
   Value<bool> isDemo,
   Value<int> rowid,
 });
@@ -11721,6 +11941,11 @@ class $$MealsTableFilterComposer extends Composer<_$AppDatabase, $MealsTable> {
 
   ColumnFilters<String> get source => $composableBuilder(
     column: $table.source,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get recognition => $composableBuilder(
+    column: $table.recognition,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -11829,6 +12054,11 @@ class $$MealsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get recognition => $composableBuilder(
+    column: $table.recognition,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<bool> get isDemo => $composableBuilder(
     column: $table.isDemo,
     builder: (column) => ColumnOrderings(column),
@@ -11888,6 +12118,11 @@ class $$MealsTableAnnotationComposer
 
   GeneratedColumn<String> get source =>
       $composableBuilder(column: $table.source, builder: (column) => column);
+
+  GeneratedColumn<String> get recognition => $composableBuilder(
+    column: $table.recognition,
+    builder: (column) => column,
+  );
 
   GeneratedColumn<bool> get isDemo =>
       $composableBuilder(column: $table.isDemo, builder: (column) => column);
@@ -11959,6 +12194,7 @@ class $$MealsTableTableManager
                 Value<String> notes = const Value.absent(),
                 Value<String?> recipeId = const Value.absent(),
                 Value<String> source = const Value.absent(),
+                Value<String?> recognition = const Value.absent(),
                 Value<bool> isDemo = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => MealsCompanion(
@@ -11975,6 +12211,7 @@ class $$MealsTableTableManager
                 notes: notes,
                 recipeId: recipeId,
                 source: source,
+                recognition: recognition,
                 isDemo: isDemo,
                 rowid: rowid,
               ),
@@ -11993,6 +12230,7 @@ class $$MealsTableTableManager
                 Value<String> notes = const Value.absent(),
                 Value<String?> recipeId = const Value.absent(),
                 required String source,
+                Value<String?> recognition = const Value.absent(),
                 Value<bool> isDemo = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => MealsCompanion.insert(
@@ -12009,6 +12247,7 @@ class $$MealsTableTableManager
                 notes: notes,
                 recipeId: recipeId,
                 source: source,
+                recognition: recognition,
                 isDemo: isDemo,
                 rowid: rowid,
               ),
@@ -12082,6 +12321,7 @@ typedef $$MealIngredientsTableCreateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -12106,6 +12346,7 @@ typedef $$MealIngredientsTableUpdateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -12206,6 +12447,11 @@ class $$MealIngredientsTableFilterComposer
 
   ColumnFilters<String> get allergens => $composableBuilder(
     column: $table.allergens,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -12337,6 +12583,11 @@ class $$MealIngredientsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<double> get kcal => $composableBuilder(
     column: $table.kcal,
     builder: (column) => ColumnOrderings(column),
@@ -12449,6 +12700,11 @@ class $$MealIngredientsTableAnnotationComposer
   GeneratedColumn<String> get allergens =>
       $composableBuilder(column: $table.allergens, builder: (column) => column);
 
+  GeneratedColumn<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<double> get kcal =>
       $composableBuilder(column: $table.kcal, builder: (column) => column);
 
@@ -12542,6 +12798,7 @@ class $$MealIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -12564,6 +12821,7 @@ class $$MealIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,
@@ -12588,6 +12846,7 @@ class $$MealIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -12610,6 +12869,7 @@ class $$MealIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,
@@ -14103,6 +14363,7 @@ typedef $$RecipeIngredientsTableCreateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -14127,6 +14388,7 @@ typedef $$RecipeIngredientsTableUpdateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -14227,6 +14489,11 @@ class $$RecipeIngredientsTableFilterComposer
 
   ColumnFilters<String> get allergens => $composableBuilder(
     column: $table.allergens,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -14358,6 +14625,11 @@ class $$RecipeIngredientsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<double> get kcal => $composableBuilder(
     column: $table.kcal,
     builder: (column) => ColumnOrderings(column),
@@ -14470,6 +14742,11 @@ class $$RecipeIngredientsTableAnnotationComposer
   GeneratedColumn<String> get allergens =>
       $composableBuilder(column: $table.allergens, builder: (column) => column);
 
+  GeneratedColumn<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<double> get kcal =>
       $composableBuilder(column: $table.kcal, builder: (column) => column);
 
@@ -14566,6 +14843,7 @@ class $$RecipeIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -14588,6 +14866,7 @@ class $$RecipeIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,
@@ -14612,6 +14891,7 @@ class $$RecipeIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -14634,6 +14914,7 @@ class $$RecipeIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,
@@ -15529,6 +15810,7 @@ typedef $$PlannedMealIngredientsTableCreateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -15553,6 +15835,7 @@ typedef $$PlannedMealIngredientsTableUpdateCompanionBuilder =
       Value<String> traits,
       Value<bool> traitsKnown,
       Value<String> allergens,
+      Value<bool> isUncertain,
       Value<double?> kcal,
       Value<double?> protein,
       Value<double?> carbs,
@@ -15655,6 +15938,11 @@ class $$PlannedMealIngredientsTableFilterComposer
 
   ColumnFilters<String> get allergens => $composableBuilder(
     column: $table.allergens,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -15786,6 +16074,11 @@ class $$PlannedMealIngredientsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<double> get kcal => $composableBuilder(
     column: $table.kcal,
     builder: (column) => ColumnOrderings(column),
@@ -15898,6 +16191,11 @@ class $$PlannedMealIngredientsTableAnnotationComposer
   GeneratedColumn<String> get allergens =>
       $composableBuilder(column: $table.allergens, builder: (column) => column);
 
+  GeneratedColumn<bool> get isUncertain => $composableBuilder(
+    column: $table.isUncertain,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<double> get kcal =>
       $composableBuilder(column: $table.kcal, builder: (column) => column);
 
@@ -16000,6 +16298,7 @@ class $$PlannedMealIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -16022,6 +16321,7 @@ class $$PlannedMealIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,
@@ -16046,6 +16346,7 @@ class $$PlannedMealIngredientsTableTableManager
                 Value<String> traits = const Value.absent(),
                 Value<bool> traitsKnown = const Value.absent(),
                 Value<String> allergens = const Value.absent(),
+                Value<bool> isUncertain = const Value.absent(),
                 Value<double?> kcal = const Value.absent(),
                 Value<double?> protein = const Value.absent(),
                 Value<double?> carbs = const Value.absent(),
@@ -16068,6 +16369,7 @@ class $$PlannedMealIngredientsTableTableManager
                 traits: traits,
                 traitsKnown: traitsKnown,
                 allergens: allergens,
+                isUncertain: isUncertain,
                 kcal: kcal,
                 protein: protein,
                 carbs: carbs,

@@ -87,7 +87,7 @@ class FoodAssessment {
             ? tr('V známych údajoch sa nenašla žiadna zo sledovaných vlastností.')
             : tr('Zistené vlastnosti: {p}.', {'p': names}),
     };
-    return hasUnknowns ? '$base ${tr('Niektoré údaje chýbajú, hodnotenie nie je úplné.')}' : base;
+    return hasUnknowns ? '$base ${tr('Niektoré údaje chýbajú alebo sú neisté, hodnotenie nie je úplné.')}' : base;
   }
 }
 
@@ -139,7 +139,10 @@ abstract final class FoodPropertyEvaluator {
     }
 
     PropertyFinding trait(FoodTrait t) {
-      final sources = ingredients.where((i) => i.traits.contains(t)).map((i) => i.name).toSet();
+      final sources = {
+        for (final i in ingredients)
+          if (i.traits.contains(t)) i.isUncertain ? tr('{n} (neisté)', {'n': i.name}) : i.name,
+      };
       if (sources.isNotEmpty) {
         final caffeine = t == FoodTrait.caffeine ? nutrition[Nutrient.caffeine] : null;
         return PropertyFinding(
@@ -222,7 +225,9 @@ abstract final class FoodPropertyEvaluator {
         for (final f in findings)
           if (f.isPersonalTrigger) f.label,
       }.toList(),
-      hasUnknowns: findings.any((f) => f.status == FindingStatus.unknown),
+      // An ingredient that may not have been there makes the picture incomplete.
+      hasUnknowns: findings.any((f) => f.status == FindingStatus.unknown) ||
+          ingredients.any((i) => i.isUncertain),
     );
   }
 }

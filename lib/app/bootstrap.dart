@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:intl/date_symbol_data_local.dart';
@@ -23,6 +24,10 @@ Future<void> bootstrap() async {
     yield const LicenseEntryWithLineBreaks(
       ['Roboto (PDF report)'],
       'Copyright Google LLC. Licensed under the Apache License, Version 2.0.',
+    );
+    yield LicenseEntryWithLineBreaks(
+      ['AIY Vision Classifier Food V1'],
+      await rootBundle.loadString('assets/ml/food_classifier_v1/LICENSE.txt'),
     );
   });
   runApp(const _Launcher());

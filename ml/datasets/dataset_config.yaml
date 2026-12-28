@@ -1,0 +1,49 @@
+# Real photographs from Wikimedia Commons used to TEST the shipped model.
+# Every file keeps its author, licence and source page in the manifest.
+#
+# `labels` are names from the model's own label map that count as correct.
+# `split: missing` marks dishes the model has no class for: any confident
+# answer there is wrong.
+
+per_category: 14
+# One of the sizes Wikimedia keeps ready.
+thumb_width: 500
+allowed_licenses: ["cc0", "cc by", "cc by-sa", "public domain", "pd"]
+
+dishes:
+  - {id: goulash, category: "Goulash", labels: [Goulash, Gulyásleves, American goulash]}
+  - {id: bryndzove_halusky, category: "Bryndzové halušky", labels: [Bryndzové halušky, Halušky, Strapačky]}
+  - {id: svickova, category: "Svíčková omáčka", labels: [Svíčková, Knedle, Knödel, Sauerbraten]}
+  - {id: schnitzel, category: "Wiener Schnitzel", labels: [Schnitzel, Escalope, Kotlet schabowy, Tonkatsu]}
+  - {id: fried_cheese, category: "Fried cheese in the Czech Republic", labels: [Smažený sýr]}
+  - {id: pierogi, category: "Pierogi (boiled dumplings)", labels: [Pierogi, Dumpling, Kalduny]}
+  - {id: langos, category: "Langos", labels: [Lángos]}
+  - {id: trdelnik, category: "Trdelník", labels: [Trdelník, Kürtőskalács]}
+  - {id: strudel, category: "Apple strudel", labels: [Apple strudel, Strudel]}
+  - {id: borscht, category: "Borscht", labels: [Borscht]}
+  - {id: stuffed_peppers, category: "Stuffed peppers", labels: [Stuffed peppers, Punjena paprika]}
+  - {id: cabbage_rolls, category: "Gołąbki", labels: [Gołąbki, Cabbage roll, Sarma]}
+  - {id: leco, category: "Lecsó", labels: [Lecsó, Pisto, Ratatouille, Shakshouka]}
+  - {id: crepes, category: "Palatschinken", labels: [Palatschinke, Crêpe, Pancake]}
+  - {id: pizza, category: "Pizza Margherita", labels: [Neapolitan pizza, New York-style pizza, California-style pizza, New Haven-style pizza, Chicago-style pizza, Detroit-style pizza, St. Louis-style pizza, Quad City-style pizza, Sardenara]}
+  - {id: hamburger, category: "Hamburgers", labels: [Hamburger, Cheeseburger, Buffalo burger, Chili burger, Veggie burger, Patty melt, Jucy Lucy, Luther Burger, Ciabatta Bacon Cheeseburger]}
+  - {id: spaghetti, category: "Spaghetti dishes", labels: [Spaghetti, Carbonara, Spaghetti aglio e olio, Spaghetti alle vongole]}
+  - {id: lasagne, category: "Lasagne (layered dish)", labels: [Lasagne]}
+  - {id: risotto, category: "Risotto", labels: [Risotto]}
+  - {id: greek_salad, category: "Greek salad", labels: [Greek salad]}
+  - {id: omelette, category: "Omelettes", labels: [Omelette]}
+  - {id: sushi, category: "Nigirizushi", labels: [Sushi]}
+  - {id: cheesecake, category: "Cheesecakes", labels: [Cheesecake]}
+  - {id: doughnut, category: "Doughnuts", labels: [Doughnut, Berliner, Pączki, Krofne]}
+  - {id: french_fries, category: "French fries", labels: [], split: missing}
+  - {id: roast_chicken, category: "Roast chicken", labels: [], split: missing}
+  - {id: fried_eggs, category: "Fried eggs", labels: [], split: missing}
+
+# Pictures without food.
+not_food:
+  - {id: cars, category: "Sedans"}
+  - {id: cats, category: "Sitting cats"}
+  - {id: rooms, category: "Living rooms"}
+  - {id: landscapes, category: "Mountains of Slovakia"}
+  - {id: keyboards, category: "Computer keyboards"}
+  - {id: shoes, category: "Sneakers"}

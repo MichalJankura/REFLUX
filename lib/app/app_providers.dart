@@ -16,8 +16,8 @@ import '../features/food_database/domain/food_repository.dart';
 import '../features/food_diary/data/local_meal_repository.dart';
 import '../features/food_diary/domain/meal.dart';
 import '../features/food_diary/domain/meal_repository.dart';
-import '../features/food_scanner/data/mock_food_image_analyzer.dart';
-import '../features/food_scanner/domain/food_image_analyzer.dart';
+import '../features/food_scanner/data/litert_food_recognition_service.dart';
+import '../features/food_scanner/domain/food_recognition.dart';
 import '../features/meal_planner/data/local_planner_repository.dart';
 import '../features/meal_planner/domain/consume_planned_meal.dart';
 import '../features/meal_planner/domain/planned_meal.dart';
@@ -51,8 +51,14 @@ final fileExchangeProvider = Provider<FileExchange>((_) => const SystemFileExcha
 final photoPickerProvider = Provider<PhotoPicker>((_) => SystemPhotoPicker());
 final notificationServiceProvider =
     Provider<NotificationService>((_) => LocalNotificationService());
-final foodImageAnalyzerProvider =
-    Provider<FoodImageAnalyzer>((_) => const MockFoodImageAnalyzer());
+
+/// Always the real model. Without it the scanner reports an error; it never
+/// switches to simulated results on its own.
+final foodRecognitionServiceProvider = Provider<FoodRecognitionService>((ref) {
+  final service = LiteRTFoodRecognitionService();
+  ref.onDispose(service.dispose);
+  return service;
+});
 
 final foodRepositoryProvider =
     Provider<FoodRepository>((ref) => LocalFoodRepository(ref.watch(databaseProvider)));

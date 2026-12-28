@@ -5,6 +5,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:reflux_diary/core/extensions/date_time_x.dart';
 import 'package:reflux_diary/data/database/app_database.dart';
 import 'package:reflux_diary/features/food_diary/data/local_meal_repository.dart';
+import 'package:reflux_diary/features/food_diary/domain/meal.dart';
+import 'package:reflux_diary/features/food_diary/domain/meal_factory.dart';
+import 'package:reflux_diary/features/food_diary/domain/meal_recognition.dart';
 import 'package:reflux_diary/features/food_database/data/local_food_repository.dart';
 import 'package:reflux_diary/features/meal_planner/data/local_planner_repository.dart';
 import 'package:reflux_diary/features/meal_planner/domain/consume_planned_meal.dart';
@@ -49,6 +52,37 @@ void main() {
     expect(loaded.ingredients.first.allergens, {Allergen.gluten});
     expect(loaded.ingredients.last.amount, isNull);
     expect(loaded.ingredients.last.traitsKnown, isFalse);
+  });
+
+  test('recognition of the photo is stored with the meal', () async {
+    final repo = LocalMealRepository(db);
+    final recognition = MealRecognition(
+      modelId: 'food_classifier_v1',
+      modelVersion: '1.0.0',
+      analyzedAt: noon,
+      confirmedFoodId: 'goulash',
+      wasUncertain: true,
+      candidates: const [
+        RecognizedDish(foodId: 'chorba', name: 'Chorba', confidence: 0.4),
+        RecognizedDish(foodId: 'goulash', name: 'Guláš', confidence: 0.31),
+      ],
+    );
+    final m = meal(noon).copyWith(
+      recognition: () => recognition,
+      source: MealSource.scanner,
+      ingredients: [ingredient('Cesnak').copyWith(isUncertain: true)],
+    );
+    await repo.saveMeal(m);
+    final loaded = (await repo.getMealById(m.id))!;
+    expect(loaded.recognition!.encode(), recognition.encode());
+    expect(loaded.recognition!.confirmed!.name, 'Guláš');
+    expect(loaded.recognition!.analyzedAt, noon);
+    expect(loaded.ingredients.single.isUncertain, isTrue);
+    // Eating it again is a new meal without a photo analysis of its own.
+    expect(MealFactory.repeat(loaded).recognition, isNull);
+    // Damaged metadata must not make the meal unreadable.
+    await db.customStatement("UPDATE meals SET recognition = '{bad'");
+    expect((await repo.getMealById(m.id))!.recognition, isNull);
   });
 
   test('clearing a field is stored', () async {
@@ -228,7 +262,7 @@ void main() {
       await second.close();
     });
 
-    test('upgrade from schema 1 keeps data and adds indexes', () async {
+    test('upgrade from schema 1 keeps data, adds indexes and columns', () async {
       final old = AppDatabase.file(file);
       await LocalMealRepository(old).saveMeal(meal(noon, name: 'Staré'));
       final indexes = await old
@@ -237,6 +271,10 @@ void main() {
       expect(indexes, isNotEmpty);
       for (final i in indexes) {
         await old.customStatement('DROP INDEX ${i.data['name']}');
+      }
+      await old.customStatement('ALTER TABLE meals DROP COLUMN recognition');
+      for (final t in ['meal_ingredients', 'recipe_ingredients', 'planned_meal_ingredients']) {
+        await old.customStatement('ALTER TABLE $t DROP COLUMN is_uncertain');
       }
       await old.customStatement('PRAGMA user_version = 1');
       await old.close();
@@ -247,6 +285,12 @@ void main() {
           .customSelect("SELECT name FROM sqlite_master WHERE type='index' AND name LIKE 'idx_%'")
           .get();
       expect(after, hasLength(indexes.length));
+      // The new columns work, not only exist.
+      await LocalMealRepository(upgraded).saveMeal(
+        meal(noon, id: 'novy', ingredients: [ingredient('Cesnak').copyWith(isUncertain: true)]),
+      );
+      final saved = await LocalMealRepository(upgraded).getMealById('novy');
+      expect(saved!.ingredients.single.isUncertain, isTrue);
       await upgraded.close();
     });
 

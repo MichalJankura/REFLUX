@@ -63,10 +63,15 @@ Režim „pridať“ existujúce záznamy neprepíše. Záloha nie je šifrovan�
   Doplniť sa dá cez SQLCipher s kľúčom v Keystore alebo DPAPI. Treba pri tom
   vyriešiť migráciu súboru a stratu kľúča.
 
-## Výmena simulovaných častí
+## Rozpoznávanie jedla
 
-- **Skener:** implementuj `FoodImageAnalyzer` a vymeň ho v `app_providers.dart`.
-  Obrazovka už počíta s neistotou, opravou aj chybou.
+Model beží v zariadení cez LiteRT v samostatnom izoláte. Výber modelu, presnosť,
+rýchlosť a obmedzenia opisuje [FOOD_RECOGNITION.md](FOOD_RECOGNITION.md).
+Schéma databázy verzie 3 pridala k jedlu pôvodný návrh modelu a k ingredienciám
+označenie „neisté“.
+
+## Pripravené rozhrania
+
 - **Synchronizácia:** `SyncService` je zatiaľ vypnutá hranica. Pre Supabase
   treba tabuľky s rovnakými stĺpcami, stĺpec `user_id`, pravidlá RLS,
   prihlásenie, úložisko fotografií a frontu zmien podľa `updated_at`.

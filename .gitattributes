@@ -1,0 +1,2 @@
+# The app verifies checksums of these files, so Git must not touch line ends.
+assets/ml/** -text

@@ -1,0 +1,21 @@
+# Training of an own classifier. Not needed for the shipped model.
+seed: 1
+input_size: 224
+batch_size: 32
+# From Keras Applications, with ImageNet weights. Check the licence of the
+# weights before shipping a model based on them, see ml/README.md.
+# MobileNetV3Small and MobileNetV3Large work too, but XNNPACK refuses their
+# 8-bit version, so the app would run it with the slower plain kernels.
+backbone: MobileNetV2
+pretrained: true
+dropout: 0.2
+label_smoothing: 0.05
+head:                             # train.py: only the new layers
+  epochs: 8
+  learning_rate: 0.001
+fine_tune:                        # fine_tune.py: also the end of the backbone
+  epochs: 10
+  learning_rate: 0.00002
+  unfreeze_last_layers: 40
+early_stopping_patience: 3
+augmentation: {flip: true, rotation: 0.08, zoom: 0.15, contrast: 0.15, brightness: 0.1}

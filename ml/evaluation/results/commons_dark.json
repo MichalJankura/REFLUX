@@ -1,0 +1,355 @@
+{
+ "dataset": "commons",
+ "model_id": "food_classifier_v1",
+ "crop": "none",
+ "degrade": "dark",
+ "images": 359,
+ "images_of_supported_dishes": 257,
+ "supported_classes": 24,
+ "classes": 33,
+ "raw_classes": {
+  "top1": {
+   "value": 0.038910505836575876,
+   "ci95": [
+    0.02127018289511732,
+    0.07013241546342669
+   ]
+  },
+  "top3": {
+   "value": 0.06614785992217899,
+   "ci95": [
+    0.041705827995768344,
+    0.10336919071290389
+   ]
+  },
+  "top5": {
+   "value": 0.10116731517509728,
+   "ci95": [
+    0.06997734234037184,
+    0.14410507396132236
+   ]
+  }
+ },
+ "grouped_dishes": {
+  "top1": {
+   "value": 0.0311284046692607,
+   "ci95": [
+    0.015855803633686785,
+    0.06021181748196347
+   ]
+  },
+  "top3": {
+   "value": 0.08171206225680934,
+   "ci95": [
+    0.054063498574880374,
+    0.12168147461957937
+   ]
+  },
+  "top5": {
+   "value": 0.11284046692607004,
+   "ci95": [
+    0.07972405764035045,
+    0.1573608245256844
+   ]
+  }
+ },
+ "threshold_sweep_on_tuning_half": [
+  {
+   "threshold": 0.0,
+   "answered_known": 1.0,
+   "precision_when_answered": 0.022222222222222223,
+   "answered_unknown": 1.0
+  },
+  {
+   "threshold": 0.05,
+   "answered_known": 0.8828125,
+   "precision_when_answered": 0.024844720496894408,
+   "answered_unknown": 0.9230769230769231
+  },
+  {
+   "threshold": 0.1,
+   "answered_known": 0.4375,
+   "precision_when_answered": 0.04878048780487805,
+   "answered_unknown": 0.5
+  },
+  {
+   "threshold": 0.15,
+   "answered_known": 0.2578125,
+   "precision_when_answered": 0.06,
+   "answered_unknown": 0.3269230769230769
+  },
+  {
+   "threshold": 0.2,
+   "answered_known": 0.1796875,
+   "precision_when_answered": 0.08823529411764706,
+   "answered_unknown": 0.21153846153846154
+  },
+  {
+   "threshold": 0.25,
+   "answered_known": 0.1328125,
+   "precision_when_answered": 0.11538461538461539,
+   "answered_unknown": 0.17307692307692307
+  },
+  {
+   "threshold": 0.3,
+   "answered_known": 0.078125,
+   "precision_when_answered": 0.125,
+   "answered_unknown": 0.11538461538461539
+  },
+  {
+   "threshold": 0.35,
+   "answered_known": 0.03125,
+   "precision_when_answered": 0.125,
+   "answered_unknown": 0.07692307692307693
+  },
+  {
+   "threshold": 0.4,
+   "answered_known": 0.0234375,
+   "precision_when_answered": 0.2,
+   "answered_unknown": 0.038461538461538464
+  },
+  {
+   "threshold": 0.45,
+   "answered_known": 0.015625,
+   "precision_when_answered": 0.5,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.5,
+   "answered_known": 0.015625,
+   "precision_when_answered": 0.5,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.55,
+   "answered_known": 0.015625,
+   "precision_when_answered": 0.5,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.6,
+   "answered_known": 0.0078125,
+   "precision_when_answered": 1.0,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.65,
+   "answered_known": 0.0078125,
+   "precision_when_answered": 1.0,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.7,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.75,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.8,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.85,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.9,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  },
+  {
+   "threshold": 0.95,
+   "answered_known": 0.0,
+   "precision_when_answered": null,
+   "answered_unknown": 0.0
+  }
+ ],
+ "thresholds_on_test_half": {
+  "uncertain_below": {
+   "threshold": 0.6,
+   "answered_known": 0.007751937984496124,
+   "precision_when_answered": 0.5,
+   "answered_unknown": 0.02
+  },
+  "reject_below": {
+   "threshold": 0.2,
+   "answered_known": 0.17054263565891473,
+   "precision_when_answered": 0.058823529411764705,
+   "answered_unknown": 0.24
+  }
+ },
+ "per_class": {
+  "borscht": {
+   "n": 10,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "bryndzove_halusky": {
+   "n": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "cabbage_rolls": {
+   "n": 9,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "cheesecake": {
+   "n": 11,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "crepes": {
+   "n": 11,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "doughnut": {
+   "n": 5,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "fried_cheese": {
+   "n": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "goulash": {
+   "n": 9,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "greek_salad": {
+   "n": 12,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "hamburger": {
+   "n": 12,
+   "precision": 0.25,
+   "recall": 0.08333333333333333,
+   "f1": 0.125
+  },
+  "langos": {
+   "n": 9,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "lasagne": {
+   "n": 14,
+   "precision": 1.0,
+   "recall": 0.07142857142857142,
+   "f1": 0.13333333333333333
+  },
+  "leco": {
+   "n": 9,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "omelette": {
+   "n": 12,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "pierogi": {
+   "n": 9,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "pizza": {
+   "n": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "risotto": {
+   "n": 14,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "schnitzel": {
+   "n": 14,
+   "precision": 0.2857142857142857,
+   "recall": 0.14285714285714285,
+   "f1": 0.19047619047619047
+  },
+  "spaghetti": {
+   "n": 12,
+   "precision": 1.0,
+   "recall": 0.3333333333333333,
+   "f1": 0.5
+  },
+  "strudel": {
+   "n": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "stuffed_peppers": {
+   "n": 5,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "sushi": {
+   "n": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "svickova": {
+   "n": 4,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "trdelnik": {
+   "n": 11,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "answered_over_all_pictures": {
+  "uncertain_below": {
+   "threshold": 0.6,
+   "answered_known": 0.007782101167315175,
+   "precision_when_answered": 0.6666666666666666,
+   "answered_unknown": 0.00980392156862745
+  },
+  "reject_below": {
+   "threshold": 0.2,
+   "answered_known": 0.17509727626459143,
+   "precision_when_answered": 0.07352941176470588,
+   "answered_unknown": 0.22549019607843138
+  }
+ },
+ "macro_precision": 0.1056547619047619,
+ "macro_recall": 0.02628968253968254,
+ "macro_f1": 0.03953373015873016
+}

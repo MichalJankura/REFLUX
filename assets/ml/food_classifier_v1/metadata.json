@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "model_id": "food_classifier_v1",
+  "model_version": "1.0.0",
+  "model_name": "Google AIY Vision Classifier Food V1 (MobileNet V1)",
+  "framework": "LiteRT",
+  "task": "image_classification",
+  "input_format": "RGB",
+  "normalization": "inside_model",
+  "output_type": "classification",
+  "output_activation": "softmax",
+  "top_k": 5,
+  "preprocessing": {
+    "crop": "none",
+    "crop_fraction": 1.0,
+    "resize": "area_average"
+  },
+  "thresholds": {
+    "uncertain_below": 0.6,
+    "reject_below": 0.2
+  },
+  "license": "Apache-2.0",
+  "source": "https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1/1",
+  "labels_source": "https://www.gstatic.com/aihub/tfhub/labelmaps/aiy_food_V1_labelmap.csv",
+  "input_width": 192,
+  "input_height": 192,
+  "input_channels": 3,
+  "input_dtype": "uint8",
+  "input_quantization": [
+    0.0078125,
+    128
+  ],
+  "output_dtype": "uint8",
+  "output_quantization": [
+    0.00390625,
+    0
+  ],
+  "class_count": 2024,
+  "dish_count": 1665,
+  "model_file": "model.tflite",
+  "labels_file": "labels.json",
+  "license_file": "LICENSE.txt",
+  "model_sha256": "03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650",
+  "model_bytes": 21151551,
+  "self_test": {
+    "pattern": "rgb_v1",
+    "classes": [
+      941,
+      1901,
+      623
+    ],
+    "probabilities": [
+      0.234375,
+      0.109375,
+      0.058594
+    ],
+    "tolerance": 0.02
+  },
+  "labels_sha256": "8955dcf667f3402d4780a808a5b7d26dc50e8a8d5b672a2176f194ac4394809a"
+}
